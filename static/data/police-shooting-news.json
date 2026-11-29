@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-11-28T15:24:34Z",
+  "generated_at": "2026-11-29T15:27:02Z",
   "stories": [
+    {
+      "title": "Georgia honor student Tyrie Howse to be laid to rest weeks after being fatally shot by police",
+      "url": "https://thegrio.com/2026/11/28/tyrie-howse-funeral-details/",
+      "description": "",
+      "date": "2026-11-28T16:45:00Z",
+      "source": "thegrio.com",
+      "category": "incident"
+    },
     {
       "title": "Man armed with knife shot by police in Sterling Heights",
       "url": "https://www.clickondetroit.com/news/local/2026/11/26/man-injured-after-police-shooting-in-sterling-heights/",
@@ -234,19 +242,19 @@
       "category": "incident"
     },
     {
-      "title": "SLED investigating Irmo police shooting during domestic call",
-      "url": "https://www.postandcourier.com/columbia/news/irmo-police-shooting-sled-investigation-columbia/article_57d034a8-c416-4a33-ac95-4e1daf8d80f3.html",
-      "description": "",
-      "date": "2026-11-03T02:15:00Z",
-      "source": "postandcourier.com",
-      "category": "incident"
-    },
-    {
       "title": "Parents of 1 - year - old fatally shot by police protest at Mississippi Attorney General Office",
       "url": "https://www.sandiegouniontribune.com/2026/11/02/mississippi-child-shot-protest/",
       "description": "",
       "date": "2026-11-03T02:15:00Z",
       "source": "sandiegouniontribune.com",
+      "category": "incident"
+    },
+    {
+      "title": "SLED investigating Irmo police shooting during domestic call",
+      "url": "https://www.postandcourier.com/columbia/news/irmo-police-shooting-sled-investigation-columbia/article_57d034a8-c416-4a33-ac95-4e1daf8d80f3.html",
+      "description": "",
+      "date": "2026-11-03T02:15:00Z",
+      "source": "postandcourier.com",
       "category": "incident"
     },
     {
@@ -1591,14 +1599,6 @@
       "description": "",
       "date": "2026-08-17T20:45:00Z",
       "source": "ktul.com",
-      "category": "incident"
-    },
-    {
-      "title": "Suspect unlikely to survive after being shot by officer during attempted break - in , Monroe police say",
-      "url": "https://www.wbtv.com/2026/08/17/suspect-unlikely-survive-after-being-shot-by-officer-during-attempted-break-in-monroe-police-say/",
-      "description": "",
-      "date": "2026-08-17T19:00:00Z",
-      "source": "wbtv.com",
       "category": "incident"
     }
   ]
