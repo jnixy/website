@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T15:51:41Z",
+  "generated_at": "2026-11-30T19:23:08Z",
   "total_incidents": 87,
-  "reviewed_count": 80,
+  "reviewed_count": 87,
   "total_sources": 249,
   "date_range": {
     "earliest": "2026-01-05",
@@ -10,24 +10,24 @@
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 86,
+    "current_year_to_date": 87,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 333
+    "as_of_day_of_year": 334
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 86
+      "count": 87
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 56
+      "count": 57
     },
     {
       "label": "injured-survived",
-      "count": 17
+      "count": 16
     },
     {
       "label": "unknown",
@@ -45,27 +45,27 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 42
+      "count": 41
     },
     {
       "label": "unrelated call response",
-      "count": 17
+      "count": 20
     },
     {
       "label": "warrant service",
       "count": 9
     },
     {
-      "label": "domestic call",
-      "count": 6
-    },
-    {
       "label": "welfare check",
       "count": 6
     },
     {
+      "label": "domestic call",
+      "count": 5
+    },
+    {
       "label": "unknown",
-      "count": 4
+      "count": 3
     },
     {
       "label": "pursuit",
@@ -274,21 +274,21 @@
       "city": "Los Angeles",
       "state": "CA",
       "agency_name": "Los Angeles County Sheriff's Department",
-      "circumstance": "dog attack/bite call",
-      "dog_outcome": "unknown",
+      "circumstance": "unrelated call response",
+      "dog_outcome": "killed",
       "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "A Los Angeles County sheriff's deputy shot a dog near 87th Street and Budlong Avenue in South Los Angeles after the dog bit her during a Tuesday morning incident. The deputy's injuries and the dog's condition were not immediately reported.",
-      "source_url": "https://wisevoter.com/world/us/ca/los-angeles/2026/11/25/la-county-deputy-shoots-dog-south-la",
-      "source_name": "Wisevoter",
+      "human_injured_by_fire": "no",
+      "summary": "Los Angeles County sheriff's deputies responding just after 8:15 a.m. to a disturbance call (an apparent fight) in the 1200 block of 87th Street near Budlong Avenue in South LA were met by five dogs running out of a home. A Cane Corso knocked a deputy down and bit her on the leg, and a second, smaller dog bit her elbow; her partner fired three times, killing the Cane Corso at the scene. The bitten deputy was hospitalized and released in stable condition.",
+      "source_url": "https://www.cbsnews.com/losangeles/news/la-county-deputy-shoots-kills-dog-south-la/",
+      "source_name": "CBS Los Angeles",
       "additional_sources": [
-        "https://www.cbsnews.com/losangeles/news/la-county-deputy-shoots-kills-dog-south-la/",
+        "https://wisevoter.com/world/us/ca/los-angeles/2026/11/25/la-county-deputy-shoots-dog-south-la",
         "https://www.nbclosangeles.com/news/local/dog-bite-deputy-shooting-south-los-angeles/3974766/"
       ],
       "discovery": "media",
       "official_url": "",
-      "confidence": "medium",
-      "reviewed": false
+      "confidence": "high",
+      "reviewed": true
     },
     {
       "incident_date": "2026-11-24",
@@ -296,24 +296,47 @@
       "city": "Arlington",
       "state": "TX",
       "agency_name": "Arlington Police Department",
-      "circumstance": "dog attack/bite call",
+      "circumstance": "unrelated call response",
       "dog_outcome": "injured-survived",
       "dog_targeted": "yes",
       "human_injured_by_fire": "no",
       "summary": "An Arlington police officer fired his service weapon at a dog that charged toward him while responding to a commercial alarm call on Nov. 24, 2026. The dog was injured and taken to a veterinarian for treatment; the officer was not hurt and was placed on administrative leave pending an Internal Affairs review.",
-      "source_url": "https://hoodline.com/2026/11/arlington-officer-shoots-dog-that-charged-him-during-alarm-call-leave-follows/",
-      "source_name": "Hoodline",
+      "source_url": "https://www.fox4news.com/news/arlington-police-officer-shoots-dog-while-responding-commercial-alarm",
+      "source_name": "FOX 4 Dallas-Fort Worth",
       "additional_sources": [
+        "https://hoodline.com/2026/11/arlington-officer-shoots-dog-that-charged-him-during-alarm-call-leave-follows/",
         "https://www.wfaa.com/article/news/crime/arlington-texas-police-officer-dog-shooting/287-6967548d-2969-4c1a-bd5a-75fbef8e9988",
         "https://www.star-telegram.com/news/local/arlington/article318252630.html",
-        "https://www.fox4news.com/news/arlington-police-officer-shoots-dog-while-responding-commercial-alarm",
         "https://wisevoter.com/world/us/tx/arlington/2026/11/25/arlington-officer-shoots-dog-alarm-call",
         "https://www.yahoo.com/news/articles/arlington-police-officer-shoots-dog-174906173.html"
       ],
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": false
+      "reviewed": true
+    },
+    {
+      "incident_date": "2026-11-23",
+      "date_precision": "day",
+      "city": "Binghamton",
+      "state": "NY",
+      "agency_name": "Binghamton Police Department",
+      "circumstance": "unrelated call response",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "unknown",
+      "summary": "Around 12:36 p.m. on Monday, Nov. 23, Binghamton police assisting the fire department at a smoking encampment on the Susquehanna River bank behind the Webster Court Apartments say a leashed white and tan pit bull broke free and charged them; an officer shot the dog from several feet away. Animal control took it to Cornell Veterinary Hospital, where it died. An advocacy group identified the dog as King, owned by an encampment resident, who said it was shot three times.",
+      "source_url": "https://www.wbng.com/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton/",
+      "source_name": "WBNG",
+      "additional_sources": [
+        "https://www.binghamtonhomepage.com/news/binghamton-police-shoot-and-kill-charging-dog/",
+        "https://www.wbng.com/video/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton/",
+        "https://www.wbng.com/video/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton-2/"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "medium",
+      "reviewed": true
     },
     {
       "incident_date": "2026-11-18",
@@ -332,7 +355,7 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "medium",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "incident_date": "2026-11-14",
@@ -351,7 +374,7 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "medium",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "incident_date": "2026-11-12",
@@ -359,11 +382,11 @@
       "city": "Los Angeles",
       "state": "CA",
       "agency_name": "Los Angeles Police Department",
-      "circumstance": "domestic call",
-      "dog_outcome": "injured-survived",
+      "circumstance": "unrelated call response",
+      "dog_outcome": "unknown",
       "dog_targeted": "yes",
       "human_injured_by_fire": "no",
-      "summary": "LAPD officers responding to a domestic violence call in Westlake shot a large dog that approached them around 6:50 p.m. on Thursday. The dog was hit by gunfire and taken into care by Animal Services; its condition was not immediately known.",
+      "summary": "LAPD officers responding to a radio call about an unclear disturbance on Carondelet Street near 7th Street in Westlake around 6:50 p.m. Thursday, later found to be connected to a domestic violence incident, shot a large dog that approached them. The dog was hit and went into a room; Animal Services took it into care and its condition was not immediately known. No one else was hurt.",
       "source_url": "https://www.nbclosangeles.com/news/local/lapd-shoots-dog-westlake/3969899/",
       "source_name": "NBC Los Angeles",
       "additional_sources": [
@@ -372,7 +395,7 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "incident_date": "2026-11-12",
@@ -391,7 +414,7 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "incident_date": "2026-11-09",
@@ -904,32 +927,6 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "medium",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-06",
-      "date_precision": "day",
-      "city": "Washington",
-      "state": "DC",
-      "agency_name": "DC Police",
-      "circumstance": "unrelated call response",
-      "dog_outcome": "killed",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "A DC police officer shot and killed a dog during an arrest on Sunday.",
-      "source_url": " https://www.dcnewsnow.com/news/local-news/washington-dc/dc-police-officer-fatally-shoots-dog-while-arresting-man-wanted-in-deadly-stabbing/",
-      "source_name": "DC News Now",
-      "additional_sources": [
-        "https://wjla.com/newsletter-daily/gallery/metropolitan-police-department-andrew-tyree-richardson-charles-sharp-14th-street-northwest-washington-homicide-stabbing-arrest-second-degree-murder-armed-burglary-bb-gun-officer-involved-shooting-dog-columbia-heights-road?photo=3",
-        "https://www.yahoo.com/news/us/articles/dc-police-officer-fatally-shoots-230259898.html",
-        "https://wjla.com/news/local/metropolitan-police-department-andrew-tyree-richardson-charles-sharp-14th-street-northwest-washington-homicide-stabbing-arrest-second-degree-murder-armed-burglary-bb-gun-officer-involved-shooting-dog-columbia-heights-road",
-        "https://www.dcnewsnow.com/news/local-news/washington-dc/dc-police-officer-fatally-shoots-dog-while-arresting-man-wanted-in-deadly-stabbing/",
-        "https://wjla.com/news/local/gallery/metropolitan-police-department-andrew-tyree-richardson-charles-sharp-14th-street-northwest-washington-homicide-stabbing-arrest-second-degree-murder-armed-burglary-bb-gun-officer-involved-shooting-dog-columbia-heights-road",
-        "https://washingtonian.com/2026/09/09/lonnie-bunch-smithsonian-national-guard-member-arrested-stevie-wonder/?utm_source=rss&utm_medium=rss&utm_campaign=lonnie-bunch-smithsonian-national-guard-member-arrested-stevie-wonder"
-      ],
-      "discovery": "both",
-      "official_url": "https://dmpsj.dc.gov/release/correspondence-councilmember-brooke-pinto-regarding-officer-involved-shooting-firearm",
-      "confidence": "low",
       "reviewed": true
     }
   ]
