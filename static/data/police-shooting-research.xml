@@ -5,7 +5,7 @@
     <link>https://jnix.netlify.app/police-shooting-research/</link>
     <description>Recent academic research on police shootings and use of deadly force</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 23 Nov 2026 17:38:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:40:05 +0000</lastBuildDate>
     <item>
       <title>Viewing police body-worn camera video of use-of-force incidents: Does repeated or slow-motion viewing matter?</title>
       <link>https://doi.org/10.1037/lhb0000672</link>
@@ -18,7 +18,7 @@
     <item>
       <title>Explaining citizen complaints against the police: organizational, environmental and system factors</title>
       <link>https://doi.org/10.1108/pijpsm-06-2026-0195</link>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Christopher J. Harris &amp; Luke DeZago&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Policing An International Journal&lt;br&gt;&lt;p&gt;Purpose The study aims to examine variation in citizen complaints against police departments, with particular attention to how organizational characteristics, environmental context and features of complaint systems shape complaint volume. Design/methodology/approach Using data from 129 large U.S. municipal police departments, this study employs stepwise negative binomial regression to assess the impact of organizational characteristics, environmental context and features of complaint systems on ...&lt;/p&gt;</description>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Christopher Harris &amp; Luke DeZago&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Policing An International Journal&lt;br&gt;&lt;p&gt;Purpose The study aims to examine variation in citizen complaints against police departments, with particular attention to how organizational characteristics, environmental context and features of complaint systems shape complaint volume. Design/methodology/approach Using data from 129 large U.S. municipal police departments, this study employs stepwise negative binomial regression to assess the impact of organizational characteristics, environmental context and features of complaint systems on ...&lt;/p&gt;</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <category>research</category>
       <source>Policing An International Journal</source>
@@ -225,7 +225,7 @@
     <item>
       <title>The relationship between officer misconduct and convictionless arrests</title>
       <link>https://doi.org/10.1073/pnas.2603437123</link>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Bocar Ba et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Proceedings of the National Academy of Sciences&lt;br&gt;&lt;p&gt;This paper examines whether officers with high prior alleged misconduct are more likely to make convictionless arrests (arrests that result in no or dismissed charges or where the defendant is found not guilty). Using the Chicago Police Department’s rotational duty calendar to obtain plausibly exogenous variation in the set of officers assigned to work on a particular day, we find that high-misconduct officers make statistically significantly more arrests for nonindex crimes and in situations in...&lt;/p&gt;</description>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Bocar Ba et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Proceedings of the National Academy of Sciences&lt;br&gt;&lt;p&gt;This paper examines whether officers with high prior alleged misconduct are more likely to make convictionless arrests (arrests that result in no or dismissed charges or where the defendant is found not guilty). Using the Chicago Police Department's rotational duty calendar to obtain plausibly exogenous variation in the set of officers assigned to work on a particular day, we find that high-misconduct officers make statistically significantly more arrests for nonindex crimes and in situations in...&lt;/p&gt;</description>
       <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
       <category>research</category>
       <source>Proceedings of the National Academy of Sciences</source>
