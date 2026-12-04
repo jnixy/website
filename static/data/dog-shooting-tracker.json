@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T08:11:04Z",
-  "total_incidents": 88,
+  "generated_at": "2026-12-04T15:21:16Z",
+  "total_incidents": 89,
   "reviewed_count": 87,
-  "total_sources": 253,
+  "total_sources": 258,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-11-30"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 88,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 337
+    "as_of_day_of_year": 338
   },
   "yearly_counts": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "label": "unknown",
-      "count": 11
+      "count": 12
     },
     {
       "label": "unharmed",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 41
+      "count": 42
     },
     {
       "label": "unrelated call response",
@@ -83,7 +83,7 @@
   "agency_type_breakdown": [
     {
       "label": "municipal PD",
-      "count": 61
+      "count": 62
     },
     {
       "label": "county SO",
@@ -233,11 +233,16 @@
       "state": "AL",
       "name": "Alabama",
       "count": 1
+    },
+    {
+      "state": "MA",
+      "name": "Massachusetts",
+      "count": 1
     }
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 78,
+    "media": 79,
     "official": 5,
     "both": 5
   },
@@ -282,7 +287,8 @@
       "source_url": "https://www.14news.com/2026/12/03/evansville-family-seeks-answers-after-police-shoot-dog-during-warrant-service/",
       "source_name": "WFIE | 14 News",
       "additional_sources": [
-        "https://www.14news.com/video/2026/12/03/evansville-family-seeks-answers-after-police-shoot-dog-during-warrant-service/"
+        "https://www.14news.com/video/2026/12/03/evansville-family-seeks-answers-after-police-shoot-dog-during-warrant-service/",
+        "https://www.tristatehomepage.com/news/local-news/vanderburgh-county/evansville-news/dog-killed-by-epd-officer-during-warrant-investigation/amp/"
       ],
       "discovery": "media",
       "official_url": "",
