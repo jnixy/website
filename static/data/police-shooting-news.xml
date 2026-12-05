@@ -5,7 +5,31 @@
     <link>https://jnix.netlify.app/police-shooting-news/</link>
     <description>Automated news aggregation tracking police-involved shootings in the United States</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:41:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:30:39 +0000</lastBuildDate>
+    <item>
+      <title>Casa Grande Police Shooting Leaves Three Officers Hurt , Suspect Dead</title>
+      <link>https://www.lawofficer.com/casa-grande-police-shooting/</link>
+      <description/>
+      <pubDate>Tue, 01 Dec 2026 03:30:00 +0000</pubDate>
+      <category>incident</category>
+      <source>lawofficer.com</source>
+    </item>
+    <item>
+      <title>Suspect dead , officer shot after pursuit in Antioch , California</title>
+      <link>https://bnonews.com/index.php/2026/11/suspect-dead-officer-shot-after-pursuit-in-antioch-california/</link>
+      <description/>
+      <pubDate>Mon, 30 Nov 2026 02:30:00 +0000</pubDate>
+      <category>incident</category>
+      <source>bnonews.com</source>
+    </item>
+    <item>
+      <title>CHP Officer Shot Multiple Times , Suspect Dead Following Stolen Vehicle Pursuit In Antioch</title>
+      <link>https://www.claycord.com/2026/11/29/chp-officer-shot-multiple-times-suspect-dead-following-stolen-vehicle-pursuit-in-antioch/</link>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 20:30:00 +0000</pubDate>
+      <category>incident</category>
+      <source>claycord.com</source>
+    </item>
     <item>
       <title>Georgia honor student Tyrie Howse to be laid to rest weeks after being fatally shot by police</title>
       <link>https://thegrio.com/2026/11/28/tyrie-howse-funeral-details/</link>
@@ -159,20 +183,20 @@
       <source>ibtimes.com</source>
     </item>
     <item>
-      <title>Police identify fallen Colorado officer killed in shootout that left suspect dead , 4 injured</title>
-      <link>https://www.fox5atlanta.com/news/police-identify-fallen-colorado-officer-killed-shootout-left-suspect-dead-4-injured</link>
-      <description/>
-      <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>fox5atlanta.com</source>
-    </item>
-    <item>
       <title>Spokane County Sheriff Office identifies deputies killed , critically injured in Spangle shooting</title>
       <link>https://www.khq.com/news/spokane-county-sheriffs-office-identifies-deputies-killed-critically-injured-in-spangle-shooting/article_796eba53-b46a-4bca-88ad-cbc576918b26.html</link>
       <description/>
       <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
       <category>incident</category>
       <source>khq.com</source>
+    </item>
+    <item>
+      <title>Police identify fallen Colorado officer killed in shootout that left suspect dead , 4 injured</title>
+      <link>https://www.fox5atlanta.com/news/police-identify-fallen-colorado-officer-killed-shootout-left-suspect-dead-4-injured</link>
+      <description/>
+      <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
+      <category>incident</category>
+      <source>fox5atlanta.com</source>
     </item>
     <item>
       <title>Osage County deputies shot in November incident honored with prestigious award</title>
@@ -381,30 +405,6 @@
       <pubDate>Thu, 22 Oct 2026 01:00:00 +0000</pubDate>
       <category>incident</category>
       <source>fox7austin.com</source>
-    </item>
-    <item>
-      <title>License plates honoring fallen Yarmouth officer killed in 2018 shooting have arrived</title>
-      <link>https://turnto10.com/news/local/license-plates-honoring-fallen-yarmouth-officer-killed-in-2018-shooting-have-arrived-sergeant-sean-gannon-massachusetts-police-officer-oct-21-2026</link>
-      <description/>
-      <pubDate>Wed, 21 Oct 2026 23:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>turnto10.com</source>
-    </item>
-    <item>
-      <title>Suspect dead after being shot by police outside Academy store in Humble , police say</title>
-      <link>https://abc13.com/post/suspect-dead-being-shot-police-outside-academy-store-humble-say/19965715/</link>
-      <description/>
-      <pubDate>Wed, 21 Oct 2026 23:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>abc13.com</source>
-    </item>
-    <item>
-      <title>Deputy killed in shootout is identified – KTBB News , Weather , Talk</title>
-      <link>https://ktbb.com/post/?p=1551359</link>
-      <description/>
-      <pubDate>Wed, 21 Oct 2026 22:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>ktbb.com</source>
     </item>
   </channel>
 </rss>
