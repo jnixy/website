@@ -5,14 +5,41 @@
     <link>https://jnix.netlify.app/police-shooting-research/</link>
     <description>Recent academic research on police shootings and use of deadly force</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:40:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:44:56 +0000</lastBuildDate>
     <item>
       <title>Viewing police body-worn camera video of use-of-force incidents: Does repeated or slow-motion viewing matter?</title>
       <link>https://doi.org/10.1037/lhb0000672</link>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Grant P Dunn et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Law and human behavior&lt;br&gt;&lt;p&gt;Determine if repeated or slow-motion viewing of body-worn camera videos of police use-of-force incidents influences viewers' assessments. Participants are more likely to agree that officers' beliefs about danger in a situation were reasonable after repeated viewings and when a viewing is in slow motion. In two preregistered experiments (N = 304 and 299), participants, recruited using the online survey recruitment platform Prolific, viewed body-worn camera video footage of four actual police use-...&lt;/p&gt;</description>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; G. Dunn et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Law and Human Behavior&lt;br&gt;&lt;p&gt;OBJECTIVE: Determine if repeated or slow-motion viewing of body-worn camera videos of police use-of-force incidents influences viewers' assessments. HYPOTHESES: Participants are more likely to agree that officers' beliefs about danger in a situation were reasonable after repeated viewings and when a viewing is in slow motion. METHOD: In two preregistered experiments (N = 304 and 299), participants, recruited using the online survey recruitment platform Prolific, viewed body-worn camera video foo...&lt;/p&gt;</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>research</category>
-      <source>Law and human behavior</source>
+      <source>Law and Human Behavior</source>
+      <priority>false</priority>
+    </item>
+    <item>
+      <title>Legal Consciousness and Critical Race Theory: Understanding Racialized Legal Alignment with Police</title>
+      <link>https://doi.org/10.1017/lsr.2026.10139</link>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Katie R. Billings &amp; Kathryne M. Young&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Law &amp; Society Review&lt;br&gt;&lt;p&gt;In this article, we theorize a counterpart to legal estrangement, which we call “legal alignment,” wherein white people’s perceptions of institutionalized racism translate into increased alignment with police. We draw on mixed-methods results from a survey administered at two colleges in 2008 and 2019 – a period marked by the Black Lives Matter Movement and social awareness of racialized police violence. Using vignettes, the survey examines participants’ legal consciousness regarding constitutio...&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>research</category>
+      <source>Law &amp; Society Review</source>
+      <priority>false</priority>
+    </item>
+    <item>
+      <title>Integrating Threat Assessment, Emotional Responses, and Police Actions: Insights From Dynamic Virtual Reality Simulations of High-Stakes Scenarios</title>
+      <link>https://doi.org/10.1177/10986111261499270</link>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Séolane Bouchoucha et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Police Quarterly&lt;br&gt;&lt;p&gt;Background Police use of force decisions are shaped by situational resistance, emotion elicitation mechanisms (e.g., threat appraisal), and emotional responses (e.g., subjective feelings), yet their joint contribution remains difficult to examine in real-world settings. Virtual reality (VR) offers a controlled environment to investigate how officers, under stress, assess threat and calibrate force in realistic situations. Method Fifty-eight Geneva police officers participated in six immersive VR...&lt;/p&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>research</category>
+      <source>Police Quarterly</source>
+      <priority>true</priority>
+    </item>
+    <item>
+      <title>A Quasi-Experimental Evaluation of Staggered Body-Worn Camera Deployment</title>
+      <link>https://doi.org/10.21428/cb6ab371.b125782e</link>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Victoria A. Sytsma et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Journal of Experimental Criminology&lt;br&gt;&lt;p&gt;This study examines the impact of a body-worn camera (BWC) program deployed by the Toronto Police Service. The evaluation measures BWC impact on complaints against officers; complaint outcomes; use of force against civilians and assaults against officers; and arrest patterns by crime type and racialized group. We use a staggered difference-in-differences design to estimate the average treatment effect on the treated (ATT), conditional on observed covariates that may confound the results. Models ...&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <category>research</category>
+      <source>Journal of Experimental Criminology</source>
       <priority>false</priority>
     </item>
     <item>
@@ -108,7 +135,7 @@
     <item>
       <title>Psychological Distress as a Mediator of the Association Between Racism-based Police Violence and Mental Health Help-Seeking Among Black and Hispanic Emerging Adults</title>
       <link>https://doi.org/10.1007/s40615-026-03194-6</link>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; R. Motley et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Journal of Racial and Ethnic Health Disparities</description>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Robert O. Motley Jr. et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Journal of Racial and Ethnic Health Disparities</description>
       <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
       <category>research</category>
       <source>Journal of Racial and Ethnic Health Disparities</source>
@@ -124,8 +151,8 @@
       <priority>false</priority>
     </item>
     <item>
-      <title>The effects of interview timing and body‐worn camera video review on completeness and accuracy of accounts of a lethal force scenario</title>
-      <link>https://doi.org/10.1111/1745-9133.70041</link>
+      <title>The effects of interview timing and body-worn camera video review on completeness and accuracy of accounts of a lethal force scenario</title>
+      <link>https://doi.org/10.21428/cb6ab371.8f17a5a8</link>
       <description>&lt;strong&gt;Authors:&lt;/strong&gt; Louise E. Porter et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Criminology &amp; Public Policy&lt;br&gt;&lt;p&gt;Research Summary How to optimize police officers’ accounts following a critical incident like an officer‐involved shooting has been debated in policy and scholarly literature. Although empirical research has begun to explore the impact of interview timing and viewing body‐worn camera (BWC) footage from the incident, no study has explored how timing interacts with BWC review to impact officers’ memory reports. The present study addressed this through a randomized controlled experiment. Police rec...&lt;/p&gt;</description>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
       <category>research</category>
@@ -175,6 +202,15 @@
       <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
       <category>research</category>
       <source>Policing &amp; Society</source>
+      <priority>false</priority>
+    </item>
+    <item>
+      <title>Fatal Police Pursuits and Neighborhood Opportunity—Interpreting and Acting on a Concentrated Harm</title>
+      <link>https://doi.org/10.1001/jamanetworkopen.2026.30589</link>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Hannah S. Laqueur&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; JAMA Network Open&lt;br&gt;&lt;p&gt;Elsewhere in JAMA Network Open, Bather and Goodman 1 ask whether neighborhood opportunity is associated with the incidence of fatal police pursuits across US counties. Linking the Childhood Opportunity Index to a national database of pursuit-related deaths from 2017 to 2021 and fitting negative binomial mixed-effects models, they found that counties in the lowest tier of neighborhood opportunity experienced a 63% higher incidence rate of fatal pursuits than the highest-opportunity counties, afte...&lt;/p&gt;</description>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
+      <category>research</category>
+      <source>JAMA Network Open</source>
       <priority>false</priority>
     </item>
     <item>
@@ -238,42 +274,6 @@
       <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
       <category>research</category>
       <source>Social Forces</source>
-      <priority>false</priority>
-    </item>
-    <item>
-      <title>Fatal Police Pursuits and Neighborhood Opportunity-Interpreting and Acting on a Concentrated Harm.</title>
-      <link>https://doi.org/10.1001/jamanetworkopen.2026.30589</link>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Hannah S Laqueur&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; JAMA network open</description>
-      <pubDate>Mon, 03 Aug 2026 00:00:00 +0000</pubDate>
-      <category>research</category>
-      <source>JAMA network open</source>
-      <priority>false</priority>
-    </item>
-    <item>
-      <title>Did the Police Killing of George Floyd Affect Adolescents’ Daily Well-being?</title>
-      <link>https://doi.org/10.1007/s10940-026-09686-2</link>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Nicolo P. Pinchak et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Journal of Quantitative Criminology&lt;br&gt;&lt;p&gt;Objectives The police killing of George Floyd on May 25, 2020, had widespread effects on American adults, and especially Black adults. Here, we investigate to what extent daily well-being of adolescents shifted systematically following the killing and assess heterogeneity at the intersection of gender and race. Methods We use a comparative interrupted time series design comparing within-person trends in daily fear, anger, emotional distress, and unsafety reported by a national sample of adolesce...&lt;/p&gt;</description>
-      <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
-      <category>research</category>
-      <source>Journal of Quantitative Criminology</source>
-      <priority>false</priority>
-    </item>
-    <item>
-      <title>A national examination of firearm injuries described as “suicide by cop” among injurious shootings by police</title>
-      <link>https://doi.org/10.1111/1745-9133.70031</link>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Rebecca L. Fix et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Criminology &amp; Public Policy&lt;br&gt;&lt;p&gt;Research Summary “Suicide by cop” (SbC) incidents—police‐involved shootings wherein an individual experiencing a mental health crisis engages in life‐threatening behavior with an aim of eliciting a lethal response from police—represent a critical intersection of policy and practice, mental health, and public safety in the United States. This study analyzes police‐involved shootings described as “SbC” compared with other police shootings involving people with mental and behavioral health conditio...&lt;/p&gt;</description>
-      <pubDate>Wed, 29 Jul 2026 00:00:00 +0000</pubDate>
-      <category>research</category>
-      <source>Criminology &amp; Public Policy</source>
-      <priority>true</priority>
-    </item>
-    <item>
-      <title>Non-fatal firearm violence across 17 US cities using police dashboard data, 2020–2025</title>
-      <link>https://doi.org/10.1016/j.pmedr.2026.103587</link>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Maureen Reindl Benjamins et al.&lt;br&gt;&lt;strong&gt;Journal:&lt;/strong&gt; Preventive Medicine Reports&lt;br&gt;&lt;p&gt;Objective: Non-fatal firearm violence is a substantial, but often overlooked, public health burden in the United States (US); however, local data infrastructure remains limited. We identified and summarized city-level public dashboards reporting non-fatal firearm violence. Methods: In this descriptive epidemiologic study, we searched for US cities with publicly available dashboards reporting local police-reported non-fatal firearm violence. We then compared violence counts, population-based rate...&lt;/p&gt;</description>
-      <pubDate>Wed, 29 Jul 2026 00:00:00 +0000</pubDate>
-      <category>research</category>
-      <source>Preventive Medicine Reports</source>
       <priority>false</priority>
     </item>
   </channel>

@@ -1,15 +1,48 @@
 {
-  "generated_at": "2026-11-30T18:40:05Z",
+  "generated_at": "2026-12-07T18:44:56Z",
   "stories": [
     {
       "title": "Viewing police body-worn camera video of use-of-force incidents: Does repeated or slow-motion viewing matter?",
       "url": "https://doi.org/10.1037/lhb0000672",
       "date": "2026-12-01T00:00:00Z",
-      "journal": "Law and human behavior",
-      "authors": "Grant P Dunn et al.",
-      "abstract": "Determine if repeated or slow-motion viewing of body-worn camera videos of police use-of-force incidents influences viewers' assessments. Participants are more likely to agree that officers' beliefs about danger in a situation were reasonable after repeated viewings and when a viewing is in slow motion. In two preregistered experiments (N = 304 and 299), participants, recruited using the online survey recruitment platform Prolific, viewed body-worn camera video footage of four actual police use-of-force incidents in which the suspect was either armed or unarmed. Each incident was viewed three times. The first and third viewings were at regular speed. The second viewing of each incident was either in slow motion or at regular speed. After each viewing, participants rated their agreement with the statement that the officer had reason to believe there was an immediate danger to themselves or others when they shot the suspect. After multiple viewings, participants were more likely to agree that an officer's beliefs about danger in a situation were reasonable when the suspect was armed but not when they were unarmed (ηp² = .67 and .71). Viewing these videos in slow motion amplified the increase in agreement that there was danger in the situation when the video showed an armed suspect, but this effect was inconsistent. Viewing body-worn camera footage multiple times changed viewers' agreement that the officer's beliefs about danger were reasonable. These findings have implications for how unbiased assessments of police use-of-force incidents should be conducted, with a focus on whether these assessments adhere to the U.S. standard set out in Graham v. Connor. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
-      "type": "journal-article",
+      "journal": "Law and Human Behavior",
+      "authors": "G. Dunn et al.",
+      "abstract": "OBJECTIVE: Determine if repeated or slow-motion viewing of body-worn camera videos of police use-of-force incidents influences viewers' assessments. HYPOTHESES: Participants are more likely to agree that officers' beliefs about danger in a situation were reasonable after repeated viewings and when a viewing is in slow motion. METHOD: In two preregistered experiments (N = 304 and 299), participants, recruited using the online survey recruitment platform Prolific, viewed body-worn camera video footage of four actual police use-of-force incidents in which the suspect was either armed or unarmed. Each incident was viewed three times. The first and third viewings were at regular speed. The second viewing of each incident was either in slow motion or at regular speed. After each viewing, participants rated their agreement with the statement that the officer had reason to believe there was an immediate danger to themselves or others when they shot the suspect. RESULTS: After multiple viewings, participants were more likely to agree that an officer's beliefs about danger in a situation were reasonable when the suspect was armed but not when they were unarmed (ηp² = .67 and .71). Viewing these videos in slow motion amplified the increase in agreement that there was danger in the situation when the video showed an armed suspect, but this effect was inconsistent. CONCLUSIONS: Viewing body-worn camera footage multiple times changed viewers' agreement that the officer's beliefs about danger were reasonable. These findings have implications for how unbiased assessments of police use-of-force incidents should be conducted, with a focus on whether these assessments adhere to the U.S. standard set out in Graham v. Connor. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+      "type": "article",
       "doi": "10.1037/lhb0000672",
+      "priority": false
+    },
+    {
+      "title": "Legal Consciousness and Critical Race Theory: Understanding Racialized Legal Alignment with Police",
+      "url": "https://doi.org/10.1017/lsr.2026.10139",
+      "date": "2026-12-01T00:00:00Z",
+      "journal": "Law & Society Review",
+      "authors": "Katie R. Billings & Kathryne M. Young",
+      "abstract": "In this article, we theorize a counterpart to legal estrangement, which we call “legal alignment,” wherein white people’s perceptions of institutionalized racism translate into increased alignment with police. We draw on mixed-methods results from a survey administered at two colleges in 2008 and 2019 – a period marked by the Black Lives Matter Movement and social awareness of racialized police violence. Using vignettes, the survey examines participants’ legal consciousness regarding constitutional rights in police encounters. Distinct patterns emerged between cohorts: In 2008, cultural capital was significantly associated with police compliance while racialized identities were not. In 2019, these results reversed: Black and Latine respondents expressed less willingness to comply than white and Asian respondents, and cultural capital ceased to predict compliance. In 2019 compared to 2008, Black respondents showed the largest decrease in compliance, while white respondents showed the largest increase. Respondents’ justifications shed light on these trends. In 2019 versus 2008, Black and Latine respondents justified their rights assertions with more distrust reasoning; white respondents justified their compliance with more trust reasoning. Bridging legal consciousness with critical race theory, we identify “legal alignment,” wherein heightened awareness of racialized policing translated into increased white trust in and compliance with police requests.",
+      "type": "article",
+      "doi": "10.1017/lsr.2026.10139",
+      "priority": false
+    },
+    {
+      "title": "Integrating Threat Assessment, Emotional Responses, and Police Actions: Insights From Dynamic Virtual Reality Simulations of High-Stakes Scenarios",
+      "url": "https://doi.org/10.1177/10986111261499270",
+      "date": "2026-11-29T00:00:00Z",
+      "journal": "Police Quarterly",
+      "authors": "Séolane Bouchoucha et al.",
+      "abstract": "Background Police use of force decisions are shaped by situational resistance, emotion elicitation mechanisms (e.g., threat appraisal), and emotional responses (e.g., subjective feelings), yet their joint contribution remains difficult to examine in real-world settings. Virtual reality (VR) offers a controlled environment to investigate how officers, under stress, assess threat and calibrate force in realistic situations. Method Fifty-eight Geneva police officers participated in six immersive VR scenarios involving escalating levels of citizen resistance. Officers interacted with a virtual suspect and were free to select from available preventive or coercive responses. Measures included threat appraisal; self-reported emotions (stress, anger, surprise, disappointment, and anxiety during the interaction; satisfaction and regret at the end of the intervention); emotional competencies (emotion recognition and understanding); preventive behaviors, and verbal and physical use of force. Results Resistance level emerged as the primary driver of both verbal and physical use of force decisions. While absolute physical force increased with the level of resistance, both physical and verbal force proportionality decreased at higher resistance levels, reflecting a tendency toward lower-than-normative force. Preventive behaviors followed a curvilinear pattern, peaking at intermediate resistance levels. Emotional competencies showed no significant associations with force use or preventive actions. Emotional effects were generally modest; however, the emotion “surprise” partially mediated the relationship between threat appraisal and force use. Scenario order significantly influenced perceived threat, suggesting anchoring and availability effects in threat assessment. Conclusion Police use of force decisions are primarily determined by emotion elicitation (i.e., perceived threat intensity), with emotional responses functioning as secondary rather than primary drivers of action. The findings highlight the value of VR-based training for calibrating proportional force, enhancing awareness of emotional influences, and structuring scenario sequencing to support learning under high-risk conditions.",
+      "type": "article",
+      "doi": "10.1177/10986111261499270",
+      "priority": true
+    },
+    {
+      "title": "A Quasi-Experimental Evaluation of Staggered Body-Worn Camera Deployment",
+      "url": "https://doi.org/10.21428/cb6ab371.b125782e",
+      "date": "2026-11-26T00:00:00Z",
+      "journal": "Journal of Experimental Criminology",
+      "authors": "Victoria A. Sytsma et al.",
+      "abstract": "This study examines the impact of a body-worn camera (BWC) program deployed by the Toronto Police Service. The evaluation measures BWC impact on complaints against officers; complaint outcomes; use of force against civilians and assaults against officers; and arrest patterns by crime type and racialized group. We use a staggered difference-in-differences design to estimate the average treatment effect on the treated (ATT), conditional on observed covariates that may confound the results. Models estimate both overall and cohort-specific effects to assess whether effects vary by point at which each police division deployed BWCs. The BWC program had no significant overall effect on any outcome examined. Most cohorts likewise showed null effects, though some cohorts experienced increases in unsubstantiated complaints and violent crime arrests, and decreases in assaults against officers. In comparing our findings to the extant research evidence, we conclude that the effect of BWCs is context- and outcome-specific.",
+      "type": "article",
+      "doi": "10.21428/cb6ab371.b125782e",
       "priority": false
     },
     {
@@ -127,7 +160,7 @@
       "url": "https://doi.org/10.1007/s40615-026-03194-6",
       "date": "2026-10-03T00:00:00Z",
       "journal": "Journal of Racial and Ethnic Health Disparities",
-      "authors": "R. Motley et al.",
+      "authors": "Robert O. Motley Jr. et al.",
       "abstract": "",
       "type": "article",
       "doi": "10.1007/s40615-026-03194-6",
@@ -145,14 +178,14 @@
       "priority": false
     },
     {
-      "title": "The effects of interview timing and body‐worn camera video review on completeness and accuracy of accounts of a lethal force scenario",
-      "url": "https://doi.org/10.1111/1745-9133.70041",
+      "title": "The effects of interview timing and body-worn camera video review on completeness and accuracy of accounts of a lethal force scenario",
+      "url": "https://doi.org/10.21428/cb6ab371.8f17a5a8",
       "date": "2026-09-24T00:00:00Z",
       "journal": "Criminology & Public Policy",
       "authors": "Louise E. Porter et al.",
       "abstract": "Research Summary How to optimize police officers’ accounts following a critical incident like an officer‐involved shooting has been debated in policy and scholarly literature. Although empirical research has begun to explore the impact of interview timing and viewing body‐worn camera (BWC) footage from the incident, no study has explored how timing interacts with BWC review to impact officers’ memory reports. The present study addressed this through a randomized controlled experiment. Police recruits (N = 166) wore a BWC and participated in a live armed‐offender role‐play simulation. Recruits were randomly assigned to an interview about the scenario either on the same day and several days later, or only several days later, and to either watch or not watch their BWC video directly before their interview. We tested the effects of timing (delay–between‐subjects and repeated interview–within‐subjects) and video review on the amount and accuracy of two categories of details: details from the encounter with the offender (encounter‐phase details) and details outside of this encounter phase (non‐encounter‐phase details). Delay did not significantly impact recruits’ accounts. Repeating the interview yielded more details than first interviews, and watching BWC improved accuracy. However, these effects were confined to non‐encounter‐phase details. Policy Implications The findings have implications for policy and practice regarding the timing and review of BWC footage when interviewing police officers after critical incidents. Our findings showed that the effects of these practices, particularly BWC, depend on the context of the information being reported. Policies allowing officers to view their BWC video footage before giving a statement are likely to support more complete accounts but will not necessarily be beneficial to determining the reasonableness of officers’ actions. We caution against reviewing BWC before an initial statement is captured, as well as delaying interviews, if the officers’ perspective is the priority.",
       "type": "article",
-      "doi": "10.1111/1745-9133.70041",
+      "doi": "10.21428/cb6ab371.8f17a5a8",
       "priority": true
     },
     {
@@ -208,6 +241,17 @@
       "abstract": "The widespread adoption of body-worn cameras (BWCs) has transformed the landscape of police visibility. While BWCs are commonly understood as technologies for evidence collection and police accountability, less attention has been paid to how police officers themselves understand the technology as a means of responding to citizen journalism. Drawing on interviews with frontline officers from one of Canada's largest municipal police services, this paper examines how officers understand and mobilise BWCs in relation to citizen-recorded footage. Participants commonly described citizen journalism as producing incomplete or misleading representations of police work while positioning BWC footage as more complete, more credible, and more likely to become the authoritative account of contested police-citizen encounters. Drawing on visibility theory and visual criminology, we argue that BWCs and citizen journalism constitute competing visibility regimes through which different visual constructions of police-citizen encounters are produced. We conclude that the significance of BWCs lies not simply in their ability to record police work, but in officers’ belief that police-generated footage possesses the greatest capacity to acquire institutional recognition and visual authority.",
       "type": "article",
       "doi": "10.1080/10439463.2026.2724367",
+      "priority": false
+    },
+    {
+      "title": "Fatal Police Pursuits and Neighborhood Opportunity—Interpreting and Acting on a Concentrated Harm",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.30589",
+      "date": "2026-08-26T00:00:00Z",
+      "journal": "JAMA Network Open",
+      "authors": "Hannah S. Laqueur",
+      "abstract": "Elsewhere in JAMA Network Open, Bather and Goodman 1 ask whether neighborhood opportunity is associated with the incidence of fatal police pursuits across US counties. Linking the Childhood Opportunity Index to a national database of pursuit-related deaths from 2017 to 2021 and fitting negative binomial mixed-effects models, they found that counties in the lowest tier of neighborhood opportunity experienced a 63% higher incidence rate of fatal pursuits than the highest-opportunity counties, after adjustment for urbanicity, demographic composition, and county violent crime. They found a similar positive association across the index's education, health and environment, and social and economic domains. That fatal pursuits are unevenly distributed across the landscape of opportunity is in many ways unsurprising. The finding sits within a substantial literature consistently showing that police-related harms, including use of force and fatal shootings, are spatially concentrated in disadvantaged communities. 2 Bather and Goodman 1 extend this literature to vehicular pursuits and from single cities to a national panel of counties. The harder question is what such concentration identifies. Part of the difficulty is measurement. A county's opportunity score is a coarse summary of the neighborhood social and structural conditions the Childhood Opportunity Index is built to measure. County aggregation masks substantial heterogeneity. Cook County, Illinois, for example, scores as moderate even though nearly half its children live in census tracts at the very low or very high extremes of neighborhood opportunity. 3 And because the index ranks by the share of the nation's children below a given score, the authors' low category (the bottom 40% of the population of children in the United States) includes roughly three-quarters of all counties. 1,3 Finer analysis is constrained by sparsity in the outcome. In their data, nearly 90% of county-years had no fatal pursuits. The outcome measure is also incomplete. First, reporting shows that pursuit-related deaths are not fully counted. 4 The most comprehensive count of fatal pursuits, the database that Bather and Goodman 1 rely on in their study, was assembled by San Francisco Chronicle journalists, merging federal crash records with court files and news reports. Over the study period, their count exceeded the federal tally by at least 662 deaths (more than one-fifth of the total). 4 A pursuit death can go uncounted if police do not report it and it is not covered by a local outlet. If those gaps are widest in poorer, more rural counties, where journalism is plausibly more sparse, the observed concentration may understate the true disparity. More importantly, the pursuits themselves are not counted. The United States maintains no national system that records police pursuits or the nonfatal injuries that they produce, and many states do not require reporting. 5 As Bather and Goodman 1 note, this absence precludes distinguishing exposure from lethality. A county's observed fatal-pursuit count is the product of 2 unobserved quantities: the number of pursuits conducted and the probability that a given pursuit ends in death. A higher count in low-opportunity counties is consistent with more pursuits at an identical per-pursuit fatality rate (an exposure difference) and with the same number of pursuits at a higher fatality rate (a lethality difference). These 2 carry different implications. Mandatory, standardized reporting would supply the missing denominator, and, because pursuits are far more common than the deaths they cause, would also make possible the neighborhood-scale analyses that the rarity of fatal events forecloses.",
+      "type": "article",
+      "doi": "10.1001/jamanetworkopen.2026.30589",
       "priority": false
     },
     {
@@ -285,17 +329,6 @@
       "abstract": "This project assessed parental stress in 2020 and 2021, during a period of racial trauma marked by high-profile, race-motivated murders of people of color. We leveraged the Contextual Model of Family Stress Re-Imaged to understand parents' stress about children's interactions with police in the context of racism. Findings indicate higher policing stress among Black parents. To measure racism, we assessed county-level racial segregation and socio-economic privilege, respondents' perceptions of community climate, discrimination experiences, and the salience of George Floyd's murder and its aftermath in their lives. The associations between Black race and discrimination experiences on the one hand and parent policing stress on the other were both direct and indirect. Black respondents and those who experienced more discrimination found more salience in the racialized milieu after George Floyd's murder, and this was directly associated with more parent policing stress. Other indicators of racism were associated with parent policing stress indirectly. Those living in more socio-economically privileged contexts reported a more favorable community climate, and this was associated with less policing stress. Those living in more racially segregated contexts experienced the racialized milieu as more salient which was linked to more policing stress. These findings suggest marginalizing contexts of racism are risk factors for Black parents' compromised well-being.",
       "type": "article",
       "doi": "10.1093/sf/soag101",
-      "priority": false
-    },
-    {
-      "title": "Fatal Police Pursuits and Neighborhood Opportunity-Interpreting and Acting on a Concentrated Harm.",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2026.30589",
-      "date": "2026-08-03T00:00:00Z",
-      "journal": "JAMA network open",
-      "authors": "Hannah S Laqueur",
-      "abstract": "",
-      "type": "journal-article",
-      "doi": "10.1001/jamanetworkopen.2026.30589",
       "priority": false
     },
     {
@@ -479,7 +512,7 @@
       "url": "https://doi.org/10.1108/pijpsm-02-2026-0052",
       "date": "2026-06-22T00:00:00Z",
       "journal": "Policing An International Journal",
-      "authors": "David Tyler & Edward R. Maguire",
+      "authors": "David H. F. Tyler & Edward R. Maguire",
       "abstract": "Purpose Social media provides a valuable framework for understanding public sentiment on social issues and institutions, including the police. This paper investigates changes in the salience of (i.e. the proportion of tweets referencing police) and sentiment toward the police during the 2017 Phoenix Trump rally, an event where police deployed less-lethal weapons against protesters, journalists and onlookers without warning. Design/methodology/approach Drawing on tweets posted during the rally, we conducted descriptive analyses and applied micro-level interrupted time series models to examine shifts in both the salience of and sentiment toward the police throughout the event. Findings Analyzing over 440,000 tweets, we found a 226% spike in police salience after police used force against the crowd. This coincided with a significant rise in negative sentiment and an immediate and prolonged decline in positive sentiment toward police. Originality/value The findings offer insights into the impact of police actions on public discourse and expressed sentiment on social media.",
       "type": "article",
       "doi": "10.1108/pijpsm-02-2026-0052",
