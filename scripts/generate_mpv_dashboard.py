@@ -211,7 +211,10 @@ def download_mpv_csv(share_url=MPV_SHARE_URL):
 
     page = session.get(share_url, timeout=REQUEST_TIMEOUT)
     page.raise_for_status()
-    match = re.search(r'urlWithParams: "([^"]+)"', page.text)
+    # The page has written this both as an object property
+    # (`urlWithParams: "..."`, through 2026-11-09) and as a variable
+    # (`var urlWithParams = "..."`, from 2026-11-16); accept either.
+    match = re.search(r'urlWithParams\s*[:=]\s*"([^"]+)"', page.text)
     if not match:
         raise ValueError(
             "Couldn't find the data URL on the Airtable share page — the page format "

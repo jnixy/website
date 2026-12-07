@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-30T19:42:30Z",
-  "total_incidents": 87,
+  "generated_at": "2026-12-06T15:58:31Z",
+  "total_incidents": 90,
   "reviewed_count": 87,
-  "total_sources": 249,
+  "total_sources": 264,
   "date_range": {
     "earliest": "2026-01-05",
-    "latest": "2026-11-24"
+    "latest": "2026-11-30"
   },
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 87,
+    "current_year_to_date": 88,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 334
+    "as_of_day_of_year": 340
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 87
+      "count": 88
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 57
+      "count": 58
     },
     {
       "label": "injured-survived",
@@ -31,7 +31,7 @@
     },
     {
       "label": "unknown",
-      "count": 11
+      "count": 12
     },
     {
       "label": "unharmed",
@@ -39,13 +39,13 @@
     },
     {
       "label": "injured-euthanized",
-      "count": 1
+      "count": 2
     }
   ],
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 41
+      "count": 43
     },
     {
       "label": "unrelated call response",
@@ -53,7 +53,7 @@
     },
     {
       "label": "warrant service",
-      "count": 9
+      "count": 10
     },
     {
       "label": "welfare check",
@@ -83,7 +83,7 @@
   "agency_type_breakdown": [
     {
       "label": "municipal PD",
-      "count": 60
+      "count": 63
     },
     {
       "label": "county SO",
@@ -155,6 +155,11 @@
       "count": 3
     },
     {
+      "state": "IN",
+      "name": "Indiana",
+      "count": 3
+    },
+    {
       "state": "WA",
       "name": "Washington",
       "count": 2
@@ -177,11 +182,6 @@
     {
       "state": "MO",
       "name": "Missouri",
-      "count": 2
-    },
-    {
-      "state": "IN",
-      "name": "Indiana",
       "count": 2
     },
     {
@@ -233,11 +233,21 @@
       "state": "AL",
       "name": "Alabama",
       "count": 1
+    },
+    {
+      "state": "MA",
+      "name": "Massachusetts",
+      "count": 1
+    },
+    {
+      "state": "OK",
+      "name": "Oklahoma",
+      "count": 1
     }
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 77,
+    "media": 80,
     "official": 5,
     "both": 5
   },
@@ -268,6 +278,28 @@
     }
   ],
   "recent_incidents": [
+    {
+      "incident_date": "2026-11-30",
+      "date_precision": "day",
+      "city": "Evansville",
+      "state": "IN",
+      "agency_name": "Evansville Police Department",
+      "circumstance": "warrant service",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "no",
+      "summary": "Evansville police shot and killed a dog named Phoenix during warrant service at a residence on West Oregon Street. Police said the dog escaped its kennel and was close behind an officer, who fired out of concern for officer safety; the family disputes the account, saying the dog was friendly and was shot without provocation.",
+      "source_url": "https://www.14news.com/2026/12/03/evansville-family-seeks-answers-after-police-shoot-dog-during-warrant-service/",
+      "source_name": "WFIE | 14 News",
+      "additional_sources": [
+        "https://www.14news.com/video/2026/12/03/evansville-family-seeks-answers-after-police-shoot-dog-during-warrant-service/",
+        "https://www.tristatehomepage.com/news/local-news/vanderburgh-county/evansville-news/dog-killed-by-epd-officer-during-warrant-investigation/amp/"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": false
+    },
     {
       "incident_date": "2026-11-24",
       "date_precision": "day",
@@ -331,7 +363,9 @@
       "additional_sources": [
         "https://www.binghamtonhomepage.com/news/binghamton-police-shoot-and-kill-charging-dog/",
         "https://www.wbng.com/video/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton/",
-        "https://www.wbng.com/video/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton-2/"
+        "https://www.wbng.com/video/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton-2/",
+        "https://www.binghamtonhomepage.com/news/top-stories/kraham-condemns-tree-lighting-protests-threatening-graffiti/amp/",
+        "https://wisevoter.com/world/us/ny/binghamton/2026/12/01/binghamton-council-seeks-answers-police-dog-shooting"
       ],
       "discovery": "media",
       "official_url": "",
@@ -904,29 +938,6 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-17",
-      "date_precision": "day",
-      "city": "Philadelphia",
-      "state": "PA",
-      "agency_name": "Philadelphia Sheriff's Office",
-      "circumstance": "warrant service",
-      "dog_outcome": "unknown",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "A Philadelphia Sheriff's deputy serving a warrant on Colony Drive in Northeast Philadelphia shot a dog that had bitten the deputy several times on Thursday. The dog's condition was not reported.",
-      "source_url": "https://www.cbsnews.com/philadelphia/video/philadelphia-sheriffs-deputy-shoots-dog-after-being-bit-police-source-says/",
-      "source_name": "CBS News",
-      "additional_sources": [
-        "https://www.cbsnews.com/philadelphia/news/sheriffs-deputy-shoots-dog-bite/",
-        "https://hoodline.com/2026/09/dog-bites-philly-sheriff-s-deputy-repeatedly-deputy-opens-fire-on-colony-drive/",
-        "https://www.yahoo.com/news/videos/philadelphia-sheriffs-deputy-shoots-dog-211700757.html"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "medium",
       "reviewed": true
     }
   ]

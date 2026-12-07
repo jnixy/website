@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-11-30T18:59:08Z",
+  "generated_at": "2026-12-06T15:32:45Z",
   "stories": [
+    {
+      "title": "Casa Grande Police Shooting Leaves Three Officers Hurt , Suspect Dead",
+      "url": "https://www.lawofficer.com/casa-grande-police-shooting/",
+      "description": "",
+      "date": "2026-12-01T03:30:00Z",
+      "source": "lawofficer.com",
+      "category": "incident"
+    },
+    {
+      "title": "Suspect dead , officer shot after pursuit in Antioch , California",
+      "url": "https://bnonews.com/index.php/2026/11/suspect-dead-officer-shot-after-pursuit-in-antioch-california/",
+      "description": "",
+      "date": "2026-11-30T02:30:00Z",
+      "source": "bnonews.com",
+      "category": "incident"
+    },
+    {
+      "title": "CHP Officer Shot Multiple Times , Suspect Dead Following Stolen Vehicle Pursuit In Antioch",
+      "url": "https://www.claycord.com/2026/11/29/chp-officer-shot-multiple-times-suspect-dead-following-stolen-vehicle-pursuit-in-antioch/",
+      "description": "",
+      "date": "2026-11-29T20:30:00Z",
+      "source": "claycord.com",
+      "category": "incident"
+    },
     {
       "title": "Georgia honor student Tyrie Howse to be laid to rest weeks after being fatally shot by police",
       "url": "https://thegrio.com/2026/11/28/tyrie-howse-funeral-details/",
@@ -154,19 +178,19 @@
       "category": "incident"
     },
     {
-      "title": "Police identify fallen Colorado officer killed in shootout that left suspect dead , 4 injured",
-      "url": "https://www.fox5atlanta.com/news/police-identify-fallen-colorado-officer-killed-shootout-left-suspect-dead-4-injured",
-      "description": "",
-      "date": "2026-11-07T06:00:00Z",
-      "source": "fox5atlanta.com",
-      "category": "incident"
-    },
-    {
       "title": "Spokane County Sheriff Office identifies deputies killed , critically injured in Spangle shooting",
       "url": "https://www.khq.com/news/spokane-county-sheriffs-office-identifies-deputies-killed-critically-injured-in-spangle-shooting/article_796eba53-b46a-4bca-88ad-cbc576918b26.html",
       "description": "",
       "date": "2026-11-07T06:00:00Z",
       "source": "khq.com",
+      "category": "incident"
+    },
+    {
+      "title": "Police identify fallen Colorado officer killed in shootout that left suspect dead , 4 injured",
+      "url": "https://www.fox5atlanta.com/news/police-identify-fallen-colorado-officer-killed-shootout-left-suspect-dead-4-injured",
+      "description": "",
+      "date": "2026-11-07T06:00:00Z",
+      "source": "fox5atlanta.com",
       "category": "incident"
     },
     {
@@ -1575,30 +1599,6 @@
       "description": "",
       "date": "2026-08-20T03:00:00Z",
       "source": "wbaltv.com",
-      "category": "incident"
-    },
-    {
-      "title": "Family of L . A . man killed by ICE agent seeks grand jury investigation",
-      "url": "https://www.latimes.com/california/story/2026-08-17/keith-porter-jr-family-ice-agent-shooting-grand-jury-investigation",
-      "description": "",
-      "date": "2026-08-18T02:15:00Z",
-      "source": "latimes.com",
-      "category": "incident"
-    },
-    {
-      "title": "TPD sasy suspect shot by officer after he pointed crossbow at police",
-      "url": "https://fox23.com/news/local/tpd-say-suspect-shot-by-officer-after-he-pointed-crossbow-at-police",
-      "description": "",
-      "date": "2026-08-17T21:15:00Z",
-      "source": "fox23.com",
-      "category": "incident"
-    },
-    {
-      "title": "TPD say suspect shot by officer after he pointed crossbow at police",
-      "url": "https://ktul.com/news/local/tpd-say-suspect-shot-by-officer-after-he-pointed-crossbow-at-police-08-17-2026",
-      "description": "",
-      "date": "2026-08-17T20:45:00Z",
-      "source": "ktul.com",
       "category": "incident"
     }
   ]
