@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T20:00:15Z",
+  "generated_at": "2026-12-07T20:19:31Z",
   "source": "Mapping Police Violence (mappingpoliceviolence.org)",
-  "source_last_incident_date": "2026-11-16",
+  "source_last_incident_date": "2026-11-23",
   "scope": "NOTE: Incidents involving a firearm (MPV 'Cause of death' contains Gunshot)",
   "stats": {
-    "total_incidents": 15089,
+    "total_incidents": 15106,
     "current_year": 2026,
     "prior_year": 2025,
-    "as_of_date": "2026-11-16",
+    "as_of_date": "2026-11-23",
     "lag_days": 14,
-    "current_year_to_date": 995,
-    "prior_year_same_point": 1013
+    "current_year_to_date": 1012,
+    "prior_year_same_point": 1038
   },
   "yearly_counts": [
     {
@@ -67,7 +67,7 @@
     },
     {
       "year": 2026,
-      "count": 995
+      "count": 1012
     }
   ],
   "cumulative_trajectory": {
@@ -184,7 +184,7 @@
           782,
           860,
           946,
-          995,
+          1012,
           null
         ]
       }
@@ -249,8 +249,8 @@
         2,
         4,
         3,
-        1,
-        0,
+        5,
+        3,
         0,
         0,
         0,
@@ -359,7 +359,7 @@
         3,
         1,
         4,
-        0,
+        4,
         0,
         0,
         0,
@@ -414,7 +414,7 @@
         5,
         5,
         3,
-        0,
+        2,
         0,
         0,
         0,
@@ -469,7 +469,7 @@
         4,
         5,
         2,
-        0,
+        2,
         0,
         0,
         0,
@@ -524,7 +524,7 @@
         1,
         2,
         5,
-        0,
+        1,
         0,
         0,
         0,
@@ -579,7 +579,7 @@
         3,
         2,
         4,
-        0,
+        1,
         0,
         0,
         0,
@@ -642,27 +642,27 @@
   "race_breakdown": [
     {
       "label": "White",
-      "count": 7011
+      "count": 7040
     },
     {
       "label": "Black",
-      "count": 3816
+      "count": 3827
     },
     {
       "label": "Hispanic",
-      "count": 2748
+      "count": 2756
     },
     {
       "label": "Unknown",
-      "count": 949
+      "count": 915
     },
     {
       "label": "Asian",
-      "count": 241
+      "count": 242
     },
     {
       "label": "Native American",
-      "count": 231
+      "count": 233
     },
     {
       "label": "Pacific Islander",
@@ -672,33 +672,33 @@
   "armed_status_breakdown": [
     {
       "label": "Allegedly Armed",
-      "count": 11449
+      "count": 11478
     },
     {
       "label": "Unclear/Unknown",
-      "count": 1529
+      "count": 1519
     },
     {
       "label": "Unarmed",
-      "count": 1342
+      "count": 1341
     },
     {
       "label": "Vehicle",
-      "count": 769
+      "count": 768
     }
   ],
   "encounter_breakdown": [
     {
       "label": "Part 1 Violent Crime",
-      "count": 4263
+      "count": 4274
     },
     {
       "label": "Person With A Weapon",
-      "count": 2829
+      "count": 2828
     },
     {
       "label": "Other Non-Violent Offense",
-      "count": 2190
+      "count": 2193
     },
     {
       "label": "Traffic Stop",
@@ -706,19 +706,19 @@
     },
     {
       "label": "Domestic Disturbance",
-      "count": 1246
+      "count": 1249
     },
     {
       "label": "Mental Health/Welfare Check",
-      "count": 1141
+      "count": 1142
     },
     {
       "label": "Not Reported",
-      "count": 980
+      "count": 979
     },
     {
       "label": "Other Crimes Against People",
-      "count": 830
+      "count": 831
     },
     {
       "label": "Other",
@@ -728,23 +728,23 @@
   "weapon_breakdown": [
     {
       "label": "Gun",
-      "count": 7863
+      "count": 7885
     },
     {
       "label": "Edged Weapon",
-      "count": 2595
+      "count": 2599
     },
     {
       "label": "Unknown Weapon",
-      "count": 1529
+      "count": 1519
     },
     {
       "label": "Unarmed",
-      "count": 1342
+      "count": 1341
     },
     {
       "label": "Vehicle",
-      "count": 769
+      "count": 768
     },
     {
       "label": "Other",
@@ -752,7 +752,7 @@
     },
     {
       "label": "Replica",
-      "count": 183
+      "count": 186
     },
     {
       "label": "Gun,Vehicle",
@@ -765,42 +765,42 @@
       "count": 93,
       "population": 622018,
       "rate_per_100k": 14.95,
-      "disparity_vs_white": 4.09
+      "disparity_vs_white": 4.07
     },
     {
       "race": "Native American",
-      "count": 231,
+      "count": 233,
       "population": 2251699,
-      "rate_per_100k": 10.26,
-      "disparity_vs_white": 2.81
+      "rate_per_100k": 10.35,
+      "disparity_vs_white": 2.82
     },
     {
       "race": "Black",
-      "count": 3816,
+      "count": 3827,
       "population": 39940338,
-      "rate_per_100k": 9.55,
+      "rate_per_100k": 9.58,
       "disparity_vs_white": 2.61
     },
     {
       "race": "Hispanic",
-      "count": 2748,
+      "count": 2756,
       "population": 62080044,
-      "rate_per_100k": 4.43,
+      "rate_per_100k": 4.44,
       "disparity_vs_white": 1.21
     },
     {
       "race": "White",
-      "count": 7011,
+      "count": 7040,
       "population": 191697647,
-      "rate_per_100k": 3.66,
+      "rate_per_100k": 3.67,
       "disparity_vs_white": 1.0
     },
     {
       "race": "Asian",
-      "count": 241,
+      "count": 242,
       "population": 19618719,
       "rate_per_100k": 1.23,
-      "disparity_vs_white": 0.34
+      "disparity_vs_white": 0.33
     }
   ],
   "arrest_rate_trend": {
@@ -1067,9 +1067,9 @@
     {
       "state": "NM",
       "name": "New Mexico",
-      "count": 313,
+      "count": 314,
       "population": 2117522,
-      "rate_per_million": 147.81
+      "rate_per_million": 148.29
     },
     {
       "state": "AK",
@@ -1144,9 +1144,9 @@
     {
       "state": "AR",
       "name": "Arkansas",
-      "count": 203,
+      "count": 204,
       "population": 3011524,
-      "rate_per_million": 67.41
+      "rate_per_million": 67.74
     },
     {
       "state": "ID",
@@ -1158,16 +1158,16 @@
     {
       "state": "MO",
       "name": "Missouri",
-      "count": 390,
+      "count": 391,
       "population": 6154913,
-      "rate_per_million": 63.36
+      "rate_per_million": 63.53
     },
     {
       "state": "TN",
       "name": "Tennessee",
-      "count": 415,
+      "count": 416,
       "population": 6910840,
-      "rate_per_million": 60.05
+      "rate_per_million": 60.2
     },
     {
       "state": "LA",
@@ -1186,9 +1186,9 @@
     {
       "state": "KY",
       "name": "Kentucky",
-      "count": 251,
+      "count": 252,
       "population": 4505836,
-      "rate_per_million": 55.71
+      "rate_per_million": 55.93
     },
     {
       "state": "AL",
@@ -1221,9 +1221,9 @@
     {
       "state": "CA",
       "name": "California",
-      "count": 2043,
+      "count": 2046,
       "population": 39538223,
-      "rate_per_million": 51.67
+      "rate_per_million": 51.75
     },
     {
       "state": "WA",
@@ -1235,16 +1235,16 @@
     {
       "state": "TX",
       "name": "Texas",
-      "count": 1470,
+      "count": 1474,
       "population": 29145505,
-      "rate_per_million": 50.44
+      "rate_per_million": 50.57
     },
     {
       "state": "KS",
       "name": "Kansas",
-      "count": 147,
+      "count": 148,
       "population": 2937880,
-      "rate_per_million": 50.04
+      "rate_per_million": 50.38
     },
     {
       "state": "ME",
@@ -1256,9 +1256,9 @@
     {
       "state": "FL",
       "name": "Florida",
-      "count": 1061,
+      "count": 1063,
       "population": 21538187,
-      "rate_per_million": 49.26
+      "rate_per_million": 49.35
     },
     {
       "state": "SC",
@@ -1277,9 +1277,9 @@
     {
       "state": "IN",
       "name": "Indiana",
-      "count": 301,
+      "count": 302,
       "population": 6785528,
-      "rate_per_million": 44.36
+      "rate_per_million": 44.51
     },
     {
       "state": "NC",
@@ -1382,9 +1382,9 @@
     {
       "state": "MN",
       "name": "Minnesota",
-      "count": 145,
+      "count": 146,
       "population": 5706494,
-      "rate_per_million": 25.41
+      "rate_per_million": 25.58
     },
     {
       "state": "NJ",
@@ -1445,11 +1445,11 @@
     },
     {
       "label": "United States Marshals Service",
-      "count": 124
+      "count": 123
     },
     {
       "label": "San Antonio Police Department",
-      "count": 107
+      "count": 108
     },
     {
       "label": "Las Vegas Metro Police Department",
