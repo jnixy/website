@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T15:58:31Z",
+  "generated_at": "2026-12-07T20:11:26Z",
   "total_incidents": 90,
   "reviewed_count": 87,
-  "total_sources": 264,
+  "total_sources": 266,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-11-30"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 88,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 340
+    "as_of_day_of_year": 341
   },
   "yearly_counts": [
     {
@@ -247,9 +247,9 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 80,
+    "media": 79,
     "official": 5,
-    "both": 5
+    "both": 6
   },
   "official_coverage": [
     {
@@ -263,6 +263,12 @@
       "agency_name": "Philadelphia Police Department",
       "official": 4,
       "media_covered": 0
+    },
+    {
+      "ref_prefix": "CCA",
+      "agency_name": "Cincinnati Police Department",
+      "official": 1,
+      "media_covered": 1
     },
     {
       "ref_prefix": "DC",
@@ -365,7 +371,8 @@
         "https://www.wbng.com/video/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton/",
         "https://www.wbng.com/video/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton-2/",
         "https://www.binghamtonhomepage.com/news/top-stories/kraham-condemns-tree-lighting-protests-threatening-graffiti/amp/",
-        "https://wisevoter.com/world/us/ny/binghamton/2026/12/01/binghamton-council-seeks-answers-police-dog-shooting"
+        "https://wisevoter.com/world/us/ny/binghamton/2026/12/01/binghamton-council-seeks-answers-police-dog-shooting",
+        "https://www.bupipedream.com/news/binghamton-police-shoot-and-kill-dog-at-unhoused-encampment/200328/"
       ],
       "discovery": "media",
       "official_url": "",
