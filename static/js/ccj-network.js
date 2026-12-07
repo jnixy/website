@@ -7,7 +7,7 @@
   'use strict';
 
   var BASE = '/data/ccj-network/';
-  var ABBR = {"Michigan State University":"MSU","Arizona State University":"ASU","Florida State":"FSU","Sam Houston State":"SHSU","University of South Florida":"USF","Cincinnati":"Cincinnati","George Mason":"GMU","Rutgers University - Newark":"Rutgers","University of South Carolina":"S. Carolina","UMass Lowell":"UML","Northeastern":"Northeastern","University of California - Irvine":"UCI","University of Miami":"Miami","Texas State University":"Texas State","Pennsylvania State University":"Penn State","University of Nebraska - Omaha":"UNO","University of Central Florida":"UCF","University of Pennsylvania":"Penn","Temple University":"Temple","Florida International":"FIU","University of Maribor":"Maribor","University of Maryland":"Maryland","American University":"American","Georgia State":"GSU","University of Delaware":"Delaware","CUNY Graduate Center":"CUNY","University at Albany - SUNY":"Albany","University of Mississippi":"Ole Miss","University of Alabama":"Alabama","Southern Illinois University - Carbondale":"SIU","University of Missouri - St. Louis":"UMSL","University of Louisville":"Louisville","University of Texas - Dallas":"UTD","Washington State University":"WSU","Indiana University - Bloomington":"IU","University of Florida":"UF","University of New Haven":"New Haven","Tarleton State":"Tarleton","University of Arkansas - Little Rock":"UALR","Prairie View A&M":"PVAMU","UNLV":"UNLV","Texas Southern University":"TSU","Indiana University of Pennsylvania":"IUP","North Dakota State":"NDSU"};
+  var ABBR = {"Michigan State University":"MSU","Arizona State University":"ASU","Florida State":"FSU","Sam Houston State":"SHSU","University of South Florida":"USF","Cincinnati":"Cincinnati","George Mason":"GMU","Rutgers University - Newark":"Rutgers","University of South Carolina":"S. Carolina","UMass Lowell":"UML","Northeastern":"Northeastern","University of California - Irvine":"UCI","University of Miami":"Miami","Texas State University":"Texas State","Pennsylvania State University":"Penn State","University of Nebraska - Omaha":"UNO","University of Central Florida":"UCF","University of Pennsylvania":"Penn","Temple University":"Temple","Florida International":"FIU","University of Maribor":"Maribor","University of Maryland":"Maryland","American University":"American","Georgia State":"GSU","University of Delaware":"Delaware","CUNY Graduate Center":"CUNY/John Jay","University at Albany - SUNY":"Albany","University of Mississippi":"Ole Miss","University of Alabama":"Alabama","Southern Illinois University - Carbondale":"SIU","University of Missouri - St. Louis":"UMSL","University of Louisville":"Louisville","University of Texas - Dallas":"UTD","Washington State University":"WSU","Indiana University - Bloomington":"IU","University of Florida":"UF","University of New Haven":"New Haven","Tarleton State":"Tarleton","University of Arkansas - Little Rock":"UALR","Prairie View A&M":"PVAMU","UNLV":"UNLV","Texas Southern University":"TSU","Indiana University of Pennsylvania":"IUP","North Dakota State":"NDSU"};
   var TCOL = { 'Top third': 'var(--net-t1)', 'Middle third': 'var(--net-t2)', 'Bottom third': 'var(--net-t3)' };
   var CATS = [['Solo', 'net-c-solo', 'solo'], ['With another ranked program', 'net-c-other', 'other'],
               ['With program colleagues', 'net-c-coll', 'coll'], ['Outside coauthors only', 'net-c-out', 'out']];
@@ -15,6 +15,8 @@
 
   function $(id) { return document.getElementById(id); }
   function ab(p) { return ABBR[p] || p; }
+  // Node label = surname: drop a trailing (maiden/alt name) or generational suffix first ("Theodore Wilson II" -> "Wilson").
+  function nodeLabel(s) { return s.replace(/\s*\([^)]*\)$/, '').replace(/,?\s+(Jr\.?|Sr\.?|II|III|IV|V)$/, '').split(' ').slice(-1)[0]; }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
@@ -229,7 +231,7 @@
         .on('mouseleave', hideTip);
       g.filter(function (n) { return n.own && (facDegree.get(n.id) || 0) > 0; }).append('text').attr('text-anchor', 'middle')
         .attr('dy', function (n) { return -r(n.authorships) - 3; })
-        .text(function (n) { return n.name.split(' ').slice(-1)[0]; });
+        .text(function (n) { return nodeLabel(n.name); });
     }
 
     // Profile table
