@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-07T20:11:26Z",
-  "total_incidents": 90,
+  "generated_at": "2026-12-08T19:01:58Z",
+  "total_incidents": 91,
   "reviewed_count": 87,
-  "total_sources": 266,
+  "total_sources": 270,
   "date_range": {
     "earliest": "2026-01-05",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
   },
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 88,
+    "current_year_to_date": 89,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 341
+    "as_of_day_of_year": 342
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 88
+      "count": 89
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 58
+      "count": 59
     },
     {
       "label": "injured-survived",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 43
+      "count": 44
     },
     {
       "label": "unrelated call response",
@@ -83,7 +83,7 @@
   "agency_type_breakdown": [
     {
       "label": "municipal PD",
-      "count": 63
+      "count": 64
     },
     {
       "label": "county SO",
@@ -120,13 +120,13 @@
       "count": 7
     },
     {
-      "state": "TX",
-      "name": "Texas",
-      "count": 5
-    },
-    {
       "state": "MD",
       "name": "Maryland",
+      "count": 6
+    },
+    {
+      "state": "TX",
+      "name": "Texas",
       "count": 5
     },
     {
@@ -247,7 +247,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 79,
+    "media": 80,
     "official": 5,
     "both": 6
   },
@@ -284,6 +284,27 @@
     }
   ],
   "recent_incidents": [
+    {
+      "incident_date": "2026-12-07",
+      "date_precision": "day",
+      "city": "Princess Anne",
+      "state": "MD",
+      "agency_name": "Princess Anne Police Department",
+      "circumstance": "dog attack/bite call",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "unknown",
+      "summary": "A pit bull attacked a woman in her front yard on Antioch Avenue in Princess Anne on December 7, 2026. After an officer's OC spray interrupted one dog's attack, the second dog resumed attacking the woman and advanced toward the responding officer, who fired his weapon to stop the assault; the woman was airlifted to a trauma center with severe injuries.",
+      "source_url": "https://hoodline.com/2026/12/princess-anne-officer-shoots-dog-after-pit-bulls-maul-woman-on-antioch-avenue/",
+      "source_name": "Hoodline",
+      "additional_sources": [
+        "https://www.wmdt.com/news/top-stories/two-pitbulls-attack-woman-in-princess-anne-one-dog-shot-by-police/article_a98a26b6-c7d9-4ae6-8bb3-9274adf4e9e5.html"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": false
+    },
     {
       "incident_date": "2026-11-30",
       "date_precision": "day",
@@ -912,35 +933,6 @@
       "source_name": "WBOC",
       "additional_sources": [
         "https://www.easternshoreundercover.com/article/somerset-sheriff-explains-deputy-shooting-of-dog.htm"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "high",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-21",
-      "date_precision": "day",
-      "city": "Chicago",
-      "state": "IL",
-      "agency_name": "Chicago Police Department",
-      "circumstance": "unrelated call response",
-      "dog_outcome": "killed",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "Chicago police officers conducting an investigation in Humboldt Park were attacked by a dog, and one officer discharged a firearm, fatally shooting the dog. Three officers were injured in the incident and taken to hospitals in good condition.",
-      "source_url": "https://chicago.suntimes.com/news/2026/09/21/chicago-police-fatally-shoot-dog-attacked-officers-humboldt-park",
-      "source_name": "Chicago Sun-Times",
-      "additional_sources": [
-        "https://chicagomonitor.com/2026/09/chicago-police-shoot-and-kill-dog-after-they-say-it-attacked-officers-in-humboldt-park-late-monday-afternoon/",
-        "https://wgntv.com/news/chicago-news/3-cpd-officers-injured-in-west-side-dog-attack/",
-        "https://www.yahoo.com/news/videos/chicago-police-shoot-kill-dog-113140499.html",
-        "https://abc7chicago.com/post/east-garfield-park-chicago-shooting-today-3-cops-hurt-dog-attack-700-block-north-christiana-avenue-fatally-shot/19856236/",
-        "https://www.yahoo.com/news/videos/3-officers-hospitalized-dog-fatally-034815416.html",
-        "https://www.aol.com/articles/3-chicago-police-officers-injured-013022000.html",
-        "https://hoodline.com/2026/09/dog-attacks-chicago-officer-in-east-garfield-park-two-more-cops-hurt/",
-        "https://wgntv.com/video/dog-shot-and-killed-by-chicago-police-officers-after-they-say-it-attacked-them-during-investigation/12193748/",
-        "https://wgntv.com/video/chicago-police-shoot-and-kill-dog-after-they-say-it-attacked-officers-in-humboldt-park-late-monday-afternoon/12192833/"
       ],
       "discovery": "media",
       "official_url": "",
