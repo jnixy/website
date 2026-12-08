@@ -1,0 +1,21 @@
+{{- $s := .story -}}
+<article class="news-card{{ if .featured }} featured{{ end }}" role="listitem" data-types="{{ delimit $s.type " " }}">
+  <div class="card-header">
+    <div class="card-source">
+      <span class="source-icon" aria-hidden="true">{{ substr $s.source 0 1 | upper }}</span>
+      <span>{{ $s.source }}</span>
+    </div>
+    {{- if .featured }}<span class="featured-badge">&#9733; Featured</span>{{ end }}
+  </div>
+  <div class="card-body">
+    <h3 class="card-title">{{ $s.title }}</h3>
+    {{- with $s.topics }}
+    <div class="card-topics">{{ range first 4 . }}<span class="topic-tag">{{ . }}</span>{{ end }}</div>
+    {{- end }}
+  </div>
+  <div class="card-footer">
+    <time class="card-date" datetime="{{ $s.date }}">{{ (time $s.date).Format "Jan 2, 2006" }}</time>
+    {{- range $s.type }}<span class="mention-type-badge mention-type-{{ . }}">{{ humanize . }}</span>{{ end }}
+    <a href="{{ $s.url }}" target="_blank" rel="noopener">Read Full Article →</a>
+  </div>
+</article>
