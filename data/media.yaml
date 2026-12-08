@@ -1,0 +1,625 @@
+# Media mentions shown on /media/. Newest first (the page sorts by date anyway).
+# type: one or more of quoted | cited | byline.  featured: true (optional) pins a card to the top.
+
+- title: "San Antonio ICE shooting raises questions about proper use of force"
+  source: "Texas Tribune"
+  date: "2026-12-06"
+  url: "https://www.texastribune.org/2026/12/06/san-antonio-ice-shooting-use-of-force-policy/"
+  type: [quoted]
+  topics: ["ICE", "use of force", "policy", "Texas"]
+
+- title: "34 seconds: How a South Padre traffic stop escalated into the first fatal ICE shooting in Trump’s second term"
+  source: "Texas Tribune"
+  date: "2026-12-03"
+  url: "https://www.texastribune.org/2026/12/03/texas-ice-shooting-vehicle-deaths-south-padre/"
+  type: [quoted]
+  topics: ["ICE", "deadly force", "vehicles", "Texas"]
+
+- title: "Editorial | Who shot Alex Pretti? Federal officials won’t say."
+  source: "Minneapolis Star Tribune"
+  date: "2026-01-29"
+  url: "https://www.startribune.com/alex-pretti-doj-investigation-renee-good-ice-minneapolis/601571781"
+  type: [quoted]
+  topics: ["police", "deadly force", "national", "accountability"]
+
+- title: "Is LMPD shooting more people? Here’s what the data shows"
+  source: "Courier Journal"
+  date: "2026-01-29"
+  url: "https://www.courier-journal.com/story/news/crime/2026/01/29/lmpd-louisville-police-shootings-by-year-up-in-2025/87834201007/"
+  type: [quoted]
+  topics: ["police", "deadly force", "accountability"]
+
+- title: "A shooting, a promised probe, and a public image problem"
+  source: "WORLD"
+  date: "2026-01-28"
+  url: "https://wng.org/roundups/a-shooting-a-promised-probe-and-a-public-image-problem-1769627686"
+  type: [quoted]
+  topics: ["police", "deadly force", "national", "accountability"]
+
+- title: "'Outside of the norm': Experts call DOJ response to the fatal Minneapolis shooting of Renee Good highly unusual"
+  source: "WORLD"
+  date: "2026-01-21"
+  url: "https://wng.org/roundups/outside-of-the-norm-1769034764"
+  type: [quoted]
+  topics: ["police", "national", "deadly force", "accountability"]
+
+- title: "A 'heartthrob' cop is winning over the internet, and he has a message"
+  source: "USA Today"
+  date: "2025-11-16"
+  url: "https://www.usatoday.com/story/news/politics/2025/11/16/michael-pickett-birmingham-alabama-police-chief/87114615007/"
+  type: [quoted]
+  topics: ["police", "national", "policy", "community policing"]
+
+- title: "A Milwaukee cop was already on a list of officers with credibility concerns. Then he lied under oath – and kept patrolling"
+  source: "Milwaukee Journal Sentinel"
+  date: "2025-08-20"
+  url: "https://www.jsonline.com/story/news/investigations/2025/08/20/milwaukee-police-officer-was-on-brady-list-twice-before-he-was-fired/85364335007/"
+  type: [quoted]
+  topics: ["police", "accountability", "regional"]
+
+- title: "ICE Agents Concealing Their Faces: Can They Really Do That?"
+  source: "Mother Jones"
+  date: "2025-06-10"
+  url: "https://www.motherjones.com/politics/2025/06/ice-immigration-agents-masks-masking-concealing-faces-legal/"
+  type: [quoted]
+  topics: ["police", "civil liberties", "policy"]
+
+- title: "Since George Floyd's murder, police killings keep rising, not falling"
+  source: "New York Times"
+  date: "2025-05-24"
+  url: "https://www.nytimes.com/2025/05/24/us/police-killings-george-floyd.html"
+  type: [quoted]
+  topics: ["police", "national", "use of force"]
+
+- title: "Omaha Police Department shares new look at overall crime"
+  source: "KETV"
+  date: "2025-05-16"
+  url: "https://www.ketv.com/article/ketv-investigates-exclusive-omaha-police-department-shares-new-look-at-overall-crime/64786856"
+  type: [quoted]
+  topics: ["police", "regional", "local", "Nebraska"]
+
+- title: "More people died in police chases in this Denver suburb than in the state’s biggest cities"
+  source: "Denver Post"
+  date: "2025-04-20"
+  url: "https://www.denverpost.com/2025/04/20/colorado-police-chases-deaths-injuries-westminster-aurora/"
+  type: [quoted]
+  topics: ["police", "regional", "pursuits"]
+
+- title: "D.C. audit of police ranks for links to white supremacy nears completion"
+  source: "Washington Post"
+  date: "2024-10-09"
+  url: "https://www.washingtonpost.com/dc-md-va/2024/10/09/dc-audits-mpd-extremism/"
+  type: [cited]
+  topics: ["police", "national", "accountability"]
+
+- title: "Hillsborough crime data shows complexity as state attorney candidates claim declines"
+  source: "Tampa Bay Times"
+  date: "2024-08-15"
+  url: "https://www.tampabay.com/news/crime/2024/08/15/hillsborough-state-attorney-election-race/"
+  type: [quoted]
+  topics: ["police", "regional", "accountability", "violent crime"]
+
+- title: "Violent crime is down across the country, but rates are mixed in the Mountain West"
+  source: "Wyoming Public Media"
+  date: "2024-08-05"
+  url: "https://www.wyomingpublicmedia.org/2024-08-05/violent-crime-is-down-across-the-country-but-rates-are-mixed-in-the-mountain-west"
+  type: [quoted]
+  topics: ["police", "regional", "violent crime"]
+
+- title: "Policing Works when It Is Done Right"
+  source: "Scientific American"
+  date: "2024-04-02"
+  url: "https://www.scientificamerican.com/article/policing-works-when-it-is-done-right/"
+  type: [byline]
+  topics: ["police", "legitimacy", "violent crime", "reform"]
+
+- title: "Fewer police officers died in the line of duty in 2023, but 'scary number' were shot: Study"
+  source: "USA Today"
+  date: "2024-01-11"
+  url: "https://www.usatoday.com/story/news/nation/2024/01/11/police-officer-killings-2023/72152566007/"
+  type: [quoted]
+  topics: ["police", "national", "policy"]
+
+- title: "4 key takeaways from the FBI's annual crime report"
+  source: "NPR"
+  date: "2023-10-20"
+  url: "https://www.npr.org/2023/10/20/1207276234/fbi-crime-report-takeaways"
+  type: [quoted]
+  topics: ["police", "national", "research", "violent crime"]
+
+- title: "Stretched Thin"
+  source: "City Journal"
+  date: "2023-05-15"
+  url: "https://www.city-journal.org/article/police-are-stretched-thin"
+  type: [byline]
+  topics: ["police", "recruitment", "retention"]
+
+- title: "Staffing woes continue to plague Omaha Police Department"
+  source: "Omaha World-Herald"
+  date: "2023-03-21"
+  url: "https://omaha.com/news/local/staffing-woes-continue-to-plague-omaha-police-department/article_19b630de-bea5-11ed-b07c-9b7f82541a13.html"
+  type: [quoted, cited]
+  topics: ["police", "regional", "retention", "local"]
+
+- title: "Fatal police shootings are still going up, and nobody knows why"
+  source: "Washington Post"
+  date: "2023-02-21"
+  url: "https://www.unionleader.com/news/safety/fatal-police-shootings-are-still-going-up-and-nobody-knowswhy/article_121cc480-7ac6-57a6-8b84-5ef735ecfe6b.html"
+  type: [quoted]
+  topics: ["police", "national", "use of force", "accountability"]
+
+- title: "Memphis police numbers dropped by nearly a quarter in recent years – were staffing shortages a factor in the killing of Tyre Nichols?"
+  source: "The Conversation"
+  date: "2023-02-07"
+  url: "https://theconversation.com/memphis-police-numbers-dropped-by-nearly-a-quarter-in-recent-years-were-staffing-shortages-a-factor-in-the-killing-of-tyre-nichols-199078"
+  type: [byline]
+  topics: ["police", "retention", "use of force"]
+
+- title: "Republicans say crime is on the rise – what is the crime rate and what does it mean?"
+  source: "The Conversation"
+  date: "2022-10-24"
+  url: "https://theconversation.com/republicans-say-crime-is-on-the-rise-what-is-the-crime-rate-and-what-does-it-mean-192900"
+  type: [byline]
+  topics: ["police", "violent crime", "accountability"]
+
+- title: "Denver police shooting in LoDo caused most injuries of any Colorado police shooting since at least 2010"
+  source: "Denver Post"
+  date: "2022-07-20"
+  url: "https://www.denverpost.com/2022/07/20/denver-police-shooting-lodo-injuries/"
+  type: [quoted]
+  topics: ["police", "regional", "use of force", "Colorado"]
+
+- title: "'Gonna lose my gun again,' Idaho deputy said minutes after fatally shooting man in mental health crisis"
+  source: "NBC News"
+  date: "2022-06-17"
+  url: "https://www.nbcnews.com/news/us-news/gonna-lose-gun-idaho-deputy-said-minutes-fatally-shooting-man-mental-h-rcna33601"
+  type: [quoted]
+  topics: ["police", "national", "use of force"]
+
+- title: "Washington D.C. police withhold key details about homicide unit amid murder surge"
+  source: "Fox News"
+  date: "2022-02-01"
+  url: "https://www.foxnews.com/politics/washington-d-c-police-withhold-key-details-about-homicide-unit-amid-murder-surge"
+  type: [quoted]
+  topics: ["police", "national", "accountability"]
+
+- title: "Police attacked in at least 5 states in about a week. Are officers being targeted?"
+  source: "USA Today"
+  date: "2022-01-30"
+  url: "https://www.usatoday.com/story/news/nation/2022/01/29/police-attacked-4-us-cities-within-week-amid-violent-crime-spike/9248049002/?gnt-cfr=1"
+  type: [quoted]
+  topics: ["police", "national", "policy"]
+
+- title: "More Utah officers were shot at in 2021 than in recent history. Here’s why officials say violence against police is rising."
+  source: "Salt Lake Tribune"
+  date: "2022-01-21"
+  url: "https://www.sltrib.com/news/2022/01/21/utah-broke-record-most/"
+  type: [quoted]
+  topics: ["police", "regional", "Mountain West"]
+
+- title: "Guest post: We've been underestimating racial disparities in police use of lethal force"
+  source: "Washington Post"
+  date: "2021-11-11"
+  url: "https://www.washingtonpost.com/crime-law/2021/11/11/non-fatal-police-shootings-disparities-data/"
+  type: [byline]
+  topics: ["police", "use of force", "disparities"]
+
+- title: "Arresting the Recruitment Crisis"
+  source: "City Journal"
+  date: "2021-10-01"
+  url: "https://www.city-journal.org/article/arresting-the-recruitment-crisis"
+  type: [byline]
+  topics: ["police", "recruitment", "retention"]
+
+- title: "More guns, pandemic stress and a police legitimacy crisis created perfect conditions for homicide spike in 2020"
+  source: "The Conversation"
+  date: "2021-09-27"
+  url: "https://theconversation.com/more-guns-pandemic-stress-and-a-police-legitimacy-crisis-created-perfect-conditions-for-homicide-spike-in-2020-168823"
+  type: [byline]
+  topics: ["police", "COVID-19", "legitimacy", "violent crime"]
+
+- title: "New data on Utah police shootings and race called ‘extremely uncomfortable’, ‘disappointing’"
+  source: "Salt Lake Tribune"
+  date: "2021-09-20"
+  url: "https://www.sltrib.com/news/2021/09/20/new-data-utah-police/"
+  type: [quoted]
+  topics: ["police", "regional", "use of force", "disparities"]
+
+- title: "Special Report: After Floyd's killing, Minneapolis police retreated, data shows"
+  source: "Reuters"
+  date: "2021-09-13"
+  url: "https://www.reuters.com/legal/government/after-floyds-killing-minneapolis-police-retreated-data-shows-2021-09-13/"
+  type: [quoted]
+  topics: ["police", "national", "research"]
+
+- title: "Police shootings continue daily, despite a pandemic, protests and pushes for reform"
+  source: "Washington Post"
+  date: "2021-07-30"
+  url: "https://www.washingtonpost.com/investigations/interactive/2021/police-shootings-since-2015/"
+  type: [quoted]
+  topics: ["police", "national", "use of force", "accountability"]
+
+- title: "What Improves the Chances of Solving a Murder?"
+  source: "New York Times"
+  date: "2021-07-23"
+  url: "https://www.nytimes.com/2021/07/23/upshot/murder-crime-solving.html"
+  type: [quoted]
+  topics: ["police", "national", "accountability", "violent crime"]
+
+- title: "'It’s Evil. It’s Ruthless.' Five Months after Omaha Police Shooting, Questions Remain."
+  source: "The Reader"
+  date: "2021-05-03"
+  url: "https://thereader.com/news/its-evil-its-ruthless-five-months-after-omaha-police-shooting-questions-remain"
+  type: [quoted]
+  topics: ["police", "use of force", "accountability"]
+
+- title: "Fact check: Posts on days without police killings in 2021 are true"
+  source: "USA Today"
+  date: "2021-04-28"
+  url: "https://www.usatoday.com/story/news/factcheck/2021/04/28/fact-check-posts-days-without-police-killings-2021-true/7332866002/"
+  type: [quoted]
+  topics: ["police", "national", "use of force", "policy"]
+
+- title: "Domestic violence calls for help increased during the pandemic – but the answers haven’t gotten any easier"
+  source: "The Conversation"
+  date: "2021-04-20"
+  url: "https://theconversation.com/domestic-violence-calls-for-help-increased-during-the-pandemic-but-the-answers-havent-gotten-any-easier-156683"
+  type: [byline]
+  topics: ["domestic violence", "COVID-19", "victimization"]
+
+- title: "Violent crime rose in 2020, while property crime dropped. A look at Omaha during the COVID pandemic"
+  source: "Omaha World-Herald"
+  date: "2021-04-11"
+  url: "https://omaha.com/news/local/crime-and-courts/violent-crime-rose-in-2020-while-property-crime-dropped-a-look-at-omaha-during-the/article_97ab10ee-963a-11eb-88d2-631cd75b0b83.html"
+  type: [quoted]
+  topics: ["police", "Nebraska", "COVID-19", "violent crime"]
+
+- title: "Opinion: Understanding Denver’s devastating rise in homicides in 2020, the largest in at least 5 years"
+  source: "Denver Post"
+  date: "2021-02-24"
+  url: "https://www.denverpost.com/2021/02/24/denver-crime-rate-homicide-shooting-property-crime-police/"
+  type: [byline]
+  topics: ["police", "regional", "violent crime", "reform"]
+
+- title: "Mountain West Has The Highest Rate Of People Killed By Police In The Nation"
+  source: "Boise State Public Radio"
+  date: "2021-01-25"
+  url: "https://www.boisestatepublicradio.org/news/2021-01-25/mountain-west-has-the-highest-rate-of-people-killed-by-police-in-the-nation"
+  type: [quoted]
+  topics: ["police", "regional", "use of force"]
+
+- title: "Tickets and Arrests: Black and White Drivers Face Very Different Outcomes from Traffic Stops"
+  source: "The Reader"
+  date: "2020-06-12"
+  url: "https://thereader.com/news/black-drivers-more-likely-to-receive-harsh-outcomes-in-traffic-stops"
+  type: [quoted]
+  topics: ["police", "disparities"]
+
+- title: "‘Us Versus Them’ Santa Fe County Sheriff’s Office using 'Thin Blue Line' and 'Blue Lives Matter' flag on recruitment truck"
+  source: "Santa Fe Reporter"
+  date: "2020-10-22"
+  url: "https://www.sfreporter.com/news/2020/10/22/us-versus-them/"
+  type: [quoted]
+  topics: ["police", "regional"]
+
+- title: "Has crime gone up or down in Tampa? State attorney candidates differ."
+  source: "Tampa Bay Times"
+  date: "2020-10-13"
+  url: "https://www.tampabay.com/news/crime/2020/10/13/has-crime-gone-up-or-down-in-tampa-state-attorney-candidates-differ/?utm_source=twitter&utm_content=%40tbtnewspaper&utm_campaign=SocialFlow&utm_medium=social"
+  type: [quoted]
+  topics: ["police", "regional", "accountability"]
+
+- title: "Phoenix police records prove officers disproportionately use force against people of color"
+  source: "Arizona Republic"
+  date: "2020-08-11"
+  url: "https://www.azcentral.com/restricted/?return=https%3A%2F%2Fwww.azcentral.com%2Fin-depth%2Fnews%2Flocal%2Fphoenix%2F2020%2F08%2F10%2Fphoenix-police-use-force-data-black-latino-native-impact%2F5407299002%2F"
+  type: [quoted]
+  topics: ["police", "regional", "use of force"]
+
+- title: "How Often Are Police Shot in the Line of Duty?"
+  source: "Trace"
+  date: "2020-07-22"
+  url: "https://www.thetrace.org/2020/07/guns-policing-how-many-deaths-data-statistics/"
+  type: [quoted]
+  topics: ["police", "news"]
+
+- title: "Watch: Texas’ police use-of-force tactics scrutinized after George Floyd protests"
+  source: "Texas Tribune"
+  date: "2020-07-02"
+  url: "https://www.texastribune.org/2020/07/02/texas-police-george-floyd/"
+  type: [quoted]
+  topics: ["police", "regional", "policy"]
+
+- title: "Investigation: Police Ignore FBI Request For 'Use Of Force' Data"
+  source: "Newsy"
+  date: "2020-06-26"
+  url: "https://www.newsy.com/stories/police-can-ignore-fbi-request-for-use-of-force-data/"
+  type: [quoted]
+  topics: ["police", "national"]
+
+- title: "Einmal im Jahr Wochenendkurs, das kann es nicht sein"
+  source: "Die Welt"
+  date: "2020-06-24"
+  url: "https://www.welt.de/wissenschaft/article210167603/Polizeigewalt-in-USA-Neue-Strategien-zur-Deeskalation.html"
+  type: [quoted]
+  topics: ["police", "international"]
+
+- title: "What went wrong at 72nd and Dodge? The anatomy of Omaha's May 29 street conflict"
+  source: "Omaha World-Herald"
+  date: "2020-06-21"
+  url: "https://www.omaha.com/news/local/what-went-wrong-at-72nd-and-dodge-the-anatomy-of-omahas-may-29-street-conflict/article_d943cc78-52a3-5f67-8f43-ac642922e5bc.html"
+  type: [quoted]
+  topics: ["police", "news"]
+
+- title: "Protesters describe being shot, gassed during Black Lives Matter rallies"
+  source: "Lincoln Journal Star"
+  date: "2020-06-21"
+  url: "https://journalstar.com/news/local/crime-and-courts/protesters-describe-being-shot-gassed-during-black-lives-matter-rallies/article_dadfbf6c-1649-54ad-8e43-67e48e174dcb.html"
+  type: [quoted]
+  topics: ["police", "regional", "Nebraska", "local"]
+
+- title: "What the data say about police brutality and racial bias — and which reforms might work"
+  source: "Nature"
+  date: "2020-06-19"
+  url: "https://www.nature.com/articles/d41586-020-01846-z"
+  type: [quoted]
+  topics: ["research", "police", "science"]
+
+- title: "Guest post: Defunding or disbanding the police is a dangerous idea if done hastily"
+  source: "Washington Post"
+  date: "2020-06-18"
+  url: "https://www.washingtonpost.com/crime-law/2020/06/18/guest-post-defunding-or-disbanding-police-is-dangerous-idea-if-done-hastily/"
+  type: [byline]
+  topics: ["police", "national", "reform"]
+
+- title: "Column: We need a lot more data on police abuse. Here’s why"
+  source: "LA Times"
+  date: "2020-06-17"
+  url: "https://www.latimes.com/opinion/story/2020-06-17/police-shootings-data"
+  type: [quoted]
+  topics: ["police", "regional", "California", "use of force"]
+
+- title: "Colorado among first in U.S. to pass historic police reforms following protests"
+  source: "Denver Post"
+  date: "2020-06-13"
+  url: "https://www.denverpost.com/2020/06/13/colorado-police-reform-bill-passes-legislature/"
+  type: [quoted]
+  topics: ["police", "regional", "reform", "Colorado"]
+
+- title: "Americanos contra os tiras"
+  source: "Crusoé"
+  date: "2020-06-12"
+  url: "https://crusoe.com.br/edicoes/111/americanos-contra-os-tiras/"
+  type: [quoted]
+  topics: ["police", "news"]
+
+- title: "What the latest research tells us about racial bias in policing"
+  source: "ABC News"
+  date: "2020-06-04"
+  url: "https://abcnews.go.com/US/latest-research-tells-us-racial-bias-policing/story?id=70994421"
+  type: [quoted]
+  topics: ["police", "national", "disparities"]
+
+- title: "‘It felt like a setup': Protesters arrested on Margaret Hunt Hill Bridge decry police crowd control tactic"
+  source: "Dallas Morning News"
+  date: "2020-06-02"
+  url: "https://www.dallasnews.com/news/crime/2020/06/02/dallas-police-chief-renee-hall-says-demonstrators-broke-law-when-they-walked-onto-margaret-hunt-hill-bridge/"
+  type: [quoted]
+  topics: ["police", "regional", "protests"]
+
+- title: "The Minneapolis Police Chief Promised Change. He Got a Disaster."
+  source: "Wall Street Journal"
+  date: "2020-05-31"
+  url: "https://www.wsj.com/articles/a-minneapolis-police-chief-promised-change-george-floyds-death-shows-hurdles-11590971860"
+  type: [quoted]
+  topics: ["police", "national", "reform"]
+
+- title: "What Happens as More Police, Firefighters, and Paramedics Get Sick with COVID-19?"
+  source: "Healthline"
+  date: "2020-04-14"
+  url: "https://www.healthline.com/health-news/what-do-we-do-if-our-police-firefighters-and-paramedics-all-get-sick-with-covid-19"
+  type: [quoted]
+  topics: ["health", "police", "COVID-19"]
+
+- title: "Baltimore police racked up overtime by working long hours with little oversight in past 2 years, records show"
+  source: "Baltimore Sun"
+  date: "2020-02-07"
+  url: "https://www.baltimoresun.com/maryland/baltimore-city/bs-md-ci-police-overtime-20200207-z43l2amv3vf3lb4rtgsvfeye6i-story.html"
+  type: [quoted]
+  topics: ["police", "regional", "accountability"]
+
+- title: "Phoenix police shootings dropped in 2019, after sharp spike in 2018"
+  source: "Cronkite News"
+  date: "2020-01-03"
+  url: "https://cronkitenews.azpbs.org/2020/01/03/phoenix-police-shootings-dropped-in-2019-after-sharp-spike-in-2018/"
+  type: [quoted]
+  topics: ["police", "regional", "use of force", "Arizona"]
+
+- title: "IMPD used to fatally shoot more people than NYC or Chicago. Here's what changed."
+  source: "Indianapolis Star"
+  date: "2019-09-18"
+  url: "https://www.indystar.com/story/news/crime/2019/09/18/how-indianapolis-reduced-fatal-police-shootings-compared-new-york-chicago/1943601001/"
+  type: [quoted]
+  topics: ["police", "regional", "shooting"]
+
+- title: "What the data say about police shootings"
+  source: "Nature"
+  date: "2019-09-04"
+  url: "https://www.nature.com/articles/d41586-019-02601-9"
+  type: [quoted]
+  topics: ["research", "police", "science"]
+
+- title: "What New Research Says About Race and Police Shootings"
+  source: "CityLab"
+  date: "2019-08-06"
+  url: "https://www.citylab.com/equity/2019/08/police-officer-shootings-gun-violence-racial-bias-crime-data/595528/"
+  type: [quoted]
+  topics: ["police", "policy", "equity"]
+
+- title: "In fatal police shootings, race of officer not predictive of civilian's race: Study"
+  source: "ABC News"
+  date: "2019-07-29"
+  url: "https://abcnews.go.com/Health/fatal-police-shootings-race-officer-predictive-civilians-race/story?id=64563567"
+  type: [quoted]
+  topics: ["police", "national", "bias"]
+
+- title: "Report Doesn’t Give Clear Cause for Phoenix Police Shooting Spike in 2018"
+  source: "Phoenix New Times"
+  date: "2019-04-19"
+  url: "https://www.phoenixnewtimes.com/news/report-no-single-answer-for-2018-spike-in-phoenix-police-shootings-11273431"
+  type: [quoted, cited]
+  topics: ["police", "regional", "Arizona"]
+
+- title: "Four years in a row, police nationwide fatally shoot nearly 1,000 people"
+  source: "Washington Post"
+  date: "2019-02-12"
+  url: "https://www.washingtonpost.com/investigations/four-years-in-a-row-police-nationwide-fatally-shoot-nearly-1000-people/2019/02/07/0cb3b098-020f-11e9-9122-82e98f91ee6f_story.html?noredirect=on&utm_term=.8beeba6c1f0b"
+  type: [quoted]
+  topics: ["police", "national", "accountability"]
+
+- title: "Gun Deaths And Car Injuries Are On The Rise And No One Knows Why"
+  source: "Huffington Post"
+  date: "2018-08-17"
+  url: "https://www.huffingtonpost.com/entry/gun-deaths-car-deaths_us_5b6b3337e4b0530743c676c8"
+  type: [quoted]
+  topics: ["police", "news"]
+
+- title: "Fatal police shootings of unarmed people have significantly declined, experts say"
+  source: "Washington Post"
+  date: "2018-05-07"
+  url: "https://www.washingtonpost.com/investigations/fatal-police-shootings-of-unarmed-people-have-significantly-declined-experts-say/2018/05/03/d5eab374-4349-11e8-8569-26fda6b404c7_story.html?noredirect=on&utm_term=.d2800bfb4d4f"
+  type: [quoted]
+  topics: ["police", "national", "accountability"]
+
+- title: "Federal Count of Deadly Police Shootings Is Slow to Get Going"
+  source: "Wall Street Journal"
+  date: "2018-03-31"
+  url: "https://www.wsj.com/articles/federal-count-of-deadly-police-shootings-is-slow-to-get-going-1522494001"
+  type: [quoted]
+  topics: ["police", "national", "reform"]
+
+- title: "Stephon Clark was shot 8 times primarily in his back, family-ordered autopsy finds"
+  source: "New York Times"
+  date: "2018-03-30"
+  url: "https://www.nytimes.com/2018/03/30/us/stephon-clark-independent-autopsy.html"
+  type: [quoted]
+  topics: ["police", "national", "use of force"]
+
+- title: "After charges in Justine Damond killing, racial dynamic remains a focal point"
+  source: "Minneapolis Star Tribune"
+  date: "2018-03-25"
+  url: "http://www.startribune.com/after-charges-in-damond-killing-racial-dynamic-remains-a-focal-point/477827553/"
+  type: [quoted]
+  topics: ["police", "regional", "Minnesota"]
+
+- title: "See something, say something, do nothing? There is a solution"
+  source: "The Hill"
+  date: "2018-02-21"
+  url: "https://thehill.com/opinion/education/374556-see-something-say-something-do-nothing-there-is-a-solution/"
+  type: [byline]
+  topics: ["police", "national", "school shootings"]
+
+- title: "Police fatal force: What’s behind the curtain?"
+  source: "The Hill"
+  date: "2018-01-24"
+  url: "https://thehill.com/opinion/criminal-justice/370328-police-fatal-force-whats-behind-the-curtain/"
+  type: [byline]
+  topics: ["police", "national", "use of force"]
+
+- title: "Officer shot at dog in room full of children, wounding 9-year-old and alarming mom"
+  source: "Wichita Eagle"
+  date: "2018-01-12"
+  url: "http://www.kansas.com/news/local/article194338784.html"
+  type: [quoted]
+  topics: ["police", "regional", "Kansas"]
+
+- title: "Criminal justice professor: Topeka police officers had authority to search for gun before killing Dominique White"
+  source: "Topeka Capital Journal"
+  date: "2018-01-04"
+  url: "http://cjonline.com/news/local/crime-courts/2018-01-04/criminal-justice-professor-topeka-police-officers-had-authority"
+  type: [quoted]
+  topics: ["police", "regional", "Kansas"]
+
+- title: "Number of officers killed hits 2nd-lowest in more than 50 years"
+  source: "USA Today"
+  date: "2017-12-28"
+  url: "https://www.usatoday.com/story/news/2017/12/28/number-officers-killed-2017-hits-nearly-50-year-low/984477001/"
+  type: [quoted]
+  topics: ["police", "national", "policy"]
+
+- title: "The US needs real data to confront bias in police shootings"
+  source: "WIRED"
+  date: "2017-10-16"
+  url: "https://www.wired.com/2017/02/us-needs-real-data-confront-bias-police-shootings"
+  type: [quoted]
+  topics: ["police", "technology", "data"]
+
+- title: "Video shows use of force after Sioux County chase, raises more questions about Nebraska State Patrol"
+  source: "Omaha World-Herald"
+  date: "2017-07-04"
+  url: "http://www.omaha.com/news/nebraska/video-shows-use-of-force-after-sioux-county-chase-raises/article_50d3bc92-e2de-5fd8-a4ab-a9a6966a1d63.html"
+  type: [quoted]
+  topics: ["police", "regional", "Nebraska", "local"]
+
+- title: "A persisting problem: LPD probes into the racial disparities in Lincoln traffic stops"
+  source: "Lincoln Journal Star"
+  date: "2017-05-15"
+  url: "http://journalstar.com/news/local/911/a-persisting-problem-lpd-probes-into-the-racial-disparities-in/article_30cc2fce-1e97-5362-9777-63ca24ed029a.html"
+  type: [quoted]
+  topics: ["police", "regional", "Nebraska", "local"]
+
+- title: "Is 'reverse racism' among police real?"
+  source: "CityLab"
+  date: "2017-02-08"
+  url: "http://www.citylab.com/crime/2017/02/is-reverse-racism-among-police-real/513503/"
+  type: [quoted]
+  topics: ["police", "policy", "equity"]
+
+- title: "Commerce City asks feds to review its police department after years of officer misconduct"
+  source: "Denver Post"
+  date: "2016-07-27"
+  url: "http://www.denverpost.com/2016/07/27/commerce-city-asks-feds-for-help-with-police/"
+  type: [quoted]
+  topics: ["police", "regional", "Colorado"]
+
+- title: "All Studies On Race And Police Shootings Are Lacking — Here’s Why"
+  source: "Buzzfeed News"
+  date: "2016-07-13"
+  url: "https://www.buzzfeed.com/peteraldhous/race-and-police-force?utm_term=.to1jrQ82x#.ke9mzqjgZ"
+  type: [quoted, cited]
+  topics: ["police", "news"]
+
+- title: "After a violent week, two measures to make policing better"
+  source: "Globe and Mail"
+  date: "2016-07-11"
+  url: "http://www.theglobeandmail.com/news/world/after-a-violent-week-two-measures-to-make-policing-better/article30873038/?cmpid=rss1&click=sf_globe"
+  type: [quoted]
+  topics: ["police", "news"]
+
+- title: "Study finds police fatally shoot unarmed black men at disproportionate rates"
+  source: "Washington Post"
+  date: "2016-04-07"
+  url: "https://www.washingtonpost.com/national/study-finds-police-fatally-shoot-unarmed-black-men-at-disproportionate-rates/2016/04/06/e494563e-fa74-11e5-80e4-c381214de1a3_story.html?tid=sm_tw"
+  type: [quoted, cited]
+  topics: ["police", "national", "accountability"]
+
+- title: "A new paper rebuts the notion of a 'Ferguson Effect'"
+  source: "New York Magazine"
+  date: "2015-10-30"
+  url: "http://nymag.com/scienceofus/2015/10/research-rebuts-the-idea-of-a-ferguson-effect.html"
+  type: [cited]
+  topics: ["police", "research"]
+
+- title: "'Ferguson Effect' Probably Not Keeping Police From Doing Their Jobs, Study Suggests"
+  source: "Huffington Post"
+  date: "2015-10-28"
+  url: "http://www.huffingtonpost.com/entry/ferguson-effect-police-study_us_5630d33ee4b0c66bae5a41ab"
+  type: [cited]
+  topics: ["police", "news"]
+
+- title: "Negative Publicity Reduces Police Motivation"
+  source: "American Psychological Association"
+  date: "2015-01-27"
+  url: "http://www.apa.org/news/press/releases/2015/10/police-motivation.aspx"
+  type: [cited]
+  topics: ["research", "police"]

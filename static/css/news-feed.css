@@ -5,7 +5,7 @@
 /* STRONG OVERRIDES FOR BUTTONS */
 .filter-btn,
 .pagination-btn {
-  border-color: #4caf50 !important;
+  border: 1px solid #4caf50 !important;
   color: #4caf50 !important;
   background-color: white !important;
   font-weight: 500;
@@ -461,4 +461,9 @@
   .news-card {
     page-break-inside: avoid;
   }
+}
+/* Cards and pager hidden by media-filter.js */
+.news-card[hidden],
+.pagination[hidden] {
+  display: none !important;
 }
