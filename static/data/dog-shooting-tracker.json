@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08T19:01:58Z",
-  "total_incidents": 91,
+  "generated_at": "2026-12-09T21:40:05Z",
+  "total_incidents": 92,
   "reviewed_count": 87,
-  "total_sources": 270,
+  "total_sources": 275,
   "date_range": {
     "earliest": "2026-01-05",
-    "latest": "2026-12-07"
+    "latest": "2026-12-08"
   },
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 89,
+    "current_year_to_date": 90,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 342
+    "as_of_day_of_year": 343
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 89
+      "count": 90
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 59
+      "count": 60
     },
     {
       "label": "injured-survived",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 44
+      "count": 45
     },
     {
       "label": "unrelated call response",
@@ -83,7 +83,7 @@
   "agency_type_breakdown": [
     {
       "label": "municipal PD",
-      "count": 64
+      "count": 65
     },
     {
       "label": "county SO",
@@ -130,13 +130,13 @@
       "count": 5
     },
     {
-      "state": "NJ",
-      "name": "New Jersey",
-      "count": 4
-    },
-    {
       "state": "IL",
       "name": "Illinois",
+      "count": 5
+    },
+    {
+      "state": "NJ",
+      "name": "New Jersey",
       "count": 4
     },
     {
@@ -247,7 +247,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 80,
+    "media": 81,
     "official": 5,
     "both": 6
   },
@@ -284,6 +284,30 @@
     }
   ],
   "recent_incidents": [
+    {
+      "incident_date": "2026-12-08",
+      "date_precision": "day",
+      "city": "Evergreen Park",
+      "state": "IL",
+      "agency_name": "Evergreen Park Police Department",
+      "circumstance": "dog attack/bite call",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "no",
+      "summary": "An Evergreen Park police officer responded to a report of a dog bite at a suburban Chicago home and found the family dog attacking a 3-year-old boy. The officer shot and killed the dog in an attempt to save the child, who was transported to a hospital but later died from his injuries.",
+      "source_url": "https://www.nbcchicago.com/news/local/dog-attack-in-suburban-illinois-home-kills-3-year-old-boy/4026778/",
+      "source_name": "NBC 5 Chicago",
+      "additional_sources": [
+        "https://www.cbsnews.com/chicago/news/dog-attack-evergreen-park-3-year-old-boy-killed/",
+        "https://www.chicagotribune.com/2026/12/09/boy-dies-attacked-dog-evergreen-park/",
+        "https://patch.com/illinois/evergreenpark/family-dog-mauls-3-year-old-boy-death-evergreen-park-police",
+        "https://www.fox32chicago.com/news/evergreen-park-dog-attack-paxton-hamerski"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": false
+    },
     {
       "incident_date": "2026-12-07",
       "date_precision": "day",
@@ -912,27 +936,6 @@
         "https://www.cbsnews.com/sacramento/news/keyes-stanislaus-county-dog-shot-k9-attack/",
         "https://www.modbee.com/news/local/article317395370.html",
         "https://www.officer.com/on-the-street/k-9-equipment-services/news/55408191/stanislaus-county-deputy-shoots-dog-after-alleged-attack-on-sheriffs-k-9"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "high",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-22",
-      "date_precision": "day",
-      "city": "Princess Anne",
-      "state": "MD",
-      "agency_name": "Somerset County Sheriff's Office",
-      "circumstance": "dog attack/bite call",
-      "dog_outcome": "killed",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "no",
-      "summary": "A Somerset County deputy responded around 7:30 p.m. to Chestnut Circle in Princess Anne after a report that a large dog had aggressively chased a 10-year-old boy into his home. He found the dog roaming with no leash or collar; Dog Control said it had a history of aggression and advised officers to stay in their vehicles. When the dog ran toward two pedestrians on Somerset Avenue, the deputy and an assisting Maryland State Police trooper got out and drew it away; the dog then ran straight at the deputy, who fired and killed it.",
-      "source_url": "https://www.wboc.com/news/somerset-sheriff-s-office-says-deputy-s-fatal-shooting-of-dog-followed-policy/article_a67dd842-bdc3-45ad-a5ef-e10b4068c7e3.html",
-      "source_name": "WBOC",
-      "additional_sources": [
-        "https://www.easternshoreundercover.com/article/somerset-sheriff-explains-deputy-shooting-of-dog.htm"
       ],
       "discovery": "media",
       "official_url": "",
