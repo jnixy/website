@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T21:40:05Z",
+  "generated_at": "2026-12-10T23:29:13Z",
   "total_incidents": 92,
   "reviewed_count": 87,
-  "total_sources": 275,
+  "total_sources": 278,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-08"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 90,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 343
+    "as_of_day_of_year": 344
   },
   "yearly_counts": [
     {
@@ -301,7 +301,10 @@
         "https://www.cbsnews.com/chicago/news/dog-attack-evergreen-park-3-year-old-boy-killed/",
         "https://www.chicagotribune.com/2026/12/09/boy-dies-attacked-dog-evergreen-park/",
         "https://patch.com/illinois/evergreenpark/family-dog-mauls-3-year-old-boy-death-evergreen-park-police",
-        "https://www.fox32chicago.com/news/evergreen-park-dog-attack-paxton-hamerski"
+        "https://www.fox32chicago.com/news/evergreen-park-dog-attack-paxton-hamerski",
+        "https://southwestregionalpublishing.com/2026/12/10/evergreen-park-boy-3-dies-after-dog-attack/",
+        "https://patch.com/illinois/oakforest/10k-reward-teens-slaying-family-wins-fight-honor-late-teen-12-5m-water-lawsuit",
+        "https://www.chicagotribune.com/2026/12/10/dog-evergreen-park-attack-pit-bull/"
       ],
       "discovery": "media",
       "official_url": "",
