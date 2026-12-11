@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T23:29:13Z",
-  "total_incidents": 92,
+  "generated_at": "2026-12-11T23:56:18Z",
+  "total_incidents": 93,
   "reviewed_count": 87,
-  "total_sources": 278,
+  "total_sources": 281,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-08"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 90,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 344
+    "as_of_day_of_year": 345
   },
   "yearly_counts": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "label": "unknown",
-      "count": 12
+      "count": 13
     },
     {
       "label": "unharmed",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 45
+      "count": 46
     },
     {
       "label": "unrelated call response",
@@ -87,7 +87,7 @@
     },
     {
       "label": "county SO",
-      "count": 25
+      "count": 26
     },
     {
       "label": "state",
@@ -115,14 +115,14 @@
       "count": 7
     },
     {
-      "state": "NY",
-      "name": "New York",
+      "state": "MD",
+      "name": "Maryland",
       "count": 7
     },
     {
-      "state": "MD",
-      "name": "Maryland",
-      "count": 6
+      "state": "NY",
+      "name": "New York",
+      "count": 7
     },
     {
       "state": "TX",
@@ -247,7 +247,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 81,
+    "media": 82,
     "official": 5,
     "both": 6
   },
@@ -304,7 +304,8 @@
         "https://www.fox32chicago.com/news/evergreen-park-dog-attack-paxton-hamerski",
         "https://southwestregionalpublishing.com/2026/12/10/evergreen-park-boy-3-dies-after-dog-attack/",
         "https://patch.com/illinois/oakforest/10k-reward-teens-slaying-family-wins-fight-honor-late-teen-12-5m-water-lawsuit",
-        "https://www.chicagotribune.com/2026/12/10/dog-evergreen-park-attack-pit-bull/"
+        "https://www.chicagotribune.com/2026/12/10/dog-evergreen-park-attack-pit-bull/",
+        "https://www.yahoo.com/news/articles/father-mourns-son-3-killed-190815808.html"
       ],
       "discovery": "media",
       "official_url": "",
