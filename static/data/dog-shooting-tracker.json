@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T23:56:18Z",
+  "generated_at": "2026-12-12T22:42:27Z",
   "total_incidents": 93,
   "reviewed_count": 87,
-  "total_sources": 281,
+  "total_sources": 282,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-08"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 90,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 345
+    "as_of_day_of_year": 346
   },
   "yearly_counts": [
     {
@@ -305,7 +305,8 @@
         "https://southwestregionalpublishing.com/2026/12/10/evergreen-park-boy-3-dies-after-dog-attack/",
         "https://patch.com/illinois/oakforest/10k-reward-teens-slaying-family-wins-fight-honor-late-teen-12-5m-water-lawsuit",
         "https://www.chicagotribune.com/2026/12/10/dog-evergreen-park-attack-pit-bull/",
-        "https://www.yahoo.com/news/articles/father-mourns-son-3-killed-190815808.html"
+        "https://www.yahoo.com/news/articles/father-mourns-son-3-killed-190815808.html",
+        "https://www.yahoo.com/news/articles/father-mourns-son-3-killed-190815152.html"
       ],
       "discovery": "media",
       "official_url": "",
