@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T22:42:27Z",
-  "total_incidents": 93,
+  "generated_at": "2026-12-13T22:12:51Z",
+  "total_incidents": 94,
   "reviewed_count": 87,
-  "total_sources": 282,
+  "total_sources": 284,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-08"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 90,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 346
+    "as_of_day_of_year": 347
   },
   "yearly_counts": [
     {
@@ -23,7 +23,7 @@
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 60
+      "count": 61
     },
     {
       "label": "injured-survived",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 46
+      "count": 47
     },
     {
       "label": "unrelated call response",
@@ -83,7 +83,7 @@
   "agency_type_breakdown": [
     {
       "label": "municipal PD",
-      "count": 65
+      "count": 66
     },
     {
       "label": "county SO",
@@ -112,7 +112,7 @@
     {
       "state": "FL",
       "name": "Florida",
-      "count": 7
+      "count": 8
     },
     {
       "state": "MD",
@@ -247,7 +247,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 82,
+    "media": 83,
     "official": 5,
     "both": 6
   },
