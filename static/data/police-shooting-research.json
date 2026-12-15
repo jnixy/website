@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:44:56Z",
+  "generated_at": "2026-12-15T00:54:06Z",
   "stories": [
     {
       "title": "Viewing police body-worn camera video of use-of-force incidents: Does repeated or slow-motion viewing matter?",
@@ -77,6 +77,17 @@
       "type": "article",
       "doi": "10.1177/10986111261507260",
       "priority": true
+    },
+    {
+      "title": "A Deadly Intersection: The Role of Race and Mental Illness in 11 Years of Police Killings",
+      "url": "https://doi.org/10.1016/j.amepre.2026.108625",
+      "date": "2026-10-30T00:00:00Z",
+      "journal": "American Journal of Preventive Medicine",
+      "authors": "Therese L. Todd et al.",
+      "abstract": "INTRODUCTION: People of color and people with mental illness are at increased risk of police use of force. The aim of this study was to determine how the intersection of race and mental illness affects the risk of being killed by police and to quantify compounded vulnerability relative to single-identity risk. METHODS: A cross-sectional study was conducted in 2026 of all U.S. police killings from 2013 to 2023 using the Mapping Police Violence database. Deaths were coded for signs of mental illness and race/ethnicity. Relative risk was calculated by dividing subgroup killings by the corresponding adult population counts. The analytic sample included 9,318 individuals aged ≥18 years killed by police after excluding cases with missing data. RESULTS: People with signs of mental illness were over 7 times more likely to be killed by police than those without (relative risk=7.41). Black people were over 3 times more likely to be killed than White people (relative risk=3.06). Intersectional analyses showed a compounded risk: Black people with signs of mental illness were over 19 times more likely to be killed than White people without any signs of mental illness (relative risk=19.31). CONCLUSIONS: Race and mental illness independently increase risk, but their intersection produces extreme vulnerability. The findings underscore the need for reforms addressing racial inequities, mental healthcare gaps, and police-based crisis response.",
+      "type": "article",
+      "doi": "10.1016/j.amepre.2026.108625",
+      "priority": false
     },
     {
       "title": "Policing depictions in news: role priming and attitudes toward Defund the Police",
@@ -164,17 +175,6 @@
       "abstract": "",
       "type": "article",
       "doi": "10.1007/s40615-026-03194-6",
-      "priority": false
-    },
-    {
-      "title": "A deadly intersection: The role of race and mental illness in 11 years of police killings",
-      "url": "https://doi.org/10.1016/j.amepre.2026.108625",
-      "date": "2026-10-01T00:00:00Z",
-      "journal": "American Journal of Preventive Medicine",
-      "authors": "Therese L. Todd et al.",
-      "abstract": "INTRODUCTION: People of color and people with mental illness are at increased risk of police use of force. The aim of this study was to determine how the intersection of race and mental illness affects the risk of being killed by police and quantify compounded vulnerability relative to single-identity risk. METHODS: A cross-sectional study conducted in 2026 of all U.S. police killings from 2013-2023 using the Mapping Police Violence database. Deaths were coded for signs of mental illness and race/ethnicity. Relative risk (RR) was calculated by dividing subgroup killings by corresponding adult population counts. The analytic sample included 9,318 individuals aged ≥18 killed by police after excluding cases with missing data. RESULTS: People with signs of mental illness were over seven times more likely to be killed by police than those without (RR=7.41). Black people were over three times more likely than White people (RR=3.06). Intersectional analyses showed compounded risk: Black people with signs of mental illness were over 19 times more likely to be killed than White people without (RR=19.31). CONCLUSIONS: Race and mental illness independently increase risk, but their intersection produces extreme vulnerability. Findings underscore the need for reforms addressing racial inequities, mental health care gaps, and police-based crisis response.",
-      "type": "article",
-      "doi": "10.1016/j.amepre.2026.108625",
       "priority": false
     },
     {
