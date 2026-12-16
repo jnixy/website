@@ -1,4 +1,5 @@
 ---
+research_themes: ["force"]
 abstract: This study examines whether the number of citizens fatally shot by police
   in the United States has changed significantly since the shooting of Michael Brown
   in Ferguson, Missouri. Using longitudinal data compiled by killedbypolice.net, we

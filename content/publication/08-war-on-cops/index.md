@@ -1,4 +1,5 @@
 ---
+research_themes: ["force"]
 abstract: Police agencies in the U.S. are currently facing a major legitimacy crisis
   resulting from a spate of high-profile use of force incidents, many involving minority
   citizens. Recent headlines emphasize that there is now a “war on cops” and that

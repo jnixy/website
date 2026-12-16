@@ -1,4 +1,5 @@
 +++
+research_themes = ["operations"]
 # Paper title
 title = "Police De-escalation Training and Its Effects on Communication: Evidence from an Experimental Evaluation"
 

@@ -1,0 +1,28 @@
+# Research themes for the map and timeline at the top of /publication/.
+# Each paper names one theme in its front matter: research_themes = ["force"].
+# Order sets the color slot and the timeline lane order. Colors are a validated
+# categorical palette (light / dark); keep the order if you add or rename themes.
+- id: force
+  name: "Police shootings & use of force"
+  color: "#257de0"
+  color_dark: "#338ced"
+- id: legitimacy
+  name: "Legitimacy & public trust"
+  color: "#f47230"
+  color_dark: "#e76624"
+- id: officers
+  name: "Officer attitudes & the Ferguson Effect"
+  color: "#00b894"
+  color_dark: "#00a888"
+- id: sak
+  name: "Sexual assault kits & victim services"
+  color: "#f2a600"
+  color_dark: "#d28e05"
+- id: operations
+  name: "Workforce & operations"
+  color: "#ee7fac"
+  color_dark: "#e24d8b"
+- id: methods
+  name: "Data, measurement & open science"
+  color: "#008a17"
+  color_dark: "#0aac23"

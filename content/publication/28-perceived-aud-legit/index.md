@@ -1,4 +1,5 @@
 +++
+research_themes = ["officers"]
 # Paper title
 title = "Testing a Theoretical Model of Perceived Audience Legitimacy: The Neglected Linkage in the Dialogic Model of Police–community Relations"
 

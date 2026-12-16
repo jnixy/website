@@ -1,0 +1,70 @@
+{{/* Research map + timeline (top of /publication/). Data: each paper's
+     research_themes front matter, data/research_themes.yaml, and
+     data/research_links.json (scripts/build_research_links.py).
+     Drawn by static/js/research-map.js. */}}
+{{ $themes := site.Data.research_themes }}
+{{ if $themes }}
+{{ $papers := slice }}
+{{ range .Pages.ByDate }}
+  {{ $theme := "" }}
+  {{ with .Params.research_themes }}{{ $theme = index . 0 }}{{ end }}
+  {{ $authors := slice }}
+  {{ range .Params.authors }}
+    {{ $authors = $authors | append (cond (eq . "admin") "Justin Nix" .) }}
+  {{ end }}
+  {{ $venue := .Params.publication_short | default .Params.publication | default "" | markdownify | plainify | htmlUnescape }}
+  {{ $summary := .Params.summary | default "" }}
+  {{ if lt (len $summary) 40 }}{{ $summary = .Params.abstract | default "" }}{{ end }}
+  {{ $summary = $summary | markdownify | plainify | htmlUnescape | truncate 260 }}
+  {{ $pdf := .Params.url_pdf | default "" }}
+  {{ $pdfName := "PDF" }}
+  {{ if not $pdf }}
+    {{ range .Params.links }}
+      {{ if and (not $pdf) (in (slice "PDF" "Postprint" "Preprint") .name) }}{{ $pdf = .url }}{{ $pdfName = .name }}{{ end }}
+    {{ end }}
+  {{ end }}
+  {{ $ptype := "" }}
+  {{ with .Params.publication_types }}{{ $ptype = index . 0 }}{{ end }}
+  {{ $papers = $papers | append (dict
+      "k" (path.Base .File.Dir)
+      "t" (.Title | htmlUnescape)
+      "a" $authors
+      "v" $venue
+      "yr" (.Date.Format "2006")
+      "d" (.Date.Format "2006-01-02")
+      "s" $summary
+      "u" .RelPermalink
+      "p" ($pdf | relURL)
+      "pn" $pdfName
+      "pt" $ptype
+      "th" $theme) }}
+{{ end }}
+{{ $links := slice }}
+{{ with site.Data.research_links }}{{ $links = .links }}{{ end }}
+
+<link rel="stylesheet" href="{{ "css/research-map.css" | relURL }}">
+<section class="research-map" id="research-map" aria-label="Map of research themes">
+  <div class="rm-head">
+    <p class="rm-lede"><span class="rm-lede-desk">Each dot is a publication, grouped by research theme. Point at a dot for its title, click it for details, and click a theme to filter the list below.</span><span class="rm-lede-phone">My publications by research theme. Tap a theme to filter the list below.</span></p>
+    <div class="rm-toggle" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-view="map" aria-selected="true">Map</button>
+      <button type="button" role="tab" data-view="timeline" aria-selected="false">Timeline</button>
+    </div>
+  </div>
+  <div class="rm-stage">
+    <svg class="rm-svg" role="group" aria-label="Research map"></svg>
+    <div class="rm-tip" role="tooltip" hidden></div>
+    <div class="rm-card" role="dialog" aria-modal="false" hidden></div>
+  </div>
+  <div class="rm-foot">
+    <span class="rm-key"><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" class="rm-key-solid"/></svg> Article, chapter, report or preprint</span>
+    <span class="rm-key"><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="4.5" class="rm-key-hollow"/></svg> Book review or commentary</span>
+    <span class="rm-key rm-key-links">Lines on hover link papers on similar topics</span>
+    <button type="button" class="rm-clear" hidden>Show all themes</button>
+  </div>
+  <div class="rm-grid" aria-label="Research themes"></div>
+  <script type="application/json" id="research-data">{{ dict "themes" $themes "papers" $papers "links" $links | jsonify | safeJS }}</script>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="{{ "js/research-map.js" | relURL }}" defer></script>
+{{ end }}

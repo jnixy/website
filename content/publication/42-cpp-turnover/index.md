@@ -1,4 +1,5 @@
 +++
+research_themes = ["operations"]
 # Paper title
 title = "Elevated Police Turnover following the Summer of George Floyd Protests: A Synthetic Control Study"
 

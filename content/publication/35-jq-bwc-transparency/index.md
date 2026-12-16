@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 # Paper title
 title = "Body-worn cameras and transparency: Experimental evidence of inconsistency in police executive decision-making"
 

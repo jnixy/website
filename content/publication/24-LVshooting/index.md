@@ -1,4 +1,5 @@
 ---
+research_themes: ["force"]
 abstract: ' __BACKGROUND__: The deadliest mass shooting in modern United States history
   occurred on October 1, 2017, in Las Vegas, killing 58 and overwhelming hospitals
   with more than 600 injured. The scope of the tragedy offers insight into medical

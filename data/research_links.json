@@ -1,0 +1,982 @@
+{
+ "links": [
+  [
+   "61-mn-saki-lessons-learned",
+   "68-victim-notification-saki",
+   0.732,
+   "victim notification, sexual assault, kit initiative"
+  ],
+  [
+   "68-victim-notification-saki",
+   "report-nij-mn-saki",
+   0.724,
+   "victim notification, sexual assault, minnesota"
+  ],
+  [
+   "42-cpp-turnover",
+   "54-jcj-turnover",
+   0.628,
+   "floyd protests, resignations, george"
+  ],
+  [
+   "71-what-predicts-sak-testing",
+   "report-nij-mn-saki",
+   0.552,
+   "sexual assault, kits, kit"
+  ],
+  [
+   "61-mn-saki-lessons-learned",
+   "report-nij-mn-saki",
+   0.54,
+   "sexual assault, victim notification, saki"
+  ],
+  [
+   "47-policechief-response-times",
+   "58-police-staffing-response-times",
+   0.537,
+   "response time, staffing levels, dispatch cad"
+  ],
+  [
+   "71-what-predicts-sak-testing",
+   "74-victim-self-protection",
+   0.537,
+   "sexual assault, kit initiative, case"
+  ],
+  [
+   "61-mn-saki-lessons-learned",
+   "71-what-predicts-sak-testing",
+   0.524,
+   "sexual assault, kit initiative, saks"
+  ],
+  [
+   "bookreview-when_police_kill",
+   "chapter-ois-critical_issues",
+   0.515,
+   "officer-involved shootings, deadly force, know don"
+  ],
+  [
+   "68-victim-notification-saki",
+   "71-what-predicts-sak-testing",
+   0.501,
+   "sexual assault, kit initiative, minnesota"
+  ],
+  [
+   "51-crim-war-on-cops-george-floyd",
+   "54-jcj-turnover",
+   0.471,
+   "george floyd, structural time, bayesian"
+  ],
+  [
+   "01-trust-in-police",
+   "03-invariance",
+   0.465,
+   "procedural justice, process-based model, trust"
+  ],
+  [
+   "02-alleged-ferg-effect",
+   "04-sensitivity-to-ferg",
+   0.465,
+   "ferguson effect, organizational justice, publicity"
+  ],
+  [
+   "34-plosone",
+   "59-ajph-commentary",
+   0.454,
+   "shootings gun, public health, deadly force"
+  ],
+  [
+   "60-ppr-vicap",
+   "61-mn-saki-lessons-learned",
+   0.445,
+   "sexual assault, saki sites, kit initiative"
+  ],
+  [
+   "64-de-escalation-training",
+   "67-ai-police-research-tool",
+   0.443,
+   "de-escalation training, systematic social, randomized-controlled trial"
+  ],
+  [
+   "10-ext-legit",
+   "11-extlegit-coop",
+   0.436,
+   "distributive justice, believe legitimacy, procedural"
+  ],
+  [
+   "chapter-ois-critical_issues",
+   "report-pf_phx_ois",
+   0.433,
+   "officer-involved shootings, deadly force"
+  ],
+  [
+   "17-domestic-OIS",
+   "29-domestics-nibrs",
+   0.426,
+   "domestic disturbances, incidents respond, likely involve"
+  ],
+  [
+   "60-ppr-vicap",
+   "report-nij-mn-saki",
+   0.425,
+   "sexual assault, saki, kit"
+  ],
+  [
+   "08-war-on-cops",
+   "15-are-fatalOIS-increasing",
+   0.422,
+   "effect time, events ferguson, number"
+  ],
+  [
+   "68-victim-notification-saki",
+   "74-victim-self-protection",
+   0.417,
+   "sexual assault, kit initiative, victim"
+  ],
+  [
+   "60-ppr-vicap",
+   "68-victim-notification-saki",
+   0.415,
+   "sexual assault, kit initiative, saki"
+  ],
+  [
+   "03-invariance",
+   "49-jrcd-ineffectiveness-legitimacy",
+   0.412,
+   "procedural justice, legitimacy evaluations, perceived"
+  ],
+  [
+   "23-disparity-bias",
+   "30-jcj-oisbenchmarks",
+   0.407,
+   "officer-involved shootings, racial disparities, benchmark"
+  ],
+  [
+   "02-alleged-ferg-effect",
+   "07-negpub-selflegit",
+   0.399,
+   "negative publicity, ferguson effect, organizational justice"
+  ],
+  [
+   "33-cpp-gva",
+   "51-crim-war-on-cops-george-floyd",
+   0.398,
+   "firearm assault, war cops, gun violence"
+  ],
+  [
+   "61-mn-saki-lessons-learned",
+   "74-victim-self-protection",
+   0.39,
+   "sexual assault, kit initiative, case"
+  ],
+  [
+   "59-ajph-commentary",
+   "chapter-ois-critical_issues",
+   0.387,
+   "force officer-involved, shootings, deadly"
+  ],
+  [
+   "39-ppr-covid-dv",
+   "44-cpp-covid-help-seeking",
+   0.38,
+   "domestic violence, effect covid-, time series"
+  ],
+  [
+   "38-jej-sakpolicy",
+   "71-what-predicts-sak-testing",
+   0.378,
+   "sexual assault, sak testing, kit"
+  ],
+  [
+   "04-sensitivity-to-ferg",
+   "07-negpub-selflegit",
+   0.373,
+   "organizational justice, negative publicity, ferguson effect"
+  ],
+  [
+   "30-jcj-oisbenchmarks",
+   "45-pone-nonfatal-shootings",
+   0.365,
+   "race ethnicity, officer-involved shootings, disparities"
+  ],
+  [
+   "13-demeanor-pj-experiments",
+   "27-demeanor-experiments",
+   0.357,
+   "demeanor hypothesis, experimental design, randomized"
+  ],
+  [
+   "26-pjc-demeanor",
+   "27-demeanor-experiments",
+   0.354,
+   "civilians demeanor, experimental design, hypothesis"
+  ],
+  [
+   "43-jclc-standards-of-proof",
+   "52-rs-experiments",
+   0.352,
+   "reasonable suspicion, court, facts"
+  ],
+  [
+   "31-pq-bwc-diffusion",
+   "35-jq-bwc-transparency",
+   0.35,
+   "body-worn cameras, bwc footage, agencies size"
+  ],
+  [
+   "chapter-99-problems",
+   "chapter-ois-critical_issues",
+   0.349,
+   "shootings deadly, officer-involved, force"
+  ],
+  [
+   "32-wapo-defunding-oped",
+   "40-denpo-depolicing-oped",
+   0.348,
+   "de-policing gun, trust, violence"
+  ],
+  [
+   "04-sensitivity-to-ferg",
+   "16-mgmt-ferguson",
+   0.345,
+   "ferguson effect, organizational justice, sensitivity"
+  ],
+  [
+   "08-war-on-cops",
+   "14-perceived-war-on-cops",
+   0.333,
+   "war cops, ferguson effect, high-profile"
+  ],
+  [
+   "35-jq-bwc-transparency",
+   "48-fear-of-police",
+   0.333,
+   "body-worn cameras, experimental design, bwc"
+  ],
+  [
+   "03-invariance",
+   "11-extlegit-coop",
+   0.332,
+   "distributive justice, process-based model, procedural"
+  ],
+  [
+   "49-jrcd-ineffectiveness-legitimacy",
+   "chapter-PJ-critical_issues",
+   0.33,
+   "procedural justice, legitimacy"
+  ],
+  [
+   "33-cpp-gva",
+   "46-ppr-trauma-proximity-firearm-assaults",
+   0.329,
+   "firearm assault, gun violence, six years"
+  ],
+  [
+   "bookreview-when_police_kill",
+   "report-pf_phx_ois",
+   0.324,
+   "deadly force, officer-involved shootings"
+  ],
+  [
+   "13-demeanor-pj-experiments",
+   "26-pjc-demeanor",
+   0.321,
+   "procedural justice, demeanor hypothesis, experimental design"
+  ],
+  [
+   "03-invariance",
+   "10-ext-legit",
+   0.318,
+   "distributive justice, procedural, legitimacy"
+  ],
+  [
+   "14-perceived-war-on-cops",
+   "62-american-policing-post-ferguson",
+   0.317,
+   "war cops, ferguson, americans"
+  ],
+  [
+   "01-trust-in-police",
+   "49-jrcd-ineffectiveness-legitimacy",
+   0.315,
+   "procedural justice, mail random, perceived"
+  ],
+  [
+   "45-pone-nonfatal-shootings",
+   "59-ajph-commentary",
+   0.314,
+   "public health, nonfatal shootings, gun violence"
+  ],
+  [
+   "59-ajph-commentary",
+   "report-pf_phx_ois",
+   0.302,
+   "deadly force, officer-involved shootings"
+  ],
+  [
+   "08-war-on-cops",
+   "62-american-policing-post-ferguson",
+   0.3,
+   "war cops, ferguson, force"
+  ],
+  [
+   "31-pq-bwc-diffusion",
+   "bookreview-cops_cameras_crisis",
+   0.3,
+   "body-worn cameras, force complaints, bwcs"
+  ],
+  [
+   "40-denpo-depolicing-oped",
+   "55-crim-denver-depolicing",
+   0.3,
+   "covid-, crime, violent"
+  ],
+  [
+   "62-american-policing-post-ferguson",
+   "chapter-ois-critical_issues",
+   0.299,
+   "force officer-involved, shootings"
+  ],
+  [
+   "02-alleged-ferg-effect",
+   "16-mgmt-ferguson",
+   0.298,
+   "ferguson effect, organizational justice, less willingness"
+  ],
+  [
+   "03-invariance",
+   "chapter-PJ-critical_issues",
+   0.297,
+   "procedural justice, legitimacy, theory"
+  ],
+  [
+   "42-cpp-turnover",
+   "51-crim-war-on-cops-george-floyd",
+   0.296,
+   "george floyd, time series, bayesian structural"
+  ],
+  [
+   "06-birds-eye",
+   "23-disparity-bias",
+   0.293,
+   "shootings race, fatally shot, likely white"
+  ],
+  [
+   "34-plosone",
+   "45-pone-nonfatal-shootings",
+   0.292,
+   "public health, gun violence, shootings"
+  ],
+  [
+   "28-perceived-aud-legit",
+   "49-jrcd-ineffectiveness-legitimacy",
+   0.291,
+   "legitimacy procedural, second national, perceived"
+  ],
+  [
+   "44-cpp-covid-help-seeking",
+   "chapter-ebp-DV-police",
+   0.289,
+   "domestic violence, victim, promise"
+  ],
+  [
+   "15-are-fatalOIS-increasing",
+   "62-american-policing-post-ferguson",
+   0.288,
+   "post-ferguson era, officer-involved shootings, ferguson"
+  ],
+  [
+   "75-ab392-deadly-force",
+   "chapter-ois-critical_issues",
+   0.287,
+   "force officer-involved, shootings, deadly"
+  ],
+  [
+   "50-pq-firearm-draws",
+   "76-paper-holster",
+   0.286,
+   "firearm display, draw point, force"
+  ],
+  [
+   "04-sensitivity-to-ferg",
+   "09-police-trust-in-agency",
+   0.285,
+   "sample sheriff, supervisor, organizational"
+  ],
+  [
+   "12-hostile-media-efx",
+   "28-perceived-aud-legit",
+   0.285,
+   "hostile media, theoretical, perceptions"
+  ],
+  [
+   "59-ajph-commentary",
+   "chapter-99-problems",
+   0.285,
+   "officer-involved shootings, gun violence, deadly force"
+  ],
+  [
+   "20-rjs",
+   "21-citizen-oversight",
+   0.282,
+   "anchored broader, justice citizens, perceptions procedural"
+  ],
+  [
+   "07-negpub-selflegit",
+   "16-mgmt-ferguson",
+   0.28,
+   "ferguson effect, organizational justice, self-legitimacy"
+  ],
+  [
+   "34-plosone",
+   "chapter-99-problems",
+   0.28,
+   "deadly force, officer-involved shootings, gun violence"
+  ],
+  [
+   "35-jq-bwc-transparency",
+   "bookreview-cops_cameras_crisis",
+   0.279,
+   "body-worn cameras, transparency accountability, white"
+  ],
+  [
+   "02-alleged-ferg-effect",
+   "21-citizen-oversight",
+   0.277,
+   "organizational justice, sheriff deputies, ordinary least"
+  ],
+  [
+   "45-pone-nonfatal-shootings",
+   "46-ppr-trauma-proximity-firearm-assaults",
+   0.277,
+   "trauma care, public health, gun violence"
+  ],
+  [
+   "75-ab392-deadly-force",
+   "76-paper-holster",
+   0.276,
+   "shootings policy, deadly force, robustness checks"
+  ],
+  [
+   "16-mgmt-ferguson",
+   "18-mgmt-sc-oj",
+   0.275,
+   "organizational justice, job satisfaction, managers"
+  ],
+  [
+   "10-ext-legit",
+   "chapter-PJ-critical_issues",
+   0.274,
+   "procedural justice, legitimacy, literature"
+  ],
+  [
+   "20-rjs",
+   "chapter-PJ-critical_issues",
+   0.274,
+   "procedural justice, theory"
+  ],
+  [
+   "38-jej-sakpolicy",
+   "report-nij-mn-saki",
+   0.273,
+   "sexual assault, kit, victim"
+  ],
+  [
+   "07-negpub-selflegit",
+   "09-police-trust-in-agency",
+   0.266,
+   "sample sheriff, self-legitimacy, organizational"
+  ],
+  [
+   "06-birds-eye",
+   "30-jcj-oisbenchmarks",
+   0.265,
+   "shootings race, likely white, fatally shot"
+  ],
+  [
+   "13-demeanor-pj-experiments",
+   "49-jrcd-ineffectiveness-legitimacy",
+   0.265,
+   "procedural justice, race, vary"
+  ],
+  [
+   "20-rjs",
+   "28-perceived-aud-legit",
+   0.265,
+   "procedural justice, model perceived, indirectly affect"
+  ],
+  [
+   "38-jej-sakpolicy",
+   "74-victim-self-protection",
+   0.262,
+   "sexual assault, rape, victim"
+  ],
+  [
+   "51-crim-war-on-cops-george-floyd",
+   "55-crim-denver-depolicing",
+   0.262,
+   "george floyd, murder, violence"
+  ],
+  [
+   "65-science-under-scrutiny",
+   "77-ccj-productivity",
+   0.259,
+   "criminal justice, open science, states"
+  ],
+  [
+   "07-negpub-selflegit",
+   "18-mgmt-sc-oj",
+   0.258,
+   "organizational justice, self-legitimacy, expressed"
+  ],
+  [
+   "01-trust-in-police",
+   "09-police-trust-in-agency",
+   0.257,
+   "procedural justice, associated trust, context"
+  ],
+  [
+   "39-ppr-covid-dv",
+   "chapter-ebp-DV-police",
+   0.257,
+   "domestic violence, criminal justice, service"
+  ],
+  [
+   "63-emotion-recognition-test-for-policing",
+   "64-de-escalation-training",
+   0.257,
+   "force records, training, empathy"
+  ],
+  [
+   "64-de-escalation-training",
+   "70-warrior-guardian-reform",
+   0.257,
+   "training programs, policymakers consider, suggest"
+  ],
+  [
+   "44-cpp-covid-help-seeking",
+   "58-police-staffing-response-times",
+   0.255,
+   "calls, time, seven"
+  ],
+  [
+   "08-war-on-cops",
+   "33-cpp-gva",
+   0.254,
+   "line duty, war cops, violence"
+  ],
+  [
+   "63-emotion-recognition-test-for-policing",
+   "67-ai-police-research-tool",
+   0.251,
+   "intelligence, measures, test"
+  ],
+  [
+   "06-birds-eye",
+   "15-are-fatalOIS-increasing",
+   0.25,
+   "fatally shot, officer-involved shootings, fatal"
+  ],
+  [
+   "32-wapo-defunding-oped",
+   "33-cpp-gva",
+   0.25,
+   "state-level variation, gun violence, trends time"
+  ],
+  [
+   "75-ab392-deadly-force",
+   "report-pf_phx_ois",
+   0.246,
+   "deadly force, officer-involved shootings"
+  ],
+  [
+   "11-extlegit-coop",
+   "chapter-PJ-critical_issues",
+   0.244,
+   "procedural justice, legitimacy"
+  ],
+  [
+   "04-sensitivity-to-ferg",
+   "21-citizen-oversight",
+   0.24,
+   "organizational justice, sheriff deputies, toward"
+  ],
+  [
+   "13-demeanor-pj-experiments",
+   "36-cpp-pandemic-policing",
+   0.24,
+   "procedural justice, experimental design, experiment"
+  ],
+  [
+   "02-alleged-ferg-effect",
+   "19-ecological-cooperation",
+   0.233,
+   "justice self-legitimacy, community, organizational"
+  ],
+  [
+   "06-birds-eye",
+   "17-domestic-OIS",
+   0.232,
+   "washington post, fatal shootings, civilians"
+  ],
+  [
+   "37-ppr-bor-replication",
+   "48-fear-of-police",
+   0.231,
+   "black americans, killings, race"
+  ],
+  [
+   "45-pone-nonfatal-shootings",
+   "66-killing-cascade",
+   0.231,
+   "texas california, wound, shootings"
+  ],
+  [
+   "44-cpp-covid-help-seeking",
+   "54-jcj-turnover",
+   0.228,
+   "time series, synthetic counterfactual, bayesian structural"
+  ],
+  [
+   "38-jej-sakpolicy",
+   "chapter-ebp-DV-police",
+   0.228,
+   "arrest made, service providers, mandatory"
+  ],
+  [
+   "36-cpp-pandemic-policing",
+   "48-fear-of-police",
+   0.227,
+   "experimental design, fear racial, experiment"
+  ],
+  [
+   "06-birds-eye",
+   "bookreview-pulled_over",
+   0.227,
+   "implicit bias, race"
+  ],
+  [
+   "29-domestics-nibrs",
+   "chapter-ebp-DV-police",
+   0.225,
+   "domestic, system, victim"
+  ],
+  [
+   "07-negpub-selflegit",
+   "12-hostile-media-efx",
+   0.224,
+   "ferguson effect, media coverage, empirical attention"
+  ],
+  [
+   "09-police-trust-in-agency",
+   "18-mgmt-sc-oj",
+   0.224,
+   "organizational, self-legitimacy, literature"
+  ],
+  [
+   "bookreview-when_police_kill",
+   "chapter-99-problems",
+   0.224,
+   "officer-involved shootings, deadly force, multiple"
+  ],
+  [
+   "46-ppr-trauma-proximity-firearm-assaults",
+   "51-crim-war-on-cops-george-floyd",
+   0.223,
+   "firearm assault, gun violence, time"
+  ],
+  [
+   "02-alleged-ferg-effect",
+   "40-denpo-depolicing-oped",
+   0.222,
+   "ferguson effect, violent crime, de-policing"
+  ],
+  [
+   "18-mgmt-sc-oj",
+   "19-ecological-cooperation",
+   0.221,
+   "organizational justice, self-legitimacy, higher"
+  ],
+  [
+   "34-plosone",
+   "37-ppr-bor-replication",
+   0.221,
+   "public health, deadly force, incidents involving"
+  ],
+  [
+   "04-sensitivity-to-ferg",
+   "14-perceived-war-on-cops",
+   0.22,
+   "ferguson effect, de-policing, negative"
+  ],
+  [
+   "18-mgmt-sc-oj",
+   "70-warrior-guardian-reform",
+   0.22,
+   "training programs, associated support, relationship"
+  ],
+  [
+   "04-sensitivity-to-ferg",
+   "19-ecological-cooperation",
+   0.218,
+   "organizational justice, less likely, residents"
+  ],
+  [
+   "76-paper-holster",
+   "chapter-ois-critical_issues",
+   0.218,
+   "force officer-involved, shootings, deadly"
+  ],
+  [
+   "44-cpp-covid-help-seeking",
+   "47-policechief-response-times",
+   0.215,
+   "time series, daily, changes"
+  ],
+  [
+   "54-jcj-turnover",
+   "55-crim-denver-depolicing",
+   0.212,
+   "george floyd, significant increase, following"
+  ],
+  [
+   "01-trust-in-police",
+   "26-pjc-demeanor",
+   0.211,
+   "procedural justice, influence, trust"
+  ],
+  [
+   "39-ppr-covid-dv",
+   "58-police-staffing-response-times",
+   0.211,
+   "calls service, lake cities, salt"
+  ],
+  [
+   "23-disparity-bias",
+   "45-pone-nonfatal-shootings",
+   0.21,
+   "racial disparities, officer-involved shootings, less likely"
+  ],
+  [
+   "73-fast-and-spurious",
+   "75-ab392-deadly-force",
+   0.21,
+   "synthetic control, shootings, rose"
+  ],
+  [
+   "12-hostile-media-efx",
+   "26-pjc-demeanor",
+   0.207,
+   "theoretical framework, metropolitan department, attitudes behaviors"
+  ],
+  [
+   "37-ppr-bor-replication",
+   "59-ajph-commentary",
+   0.206,
+   "public health, deadly force, violence"
+  ],
+  [
+   "20-rjs",
+   "36-cpp-pandemic-policing",
+   0.202,
+   "procedural justice, national sample, social"
+  ],
+  [
+   "51-crim-war-on-cops-george-floyd",
+   "chapter-violence-against-police",
+   0.201,
+   "safety gun, violence, assault"
+  ],
+  [
+   "31-pq-bwc-diffusion",
+   "48-fear-of-police",
+   0.198,
+   "body-worn cameras, bwc, americans"
+  ],
+  [
+   "01-trust-in-police",
+   "70-warrior-guardian-reform",
+   0.198,
+   "positively associated, findings suggest, attitudes toward"
+  ],
+  [
+   "03-invariance",
+   "41-jq-trad-legit",
+   0.196,
+   "legitimacy appears, obligation obey, distributive"
+  ],
+  [
+   "38-jej-sakpolicy",
+   "42-cpp-turnover",
+   0.195,
+   "time series, large western, structural time-series"
+  ],
+  [
+   "42-cpp-turnover",
+   "47-policechief-response-times",
+   0.193,
+   "time series, workforce, crisis"
+  ],
+  [
+   "17-domestic-OIS",
+   "30-jcj-oisbenchmarks",
+   0.191,
+   "washington post, officer-involved shootings, fatal"
+  ],
+  [
+   "52-rs-experiments",
+   "bookreview-pulled_over",
+   0.189,
+   "traffic stops, investigatory"
+  ],
+  [
+   "57-CAD-canada-OIS",
+   "report-pf_phx_ois",
+   0.182,
+   "deadly force, shootings"
+  ],
+  [
+   "63-emotion-recognition-test-for-policing",
+   "72-hiring-and-screening",
+   0.181,
+   "originality value, design methodology, hiring"
+  ],
+  [
+   "12-hostile-media-efx",
+   "27-demeanor-experiments",
+   0.179,
+   "effect civilians, united states, fear"
+  ],
+  [
+   "57-CAD-canada-OIS",
+   "75-ab392-deadly-force",
+   0.177,
+   "deadly force, shootings, incident-level"
+  ],
+  [
+   "23-disparity-bias",
+   "bookreview-pulled_over",
+   0.175,
+   "racial disparities, bias, race"
+  ],
+  [
+   "34-plosone",
+   "57-CAD-canada-OIS",
+   0.171,
+   "deadly force, shootings, incidents"
+  ],
+  [
+   "46-ppr-trauma-proximity-firearm-assaults",
+   "chapter-violence-against-police",
+   0.17,
+   "gun violence, factors influencing, assault"
+  ],
+  [
+   "24-LVshooting",
+   "57-CAD-canada-OIS",
+   0.169,
+   "shootings, calls, occurred"
+  ],
+  [
+   "50-pq-firearm-draws",
+   "53-generalizability",
+   0.169,
+   "external validity, agencies, present"
+  ],
+  [
+   "66-killing-cascade",
+   "75-ab392-deadly-force",
+   0.169,
+   "california, shootings, count"
+  ],
+  [
+   "21-citizen-oversight",
+   "32-wapo-defunding-oped",
+   0.168,
+   "citizens oversight, legitimacy, explore"
+  ],
+  [
+   "30-jcj-oisbenchmarks",
+   "66-killing-cascade",
+   0.168,
+   "california, texas, shot"
+  ],
+  [
+   "33-cpp-gva",
+   "chapter-violence-against-police",
+   0.166,
+   "gun violence, assault, gva"
+  ],
+  [
+   "11-extlegit-coop",
+   "41-jq-trad-legit",
+   0.165,
+   "legitimacy, cooperation, legitimate"
+  ],
+  [
+   "36-cpp-pandemic-policing",
+   "69-public-reactions-to-accurate-stats",
+   0.164,
+   "experimental design, public, experiment"
+  ],
+  [
+   "52-rs-experiments",
+   "64-de-escalation-training",
+   0.162,
+   "experimental, look, consider"
+  ],
+  [
+   "64-de-escalation-training",
+   "chapter-leads",
+   0.162,
+   "programs, communication, improving"
+  ],
+  [
+   "35-jq-bwc-transparency",
+   "69-public-reactions-to-accurate-stats",
+   0.16,
+   "experimental design, officer-involved shootings, public"
+  ],
+  [
+   "42-cpp-turnover",
+   "73-fast-and-spurious",
+   0.16,
+   "synthetic control, time series, following"
+  ],
+  [
+   "48-fear-of-police",
+   "bookreview-cops_cameras_crisis",
+   0.16,
+   "body-worn cameras, white, evidence"
+  ],
+  [
+   "24-LVshooting",
+   "45-pone-nonfatal-shootings",
+   0.158,
+   "shootings victim, care, gathered"
+  ],
+  [
+   "05-cartels",
+   "67-ai-police-research-tool",
+   0.155,
+   "social, intelligence, provides"
+  ],
+  [
+   "32-wapo-defunding-oped",
+   "bookreview-crim_explains_police_violence",
+   0.153,
+   "gun violence, culture"
+  ],
+  [
+   "26-pjc-demeanor",
+   "41-jq-trad-legit",
+   0.152,
+   "hypothesis, fairness, cooperation"
+  ],
+  [
+   "bookreview-crim_explains_police_violence",
+   "chapter-violence-against-police",
+   0.15,
+   "gun violence, available, areas"
+  ]
+ ]
+}

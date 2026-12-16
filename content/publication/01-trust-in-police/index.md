@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 # Paper title
 title = "Trust in the Police:  The Influence of Procedural Justice and Perceived Collective Efficacy"
 

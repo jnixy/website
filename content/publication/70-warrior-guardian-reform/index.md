@@ -1,4 +1,5 @@
 +++
+research_themes = ["officers"]
 # Paper title
 title = "The relationship between warrior and guardian mindsets and support for police reform"
 

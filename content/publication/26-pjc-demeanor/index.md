@@ -1,4 +1,5 @@
 +++
+research_themes = ["officers"]
 # Paper title
 title = "Demeanor and Police Culture: Theorizing How Civilian Cooperation Influences Police Officers"
 

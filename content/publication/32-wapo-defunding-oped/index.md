@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 # Paper title
 title = "Defunding or disbanding the police is a dangerous idea if done hastily"
 

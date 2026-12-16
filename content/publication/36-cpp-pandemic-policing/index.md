@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 # Paper title
 title = "What Does the Public Want Police to Do During Pandemics? A National Experiment"
 

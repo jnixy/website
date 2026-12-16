@@ -1,4 +1,5 @@
 +++
+research_themes = ["force"]
 # Paper title
 title = "Gun victimization in the line of duty: Fatal and non-fatal firearm assaults on police officers in the United States, 2014-2019"
 

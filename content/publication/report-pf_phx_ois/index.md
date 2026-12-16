@@ -1,4 +1,5 @@
 +++
+research_themes = ["force"]
 # Paper title
 title = "Analysis of 2018 Use of Deadly Force by the Phoenix Police Department"
 
