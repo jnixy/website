@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 # Paper title
 title = "Understanding the Bounds of Legitimacy: Weber’s Facets of Legitimacy and the Police Empowerment Hypothesis"
 

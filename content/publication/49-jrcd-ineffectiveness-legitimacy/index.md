@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 # Paper title
 title = "Does Procedural Justice Reduce the Harmful Effects of Perceived Ineffectiveness on Police Legitimacy?"
 

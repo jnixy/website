@@ -1,4 +1,5 @@
 +++
+research_themes = ["officers"]
 # Paper title
 title = "Police Managers’ Self-Control and Support for Organizational Justice"
 

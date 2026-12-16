@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 # Paper title
 title = "Review of ‘‘Cops, Cameras, and Crisis’’"
 

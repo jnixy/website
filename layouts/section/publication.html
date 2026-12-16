@@ -64,6 +64,8 @@
       </p>
       {{ end }}
 
+      {{ partial "research-map.html" . }}
+
       {{/* Array of distinct years. */}}
       {{ range .Pages.ByDate.Reverse }}
         {{ $year := print (.Date.Format "2006") }}
@@ -99,6 +101,18 @@
             {{ end }}
           </select>
         </div>
+        {{ with site.Data.research_themes }}
+        <div class="col-auto">
+          <select class="pub-filters theme-select form-control form-control-sm" data-filter-group="theme" aria-label="Research theme">
+            <option value="">Research theme</option>
+            {{ range . }}
+            {{ $id := .id }}
+            {{ $n := len (where $.Pages "Params.research_themes" "intersect" (slice $id)) }}
+            <option value=".theme-{{ $id }}">{{ .name }} ({{ $n }})</option>
+            {{ end }}
+          </select>
+        </div>
+        {{ end }}
       </div>
 
       <div id="container-publications">
@@ -110,7 +124,7 @@
           {{ $.Scratch.Set "pubtype" 0 }}
         {{ end }}
 
-        <div class="grid-sizer col-lg-12 isotope-item pubtype-{{ $.Scratch.Get "pubtype" }} year-{{ .Date.Format "2006" }}">
+        <div class="grid-sizer col-lg-12 isotope-item pubtype-{{ $.Scratch.Get "pubtype" }} year-{{ .Date.Format "2006" }}{{ range .Params.research_themes }} theme-{{ . }}{{ end }}" id="pub-{{ path.Base .File.Dir }}">
           {{ if eq $.Params.view 1 }}
             {{ partial "li_list" . }}
           {{ else if eq $.Params.view 3 }}

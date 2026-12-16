@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 title = "Is the Effect of Procedural Justice on Police Legitimacy Invariant? Testing the Generality of Procedural Justice and Competing Antecedents of Legitimacy"
 
 authors = ["Scott Wolfe", "admin", "Robert Kaminski", "Jeff Rojek"]

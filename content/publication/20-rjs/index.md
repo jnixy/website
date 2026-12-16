@@ -1,4 +1,5 @@
 +++
+research_themes = ["legitimacy"]
 # Paper title
 title = "Testing a Social Schematic Model of Police Procedural Justice"
 

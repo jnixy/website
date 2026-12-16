@@ -1,4 +1,5 @@
 +++
+research_themes = ["officers"]
 # Paper title
 title = "The Impact of Negative Publicity on Police Self-legitimacy"
 

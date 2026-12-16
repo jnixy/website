@@ -1,4 +1,5 @@
 +++
+research_themes = ["officers"]
 # Paper title
 title = "Police Officers’ Trust in Their Agency: Does Self-Legitimacy Protect Against Supervisor Procedural Injustice?"
 

@@ -1,4 +1,5 @@
 +++
+research_themes = ["operations"]
 # Paper title
 title = "The fast and the spurious: A causal evaluation of NYPD's pursuit policy, 2022-2025"
 

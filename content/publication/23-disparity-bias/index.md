@@ -1,4 +1,5 @@
 +++
+research_themes = ["force"]
 # Paper title
 title = "Disparity Does Not Mean Bias: Making Sense of Observed Racial Disparities in Fatal Officer-involved Shootings with Multiple Benchmarks"
 

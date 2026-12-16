@@ -1,4 +1,5 @@
 +++
+research_themes = ["operations"]
 # Paper title
 title = "Turnover in large US police agencies following the George Floyd Protests"
 

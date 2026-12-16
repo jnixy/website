@@ -1,4 +1,5 @@
 +++
+research_themes = ["force"]
 # Paper title
 title = "A National Analysis of Trauma Care Proximity and Firearm Assault Survival among U.S. Police"
 

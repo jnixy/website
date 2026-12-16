@@ -1,4 +1,5 @@
 +++
+research_themes = ["officers"]
 title = "The Alleged Ferguson Effect and Police Willingness to Engage in Community Partnership"
 
 authors = ["Scott Wolfe", "admin"]

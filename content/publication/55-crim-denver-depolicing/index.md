@@ -1,4 +1,5 @@
 +++
+research_themes = ["operations"]
 # Paper title
 title = "When police pull back: Neighborhood-level effects of de-policing on violent and property crime"
 

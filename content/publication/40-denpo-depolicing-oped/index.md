@@ -1,4 +1,5 @@
 +++
+research_themes = ["operations"]
 # Paper title
 title = "Understanding Denver’s devastating rise in violent crime in 2020"
 
