@@ -76,9 +76,13 @@ jobs:
         python -u scripts/generate_dog_shooting_tracker.py $ARGS
 
     # Agency OIS pages (scripts/dog_tracker_official.py) change slowly, so the
-    # scheduled run checks them on Mondays only; a dispatch with
-    # official_only=true runs just this step. A fetch/parse failure is a
-    # warning inside the script, never a red run.
+    # scheduled run checks them about weekly: whenever 6+ days have passed
+    # since the date in OFFICIAL_STAMP (written after each successful real
+    # check). This replaced a "Monday UTC only" test, which skipped whole weeks
+    # once GitHub started the cron up to ~20h late (Dec 14 ran on Tuesday) or
+    # a Monday news step failed. 6 rather than 7 days absorbs that lag. A
+    # dispatch with official_only=true runs just this step, regardless of the
+    # stamp. A fetch/parse failure is a warning inside the script, never a red run.
     - name: Cross-check agency records
       if: >-
         github.event.inputs.discover_only != 'true' &&
@@ -87,13 +91,20 @@ jobs:
         ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         DRY_RUN: ${{ github.event.inputs.dry_run }}
         OFFICIAL_ONLY: ${{ github.event.inputs.official_only }}
+        OFFICIAL_STAMP: datasets/dog-shootings-official-last-run.txt
       run: |
-        if [ "$OFFICIAL_ONLY" != "true" ] && [ "$(date -u +%u)" != "1" ]; then
-          echo "Not Monday -- skipping agency records."; exit 0
+        if [ "$OFFICIAL_ONLY" != "true" ]; then
+          LAST=$(cat "$OFFICIAL_STAMP" 2>/dev/null || echo 1970-01-01)
+          AGE=$(( ( $(date -u +%s) - $(date -u -d "$LAST" +%s) ) / 86400 ))
+          if [ "$AGE" -lt 6 ]; then
+            echo "Agency records last checked $LAST ($AGE days ago) -- skipping."; exit 0
+          fi
+          echo "Agency records last checked $LAST ($AGE days ago) -- checking now."
         fi
         ARGS="--official"
         if [ "$DRY_RUN" = "true" ]; then ARGS="$ARGS --dry-run"; fi
         python -u scripts/generate_dog_shooting_tracker.py $ARGS
+        if [ "$DRY_RUN" != "true" ]; then date -u +%F > "$OFFICIAL_STAMP"; fi
 
     - name: Commit and push if changes
       # A discover-only or dry-run invocation writes nothing, so there is
@@ -103,5 +114,5 @@ jobs:
       run: |
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
         git config --local user.name "github-actions[bot]"
-        git add datasets/dog-shootings.csv datasets/dog-shootings-seen-urls.json static/data/dog-shooting-tracker.json static/data/dog-shootings.csv
+        git add datasets/dog-shootings.csv datasets/dog-shootings-seen-urls.json datasets/dog-shootings-official-last-run.txt static/data/dog-shooting-tracker.json static/data/dog-shootings.csv
         git diff --quiet && git diff --staged --quiet || (git commit -m "Update dog shooting tracker [automated]" && git pull --rebase && git push)

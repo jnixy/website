@@ -166,7 +166,13 @@ python scripts/generate_dog_shooting_tracker.py --official --dry-run   # preview
 python scripts/generate_dog_shooting_tracker.py --official             # write
 ```
 
-The scheduled workflow runs `--official` on **Mondays** after the news pass. A
+The scheduled workflow runs `--official` after the news pass **about weekly**:
+whenever 6 or more days have passed since the date in
+`datasets/dog-shootings-official-last-run.txt`, which the workflow rewrites after
+each successful non-dry run (delete the file, or dispatch with
+`official_only=true`, to force a check). This replaced a "Monday UTC only" rule
+on 2026-12-16, after GitHub's scheduler lag (runs starting up to ~20 hours late)
+pushed the Dec 14 run into Tuesday and that week's check was skipped. A
 page that fails to fetch or parse only prints a warning (and a parser that
 returns 0 records from a large page prints `layout changed?`). An API failure on
 more than half the records fails the run, the same as the news path.
