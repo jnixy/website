@@ -5,7 +5,15 @@
     <link>https://jnix.netlify.app/police-shooting-news/</link>
     <description>Automated news aggregation tracking police-involved shootings in the United States</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:12:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:02:55 +0000</lastBuildDate>
+    <item>
+      <title>Burns police officer shoots , kills woman after confrontation</title>
+      <link>https://katu.com/news/local/burns-police-officer-shoots-kills-woman-after-confrontation</link>
+      <description/>
+      <pubDate>Wed, 16 Dec 2026 07:30:00 +0000</pubDate>
+      <category>incident</category>
+      <source>katu.com</source>
+    </item>
     <item>
       <title>Casa Grande Police Shooting Leaves Three Officers Hurt , Suspect Dead</title>
       <link>https://www.lawofficer.com/casa-grande-police-shooting/</link>
@@ -397,14 +405,6 @@
       <pubDate>Thu, 22 Oct 2026 03:00:00 +0000</pubDate>
       <category>incident</category>
       <source>wbap.com</source>
-    </item>
-    <item>
-      <title>Austin ICE shooting : Man shot by agents formally indicted</title>
-      <link>https://www.fox7austin.com/news/austin-ice-shooting-wilbur-perez-indictment</link>
-      <description/>
-      <pubDate>Thu, 22 Oct 2026 01:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>fox7austin.com</source>
     </item>
   </channel>
 </rss>

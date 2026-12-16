@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-16T02:12:31Z",
+  "generated_at": "2026-12-16T17:02:55Z",
   "stories": [
+    {
+      "title": "Burns police officer shoots , kills woman after confrontation",
+      "url": "https://katu.com/news/local/burns-police-officer-shoots-kills-woman-after-confrontation",
+      "description": "",
+      "date": "2026-12-16T07:30:00Z",
+      "source": "katu.com",
+      "category": "incident"
+    },
     {
       "title": "Casa Grande Police Shooting Leaves Three Officers Hurt , Suspect Dead",
       "url": "https://www.lawofficer.com/casa-grande-police-shooting/",
@@ -1591,14 +1599,6 @@
       "description": "",
       "date": "2026-08-20T21:45:00Z",
       "source": "nypost.com",
-      "category": "incident"
-    },
-    {
-      "title": "Baltimore County officer shot in Pikesville leaves rehab",
-      "url": "https://www.wbaltv.com/article/pikesville-baltimore-county-officer-released-from-rehab/73479777",
-      "description": "",
-      "date": "2026-08-20T03:00:00Z",
-      "source": "wbaltv.com",
       "category": "incident"
     }
   ]
