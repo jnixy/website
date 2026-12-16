@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T02:39:01Z",
+  "generated_at": "2026-12-16T16:04:06Z",
   "total_incidents": 94,
-  "reviewed_count": 87,
-  "total_sources": 286,
+  "reviewed_count": 94,
+  "total_sources": 285,
   "date_range": {
     "earliest": "2026-01-05",
-    "latest": "2026-12-08"
+    "latest": "2026-12-13"
   },
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 90,
+    "current_year_to_date": 94,
     "prior_year_same_point": 0,
     "as_of_day_of_year": 350
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 90
+      "count": 94
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 61
+      "count": 60
     },
     {
       "label": "injured-survived",
@@ -31,7 +31,7 @@
     },
     {
       "label": "unknown",
-      "count": 13
+      "count": 14
     },
     {
       "label": "unharmed",
@@ -45,11 +45,11 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 47
+      "count": 45
     },
     {
       "label": "unrelated call response",
-      "count": 20
+      "count": 21
     },
     {
       "label": "warrant service",
@@ -77,6 +77,10 @@
     },
     {
       "label": "traffic stop",
+      "count": 1
+    },
+    {
+      "label": "other",
       "count": 1
     }
   ],
@@ -285,6 +289,29 @@
   ],
   "recent_incidents": [
     {
+      "incident_date": "2026-12-13",
+      "date_precision": "day",
+      "city": "Miami",
+      "state": "FL",
+      "agency_name": "Miami Police Department",
+      "circumstance": "unrelated call response",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "unknown",
+      "summary": "A Miami police officer responding around 8:30 a.m. Sunday to a resident's report of someone trying to break into a home at 41 NW 53rd St., near Little Haiti, was charged and bitten on the leg by a Rottweiler mix and fatally shot it. The officer was treated at Jackson Memorial Hospital; Miami-Dade Animal Services took custody of the dog.",
+      "source_url": "https://www.local10.com/news/2026/12/13/police-dog-dies-after-injuring-police-officer-in-miami/",
+      "source_name": "WPLG Local 10",
+      "additional_sources": [
+        "https://wisevoter.com/world/us/fl/miami/2026/12/13/miami-officer-bitten-dog-shot-break-in",
+        "https://hoodline.com/2026/12/miami-officer-hospitalized-after-dog-bites-leg-during-break-in-call-police-kill-animal/",
+        "https://www.local10.com/video/news/2026/12/13/police-miami-officer-fatally-shoots-dog-during-attack/"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": true
+    },
+    {
       "incident_date": "2026-12-08",
       "date_precision": "day",
       "city": "Evergreen Park",
@@ -303,7 +330,6 @@
         "https://patch.com/illinois/evergreenpark/family-dog-mauls-3-year-old-boy-death-evergreen-park-police",
         "https://www.fox32chicago.com/news/evergreen-park-dog-attack-paxton-hamerski",
         "https://southwestregionalpublishing.com/2026/12/10/evergreen-park-boy-3-dies-after-dog-attack/",
-        "https://patch.com/illinois/oakforest/10k-reward-teens-slaying-family-wins-fight-honor-late-teen-12-5m-water-lawsuit",
         "https://www.chicagotribune.com/2026/12/10/dog-evergreen-park-attack-pit-bull/",
         "https://www.yahoo.com/news/articles/father-mourns-son-3-killed-190815808.html",
         "https://www.yahoo.com/news/articles/father-mourns-son-3-killed-190815152.html"
@@ -311,7 +337,7 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "incident_date": "2026-12-07",
@@ -320,19 +346,91 @@
       "state": "MD",
       "agency_name": "Princess Anne Police Department",
       "circumstance": "dog attack/bite call",
-      "dog_outcome": "killed",
+      "dog_outcome": "unknown",
       "dog_targeted": "yes",
       "human_injured_by_fire": "unknown",
-      "summary": "A pit bull attacked a woman in her front yard on Antioch Avenue in Princess Anne on December 7, 2026. After an officer's OC spray interrupted one dog's attack, the second dog resumed attacking the woman and advanced toward the responding officer, who fired his weapon to stop the assault; the woman was airlifted to a trauma center with severe injuries.",
-      "source_url": "https://hoodline.com/2026/12/princess-anne-officer-shoots-dog-after-pit-bulls-maul-woman-on-antioch-avenue/",
-      "source_name": "Hoodline",
+      "summary": "Princess Anne police dispatched just after 12:45 p.m. on Dec. 7 to Antioch Avenue found two pit bulls attacking a woman in a front yard. OC spray drove one dog off, but the second resumed the attack and advanced toward the officer, who shot it; Somerset Animal Control took that dog into custody, its condition not reported. The woman was flown to Shock Trauma with severe injuries.",
+      "source_url": "https://www.wmdt.com/news/top-stories/two-pitbulls-attack-woman-in-princess-anne-one-dog-shot-by-police/article_a98a26b6-c7d9-4ae6-8bb3-9274adf4e9e5.html",
+      "source_name": "WMDT",
       "additional_sources": [
-        "https://www.wmdt.com/news/top-stories/two-pitbulls-attack-woman-in-princess-anne-one-dog-shot-by-police/article_a98a26b6-c7d9-4ae6-8bb3-9274adf4e9e5.html"
+        "https://hoodline.com/2026/12/princess-anne-officer-shoots-dog-after-pit-bulls-maul-woman-on-antioch-avenue/"
       ],
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": false
+      "reviewed": true
+    },
+    {
+      "incident_date": "2026-12-07",
+      "date_precision": "day",
+      "city": "",
+      "state": "MD",
+      "agency_name": "Prince George's County Sheriff's Office",
+      "circumstance": "other",
+      "dog_outcome": "unknown",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "no",
+      "summary": "A Prince George's County sheriff's deputy serving a peace order at a home in the 3100 block of Tucker Road at 9:54 p.m. on Dec. 7 was knocked down and attacked when two dogs rushed out the door. Body-camera video shows him fire one round at a dog as it rushed him; it ran yelping into nearby woods and was found alive and alert by Animal Services on Dec. 9. The deputy was treated at a hospital and released.",
+      "source_url": "https://wjla.com/news/local/prince-georges-county-deputy-serving-order-shoots-dog-after-it-attacks-him",
+      "source_name": "WJLA",
+      "additional_sources": [
+        "https://wjla.com/news/local/gallery/prince-georges-county-deputy-serving-order-shoots-dog-after-it-attacks-him"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": true
+    },
+    {
+      "incident_date": "2026-12-03",
+      "date_precision": "day",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "agency_name": "Oklahoma City Police Department",
+      "circumstance": "dog attack/bite call",
+      "dog_outcome": "injured-euthanized",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "unknown",
+      "summary": "Oklahoma City police responded Thursday afternoon to reports of a dog attacking people near the Salvation Army at NW 10th Street and N. Pennsylvania Avenue; at least one woman was hurt and hospitalized. As an officer went to the back of her patrol car for a control pole, the dog charged and tried to bite her, and she shot it. OKC Animal Welfare euthanized the dog; an administrative review including body-camera footage is under way.",
+      "source_url": "https://www.news9.com/oklahoma-city-news/oklahoma-city-police-officer-shoots-dog-following-reported-attack",
+      "source_name": "News 9",
+      "additional_sources": [
+        "https://hoodline.com/2026/12/okc-officer-shoots-dog-near-salvation-army-after-it-charges-tries-to-bite-her/",
+        "https://kfor.com/news/officer-shoots-dog-during-attack-in-oklahoma-city/",
+        "https://wisevoter.com/world/us/ok/oklahoma-city/2026/12/05/oklahoma-city-officer-shoots-dog-salvation-army",
+        "https://okcfox.com/news/local/okc-officer-shoots-dog-after-it-charged-at-her-police-say",
+        "https://www.newsbreak.com/news/5050392586299-okc-officer-shoots-dog-after-it-charged-at-her-police-say",
+        "https://okcfox.com/news/local/officer-shoots-dog-after-attack-near-salvation-army-woman-injured-hospitalized",
+        "https://www.koco.com/article/oklahoma-city-police-shoot-dog-after-attack-on-woman-and-officer/74634633",
+        "https://www.yahoo.com/news/videos/oklahoma-city-police-shoot-dog-233712890.html"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": true
+    },
+    {
+      "incident_date": "2026-12-02",
+      "date_precision": "day",
+      "city": "Boston",
+      "state": "MA",
+      "agency_name": "Boston Police Department",
+      "circumstance": "dog attack/bite call",
+      "dog_outcome": "unknown",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "no",
+      "summary": "An off-duty Boston police officer near Langley Road in Brighton heard a woman screaming around 8:16 p.m. Wednesday, found her being attacked by her own dog, and shot the dog in the right front leg, causing it to let go. The woman was hospitalized with bites to her shoulders, hands and leg; the dog was treated by MSPCA-Angell, its condition not reported.",
+      "source_url": "https://www.boston.com/news/local-news/2026/12/03/officer-shoots-dog-brighton-attack/",
+      "source_name": "Boston.com",
+      "additional_sources": [
+        "https://www.cbsnews.com/boston/video/dog-attacking-owner-outside-home-shot-by-boston-police-officer/",
+        "https://www.boston25news.com/news/local/investigation-underway-after-off-duty-boston-officer-fires-gun-toward-dog-brighton/5ZJOEQ75INGFVMFOFIFBZJ44MY/",
+        "https://www.yahoo.com/news/articles/off-duty-boston-police-officer-144827066.html"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": true
     },
     {
       "incident_date": "2026-11-30",
@@ -344,7 +442,7 @@
       "dog_outcome": "killed",
       "dog_targeted": "yes",
       "human_injured_by_fire": "no",
-      "summary": "Evansville police shot and killed a dog named Phoenix during warrant service at a residence on West Oregon Street. Police said the dog escaped its kennel and was close behind an officer, who fired out of concern for officer safety; the family disputes the account, saying the dog was friendly and was shot without provocation.",
+      "summary": "Evansville police serving felony warrants at a home in the 900 block of West Oregon Street around 9:45 p.m. Monday shot and killed a dog named Phoenix. Police said residents had agreed to secure two territorial dogs before officers searched with consent, but the dogs got out and one came close behind an officer, and another officer fired. The family disputes the account, saying the dog was friendly and was shot without provocation.",
       "source_url": "https://www.14news.com/2026/12/03/evansville-family-seeks-answers-after-police-shoot-dog-during-warrant-service/",
       "source_name": "WFIE | 14 News",
       "additional_sources": [
@@ -354,7 +452,7 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "incident_date": "2026-11-24",
@@ -850,97 +948,6 @@
         "https://www.yahoo.com/news/videos/chicago-police-officer-shoots-dog-161245890.html",
         "https://cedarnews.net/newstasks/1013692/chicago-officer-shoots-police-dog-allegedly-charged/",
         "https://www.aol.com/articles/chicago-cop-shoots-dog-charged-165337000.html"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "high",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-26",
-      "date_precision": "day",
-      "city": "Sayreville",
-      "state": "NJ",
-      "agency_name": "Sayreville Police Department",
-      "circumstance": "dog attack/bite call",
-      "dog_outcome": "killed",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "Sayreville police responded to a 911 call reporting a family dog attacking three household members on MacArthur Avenue. Officers shot the dog to stop the attack; the three victims were hospitalized in stable condition.",
-      "source_url": "https://newjersey.news12.com/2026/09/28/police-responded-to-the-familys-home-after-a-911-caller-reported-three-people-were-being-attacked-by-the-family-dog/2Wrlb4gb31TF1QAMl8MJVC",
-      "source_name": "News12 | New Jersey",
-      "additional_sources": [
-        "https://www.nj.com/middlesex/2026/09/cops-shoot-dog-that-was-attacking-nj-family-prosecutor-says.html",
-        "https://www.rlsmedia.com/node/64310",
-        "https://newjersey.news12.com/police-responded-to-the-familys-home-after-a-911-caller-reported-three-people-were-being-attacked-by-the-family-dog",
-        "https://www.tapinto.net/towns/raritan-bay/sections/police-and-fire/articles/sayreville-police-shoot-dog-during-attack-on-three-family-members-prosecutor-s-office-says",
-        "https://www.mycentraljersey.com/story/news/local/middlesex-county/2026/09/28/sayreville-police-shoot-dog-family-attack-injuries-sept-2026/91983823007/",
-        "https://www.middlesexcountynj.gov/Home/Components/News/News/2074"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "high",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-24",
-      "date_precision": "day",
-      "city": "Industry",
-      "state": "CA",
-      "agency_name": "Los Angeles County Sheriff's Department",
-      "circumstance": "unknown",
-      "dog_outcome": "killed",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "Los Angeles County sheriff's deputies shot and killed a dog near Fairway Drive and San Jose Avenue in Industry on Thursday morning around 10 a.m. near a homeless encampment; the circumstances that prompted the shooting remain unclear.",
-      "source_url": "https://hoodline.com/2026/09/deputies-kill-dog-near-industry-homeless-camp-cause-still-unclear/",
-      "source_name": "Hoodline",
-      "additional_sources": [
-        "https://ktla.com/news/local-news/deputy-shoots-dog-after-being-bitten-in-city-of-industry/"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "medium",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-24",
-      "date_precision": "day",
-      "city": "Fairburn",
-      "state": "GA",
-      "agency_name": "Fairburn Police Department",
-      "circumstance": "welfare check",
-      "dog_outcome": "injured-survived",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "yes",
-      "summary": "Just after midnight on Thursday, September 24, 2026, Fairburn officers drove home a woman found sitting in the roadway on Bishop Road. Two dogs at the home charged the officers, and one officer opened fire, striking both dogs and the owner, Dustin Lackey, in the foot as he tried to leash them. Both dogs survived; four young children witnessed the shooting.",
-      "source_url": "https://www.wowt.com/2026/09/26/officer-shoots-man-2-dogs-during-welfare-check/",
-      "source_name": "Atlanta News First (via WOWT)",
-      "additional_sources": [
-        "https://www.instagram.com/p/DdwzDkwH0Fx/"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "high",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-23",
-      "date_precision": "day",
-      "city": "Keyes",
-      "state": "CA",
-      "agency_name": "Stanislaus County Sheriff's Office",
-      "circumstance": "warrant service",
-      "dog_outcome": "injured-survived",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "During execution of a search warrant at a Keyes home on Wednesday morning, a dog attacked a Stanislaus County sheriff's K-9, and a deputy shot and wounded the dog. Two men were arrested at the scene.",
-      "source_url": "https://hoodline.com/2026/09/keyes-marijuana-bust-turns-violent-as-dog-attacks-k-9-deputy-opens-fire/",
-      "source_name": "Hoodline",
-      "additional_sources": [
-        "https://www.cbsnews.com/sacramento/news/keyes-stanislaus-county-dog-shot-k9-attack/",
-        "https://www.modbee.com/news/local/article317395370.html",
-        "https://www.officer.com/on-the-street/k-9-equipment-services/news/55408191/stanislaus-county-deputy-shoots-dog-after-alleged-attack-on-sheriffs-k-9"
       ],
       "discovery": "media",
       "official_url": "",
