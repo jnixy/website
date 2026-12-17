@@ -470,6 +470,41 @@ def build_disparity_rates(df, state_pop_df):
     return results
 
 
+def t_two_sided_p(t, df):
+    """Two-sided p-value for Student's t with integer df, from the exact
+    finite-series form of the t CDF (Abramowitz & Stegun 26.7.3-4), so
+    the weekly Action needs no scipy. A(t|df) = P(|T| < |t|)."""
+    theta = math.atan(abs(t) / math.sqrt(df))
+    s, c = math.sin(theta), math.cos(theta)
+    if df % 2 == 1:
+        total, term = 0.0, c
+        for k in range(1, (df - 1) // 2 + 1):
+            if k > 1:
+                term *= c * c * (2 * k - 2) / (2 * k - 1)
+            total += term
+        a = 2 / math.pi * (theta + (s * total if df > 1 else 0.0))
+    else:
+        total, term = 1.0, 1.0
+        for k in range(1, (df - 2) // 2 + 1):
+            term *= c * c * (2 * k - 1) / (2 * k)
+            total += term
+        a = s * total
+    return min(1.0, max(0.0, 1.0 - a))
+
+
+def t_critical(df, alpha=0.05):
+    """Two-sided critical value t* with P(|T| > t*) = alpha, by bisection
+    on t_two_sided_p (monotone decreasing in t)."""
+    lo, hi = 0.0, 1000.0
+    for _ in range(200):
+        mid = (lo + hi) / 2
+        if t_two_sided_p(mid, df) > alpha:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
+
+
 def fit_quasi_poisson_trend(years, counts, max_iter=50, tol=1e-10):
     """Quasi-Poisson regression of yearly count on year (log link), fit
     by IRLS with plain numpy so the weekly Action needs no statsmodels/
@@ -481,8 +516,11 @@ def fit_quasi_poisson_trend(years, counts, max_iter=50, tol=1e-10):
     df dispersion (floored at 1, so a state is never treated as *less*
     variable than Poisson). Without that, year-to-year swings beyond
     Poisson noise make far more states look "significant" than the data
-    support. Two-sided p from a Wald z (normal approximation, as in
-    statsmodels' GLM with scale='X2')."""
+    support. The dispersion is estimated from only n - 2 residual df, so
+    the test and the 95% CI use Student's t on those df (as R's
+    summary.glm does for quasipoisson) rather than the normal, which would
+    treat the estimated dispersion as known and overstate significance.
+    Returns the CI bounds of the slope on the log scale."""
     x = np.asarray(years, dtype=float)
     y = np.asarray(counts, dtype=float)
     x_mean = x.mean()
@@ -504,13 +542,17 @@ def fit_quasi_poisson_trend(years, counts, max_iter=50, tol=1e-10):
     dispersion = max(float(np.sum((y - mu) ** 2 / mu)) / df_resid, 1.0)
     cov = np.linalg.inv((X.T * mu) @ X) * dispersion
     slope, se = float(beta[1]), float(np.sqrt(cov[1, 1]))
-    p_value = math.erfc(abs(slope / se) / math.sqrt(2)) if se > 0 else 1.0
+    p_value = t_two_sided_p(slope / se, df_resid) if se > 0 else 1.0
+    t_crit = t_critical(df_resid)
     return {
         'beta0': float(beta[0] - slope * x_mean),
         'beta1': slope,
         'se': se,
         'dispersion': dispersion,
+        'df': df_resid,
         'p_value': p_value,
+        'beta1_low': slope - t_crit * se,
+        'beta1_high': slope + t_crit * se,
     }
 
 
@@ -565,8 +607,8 @@ def build_state_trends(df, state_pop_df, current_year):
             pct = lambda b: round((math.exp(b) - 1) * 100, 1)
             entry.update({
                 'trend_pct_per_year': pct(fit['beta1']),
-                'ci_low': pct(fit['beta1'] - 1.96 * fit['se']),
-                'ci_high': pct(fit['beta1'] + 1.96 * fit['se']),
+                'ci_low': pct(fit['beta1_low']),
+                'ci_high': pct(fit['beta1_high']),
                 'p_value': round(fit['p_value'], 4),
                 'significant': fit['p_value'] < STATE_TREND_ALPHA,
                 'beta0': round(fit['beta0'], 6),

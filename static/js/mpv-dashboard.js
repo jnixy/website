@@ -471,12 +471,19 @@
     if (stateView.mode === 'trend') {
       var up = states.filter(function (s) { return s.significant && s.trend_pct_per_year > 0; }).length;
       var down = states.filter(function (s) { return s.significant && s.trend_pct_per_year < 0; }).length;
+      var tested = states.filter(function (s) { return s.trend_pct_per_year !== null; }).length;
+      var chance = tested * meta.alpha;
+      var chanceText = Math.floor(chance) === Math.ceil(chance)
+        ? String(chance) : Math.floor(chance) + '\u2013' + Math.ceil(chance);
       captionEl.textContent = 'Shading shows each state\u2019s estimated average annual change in fatal ' +
         'shootings, ' + meta.fit_years[0] + '\u2013' + meta.fit_years[1] + ', from a quasi-Poisson ' +
-        'regression of yearly counts on year (' + meta.partial_year + ' is incomplete, so it is shown in the ' +
-        'bar chart but left out of the fit). ' + up + ' states show a statistically significant increase and ' +
-        down + ' a significant decrease. Gray states\u2019 trends can\u2019t be distinguished from zero ' +
-        '(p \u2265 ' + meta.alpha + '), or they had fewer than ' + meta.min_incidents + ' incidents to estimate one. ' +
+        'regression of yearly counts on year, with p-values and 95% intervals from a t distribution (' +
+        meta.partial_year + ' is incomplete, so it is shown in the bar chart but left out of the fit). ' +
+        up + ' states show a statistically significant increase and ' + down + ' a significant decrease. ' +
+        'Gray states\u2019 trends can\u2019t be distinguished from zero (p \u2265 ' + meta.alpha + '), or they had ' +
+        'fewer than ' + meta.min_incidents + ' incidents to estimate one. Because ' + tested + ' jurisdictions are ' +
+        'tested at once, about ' + chanceText + ' would cross p < ' + meta.alpha + ' by chance alone even if none ' +
+        'had a real trend, so read borderline states with caution. ' +
         'The color scale stops at \u00b1' + TREND_CAP + '%/yr; hover for exact values. State populations are ' +
         'held at a single year, so a trend in counts is also a trend in the per-capita rate.';
     } else {
