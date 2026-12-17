@@ -7,7 +7,7 @@ title = "Violence Against Police: What We Know and Need to Know"
 authors = ["Preston Bussey", "admin", "Michael Sierra-Arévalo"]
 
 # Publication
-publication = "*The Handbook on Violent Crime and Society* (pp. TBD)"
+publication = "*The Handbook on Violent Crime and Society* (pp. 527-543)"
 
 # Publication types (2 = Journal article; 3 = preprint; 4 = report; 6 = book chapter)
 publication_types = ["6"]

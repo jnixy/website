@@ -7,7 +7,7 @@ title = "Review of ‘‘Criminology Explains Police Violence’’"
 authors = ["admin"]
 
 # Publication
-publication = "*Criminal Law and Criminal Justice Books*: Rutgers University - Newark."
+publication = "*Criminal Law and Criminal Justice Books*: Rutgers University - Newark"
 
 # Publication types (2 = Journal article; 3 = preprint; 4 = report; 6 = book chapter)
 publication_types = ["10"]

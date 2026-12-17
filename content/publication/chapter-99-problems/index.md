@@ -7,7 +7,7 @@ title = "Measuring and Studying Officer-Involved Shootings in the U.S.: Comparin
 authors = ["admin", "Ian Adams", "Josh McCrain"]
 
 # Publication
-publication = "*Gun Violence - Statistical Issues* (pp. TBD)"
+publication = "*Gun Violence - Statistical Issues* (pp. 80-97)"
 
 # Publication types (2 = Journal article; 3 = preprint; 4 = report; 6 = book chapter)
 publication_types = ["6"]
