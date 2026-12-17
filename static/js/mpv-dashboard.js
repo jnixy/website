@@ -221,23 +221,124 @@
     }
   }
 
-  function renderStateMap(data) {
-    var rates = data.state_rates;
-    var colors = themeColors();
+  // ---- State map + linked yearly panel ----------------------------------
+  // One map, two metrics (toggle): each state's 2013-to-last-full-year
+  // trend from a quasi-Poisson fit (computed in the generator), or the
+  // cumulative rate per 1M. Hovering a state redraws the bar panel beside
+  // it; clicking pins that state so the panel stays put (and works on
+  // touch screens, where there is no hover).
+  var TREND_CAP = 10; // %/yr; colorscale saturates here so one outlier (e.g. ND) doesn't wash out the rest
+  var stateView = { data: null, mode: 'trend', pinned: null, hovered: null };
 
-    Plotly.newPlot('chart-states', [{
-      type: 'choropleth',
-      locationmode: 'USA-states',
-      locations: rates.map(function (r) { return r.state; }),
-      z: rates.map(function (r) { return r.rate_per_million; }),
-      customdata: rates.map(function (r) { return [r.name, r.count, r.population]; }),
-      colorscale: [[0, 'rgba(198,40,40,0.08)'], [1, PALETTE[2]]],
-      marker: { line: { color: colors.grid, width: 0.5 } },
-      colorbar: { title: { text: 'Per 1M', font: { color: colors.font } }, tickfont: { color: colors.font } },
-      hovertemplate: '%{customdata[0]}: %{z} per 1,000,000<br>' +
-        '%{customdata[1]} incidents / %{customdata[2]:,} population<extra></extra>'
-    }], baseLayout({
-      margin: { t: 10, r: 10, l: 10, b: 10 },
+  function signed(v) {
+    return (v > 0 ? '+' : (v < 0 ? '\u2212' : '')) + Math.abs(v).toFixed(1);
+  }
+
+  function trendLabel(s) {
+    if (s.trend_pct_per_year === null) return 'Too few incidents to estimate a trend';
+    var text = signed(s.trend_pct_per_year) + '% per year (95% CI ' +
+      signed(s.ci_low) + ' to ' + signed(s.ci_high) + ')';
+    return s.significant ? text : text + ', not statistically significant';
+  }
+
+  function stateByCode(code) {
+    var states = stateView.data.state_trends.states;
+    for (var i = 0; i < states.length; i++) {
+      if (states[i].state === code) return states[i];
+    }
+    return null;
+  }
+
+  function outlineWidths(states) {
+    return states.map(function (s) { return s.state === stateView.pinned ? 2.5 : 0.5; });
+  }
+
+  function renderStateMap() {
+    var data = stateView.data;
+    var states = data.state_trends.states;
+    var colors = themeColors();
+    var dark = isDarkMode();
+    var outline = dark ? '#e0e0e0' : '#1a1a1a';
+    var traces;
+
+    function lineFor(subset) {
+      return {
+        color: subset.map(function (s) { return s.state === stateView.pinned ? outline : colors.grid; }),
+        width: outlineWidths(subset)
+      };
+    }
+
+    if (stateView.mode === 'trend') {
+      var sig = states.filter(function (s) { return s.significant; });
+      var nonsig = states.filter(function (s) { return !s.significant; });
+      var maxAbs = sig.reduce(function (m, s) { return Math.max(m, Math.abs(s.trend_pct_per_year)); }, 1);
+      var cap = Math.min(TREND_CAP, Math.ceil(maxAbs));
+      traces = [{
+        type: 'choropleth',
+        locationmode: 'USA-states',
+        locations: nonsig.map(function (s) { return s.state; }),
+        z: nonsig.map(function () { return 0; }),
+        customdata: nonsig.map(function (s) { return [s.name, trendLabel(s)]; }),
+        colorscale: [[0, dark ? '#4a4a4a' : '#d6d6d6'], [1, dark ? '#4a4a4a' : '#d6d6d6']],
+        showscale: false,
+        marker: { line: lineFor(nonsig) },
+        hovertemplate: '<b>%{customdata[0]}</b><br>%{customdata[1]}<extra></extra>'
+      }, {
+        type: 'choropleth',
+        locationmode: 'USA-states',
+        locations: sig.map(function (s) { return s.state; }),
+        z: sig.map(function (s) { return s.trend_pct_per_year; }),
+        customdata: sig.map(function (s) { return [s.name, trendLabel(s)]; }),
+        zmin: -cap,
+        zmax: cap,
+        zmid: 0,
+        colorscale: [[0, '#1565c0'], [0.5, dark ? '#3a3a3a' : '#f2f2f2'], [1, '#c62828']],
+        marker: { line: lineFor(sig) },
+        colorbar: {
+          orientation: 'h',
+          x: 0.5,
+          y: -0.02,
+          yanchor: 'top',
+          len: 0.55,
+          thickness: 12,
+          title: { text: 'Avg. change per year', side: 'top', font: { color: colors.font, size: 11 } },
+          tickfont: { color: colors.font, size: 11 },
+          ticksuffix: '%',
+          tickprefix: ''
+        },
+        hovertemplate: '<b>%{customdata[0]}</b><br>%{customdata[1]}<extra></extra>'
+      }];
+    } else {
+      traces = [{
+        type: 'choropleth',
+        locationmode: 'USA-states',
+        locations: states.map(function (s) { return s.state; }),
+        z: states.map(function (s) { return s.rate_per_million; }),
+        customdata: states.map(function (s) { return [s.name, s.total, s.population]; }),
+        colorscale: [[0, 'rgba(198,40,40,0.08)'], [1, PALETTE[2]]],
+        marker: { line: lineFor(states) },
+        colorbar: {
+          orientation: 'h',
+          x: 0.5,
+          y: -0.02,
+          yanchor: 'top',
+          len: 0.55,
+          thickness: 12,
+          title: { text: 'Per 1,000,000 (all years)', side: 'top', font: { color: colors.font, size: 11 } },
+          tickfont: { color: colors.font, size: 11 }
+        },
+        hovertemplate: '<b>%{customdata[0]}</b>: %{z} per 1,000,000<br>' +
+          '%{customdata[1]:,} incidents / %{customdata[2]:,} population<extra></extra>'
+      }];
+    }
+
+    var grayKey = document.getElementById('state-gray-key');
+    if (grayKey) grayKey.style.visibility = stateView.mode === 'trend' ? 'visible' : 'hidden';
+    var swatch = document.getElementById('state-gray-swatch');
+    if (swatch) swatch.style.background = dark ? '#4a4a4a' : '#d6d6d6';
+
+    Plotly.react('chart-states', traces, baseLayout({
+      margin: { t: 0, r: 0, l: 0, b: 60 },
       geo: {
         scope: 'usa',
         bgcolor: 'rgba(0,0,0,0)',
@@ -247,15 +348,144 @@
       }
     }), PLOTLY_CONFIG);
 
-    var highest = rates[0];
+    renderStateCaption();
+  }
+
+  function renderStateDetail() {
+    var data = stateView.data;
+    var meta = data.state_trends;
+    var code = stateView.hovered || stateView.pinned;
+    var entry = code ? stateByCode(code) : null;
+    var colors = themeColors();
+    var years = meta.years;
+    var counts, name, subtitle;
+
+    if (entry) {
+      counts = entry.counts;
+      name = entry.name;
+      subtitle = stateView.mode === 'trend'
+        ? trendLabel(entry)
+        : entry.rate_per_million.toFixed(1) + ' per 1,000,000 (' + entry.total.toLocaleString() + ' incidents)';
+    } else {
+      var byYear = {};
+      data.yearly_counts.forEach(function (d) { byYear[d.year] = d.count; });
+      counts = years.map(function (y) { return byYear[y] || 0; });
+      name = 'United States';
+      subtitle = 'All states combined';
+    }
+
+    var partialLabel = meta.partial_year + ' (through ' + formatDateTime(data.source_last_incident_date, { omitYear: true }) + ')';
+    var traces = [{
+      type: 'bar',
+      x: years,
+      y: counts,
+      marker: {
+        color: years.map(function (y) { return y === meta.partial_year ? 'rgba(76,175,80,0.4)' : PALETTE[0]; })
+      },
+      customdata: years.map(function (y) { return y === meta.partial_year ? partialLabel : String(y); }),
+      hovertemplate: '%{customdata}: %{y} incidents<extra></extra>'
+    }];
+
+    if (entry && stateView.mode === 'trend' && entry.beta1 !== null) {
+      var fitYears = years.filter(function (y) { return y >= meta.fit_years[0] && y <= meta.fit_years[1]; });
+      traces.push({
+        type: 'scatter',
+        mode: 'lines',
+        x: fitYears,
+        y: fitYears.map(function (y) { return Math.exp(entry.beta0 + entry.beta1 * y); }),
+        line: { color: entry.significant ? (entry.beta1 > 0 ? '#c62828' : '#1565c0') : colors.muted, width: 2.5, dash: entry.significant ? 'solid' : 'dot' },
+        hovertemplate: 'Fitted trend, %{x}: %{y:.1f}<extra></extra>'
+      });
+    }
+
+    Plotly.react('chart-state-detail', traces, baseLayout({
+      margin: { t: 10, r: 10, l: 50, b: 35 },
+      xaxis: { gridcolor: colors.grid, zerolinecolor: colors.grid, dtick: 2, tickfont: { size: 11 } },
+      yaxis: { title: 'Incidents', gridcolor: colors.grid, zerolinecolor: colors.grid, rangemode: 'tozero' },
+      bargap: 0.2
+    }), PLOTLY_CONFIG);
+
+    document.getElementById('state-detail-name').textContent = name;
+    document.getElementById('state-detail-sub').textContent = subtitle;
+
+    var hint = document.getElementById('state-detail-hint');
+    if (hint) {
+      hint.textContent = stateView.pinned
+        ? 'Showing ' + stateByCode(stateView.pinned).name + '. Click it again to return to the national view.'
+        : 'Hover over a state to see its yearly counts; click or tap to keep it selected.';
+    }
+  }
+
+  function renderStateCaption() {
+    var meta = stateView.data.state_trends;
+    var states = meta.states;
     var captionEl = document.getElementById('state-map-caption');
-    if (captionEl && highest) {
+    if (!captionEl) return;
+
+    if (stateView.mode === 'trend') {
+      var up = states.filter(function (s) { return s.significant && s.trend_pct_per_year > 0; }).length;
+      var down = states.filter(function (s) { return s.significant && s.trend_pct_per_year < 0; }).length;
+      captionEl.textContent = 'Shading shows each state\u2019s estimated average annual change in fatal ' +
+        'shootings, ' + meta.fit_years[0] + '\u2013' + meta.fit_years[1] + ', from a quasi-Poisson ' +
+        'regression of yearly counts on year (' + meta.partial_year + ' is incomplete, so it is shown in the ' +
+        'bar chart but left out of the fit). ' + up + ' states show a statistically significant increase and ' +
+        down + ' a significant decrease. Gray states\u2019 trends can\u2019t be distinguished from zero ' +
+        '(p \u2265 ' + meta.alpha + '), or they had fewer than ' + meta.min_incidents + ' incidents to estimate one. ' +
+        'The color scale stops at \u00b1' + TREND_CAP + '%/yr; hover for exact values. State populations are ' +
+        'held at a single year, so a trend in counts is also a trend in the per-capita rate.';
+    } else {
+      var highest = states.slice().sort(function (a, b) { return b.rate_per_million - a.rate_per_million; })[0];
       captionEl.textContent = highest.name + ' has the highest rate in this period, ' +
-        highest.rate_per_million.toFixed(1) + ' per 1,000,000 (2020 Census population; national ' +
-        'figures, all years combined). Low-population states (and DC) can swing to extreme ' +
+        highest.rate_per_million.toFixed(1) + ' per 1,000,000 (2020 Census population; ' +
+        'all years combined). Low-population states (and DC) can swing to extreme ' +
         'per-capita rates on a relatively small number of incidents, so treat rankings among ' +
         'them with caution.';
     }
+  }
+
+  function initStateSection(data) {
+    stateView.data = data;
+    var years = data.state_trends.years;
+    var titleEl = document.getElementById('state-map-title');
+    if (titleEl) titleEl.textContent = 'Fatal Shootings by State, ' + years[0] + '\u2013' + years[years.length - 1];
+
+    renderStateMap();
+    renderStateDetail();
+
+    var mapEl = document.getElementById('chart-states');
+    mapEl.on('plotly_hover', function (ev) {
+      var pt = ev.points && ev.points[0];
+      if (!pt || pt.location === stateView.hovered) return;
+      stateView.hovered = pt.location;
+      renderStateDetail();
+    });
+    mapEl.on('plotly_unhover', function () {
+      stateView.hovered = null;
+      renderStateDetail();
+    });
+    mapEl.on('plotly_click', function (ev) {
+      var pt = ev.points && ev.points[0];
+      if (!pt) return;
+      stateView.pinned = stateView.pinned === pt.location ? null : pt.location;
+      stateView.hovered = null;
+      renderStateMap();
+      renderStateDetail();
+    });
+
+    var buttons = document.querySelectorAll('.mpv-toggle-btn');
+    Array.prototype.forEach.call(buttons, function (btn) {
+      btn.addEventListener('click', function () {
+        if (btn.getAttribute('data-mode') === stateView.mode) return;
+        stateView.mode = btn.getAttribute('data-mode');
+        Array.prototype.forEach.call(buttons, function (b) {
+          var active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        renderStateMap();
+        renderStateDetail();
+      });
+    });
   }
 
   function renderArrestRate(data) {
@@ -313,19 +543,17 @@
     renderStats(data);
     renderYearlyTrend(data);
     renderTrajectory(data);
-    renderBreakdown('chart-race', data.race_breakdown);
-    renderBreakdown('chart-armed', data.armed_status_breakdown);
     renderBreakdown('chart-encounter', data.encounter_breakdown);
     renderBreakdown('chart-weapon', data.weapon_breakdown);
     renderHeatmap(data);
     renderDisparity(data);
     renderArrestRate(data);
-    renderStateMap(data);
+    initStateSection(data);
     renderTopN('chart-agencies', data.top_agencies);
   }
 
   function relayoutAllForTheme() {
-    var ids = ['chart-yearly', 'chart-trajectory', 'chart-race', 'chart-armed', 'chart-encounter',
+    var ids = ['chart-yearly', 'chart-trajectory', 'chart-encounter',
       'chart-weapon', 'chart-heatmap', 'chart-disparity', 'chart-arrest-rate', 'chart-agencies'];
     var colors = themeColors();
     ids.forEach(function (id) {
@@ -339,19 +567,11 @@
       }
     });
 
-    // Choropleth map: separate relayout, since it uses a geo subplot
-    // instead of xaxis/yaxis; its colorbar font lives on the trace, so
-    // that part needs restyle rather than relayout.
-    var mapEl = document.getElementById('chart-states');
-    if (mapEl && mapEl.data) {
-      Plotly.relayout('chart-states', {
-        'font.color': colors.font,
-        'geo.subunitcolor': colors.grid
-      });
-      Plotly.restyle('chart-states', {
-        'colorbar.tickfont.color': colors.font,
-        'colorbar.title.font.color': colors.font
-      });
+    // The state map and its linked panel carry theme colors inside their
+    // traces (gray fill, outlines, colorbar, title), so redraw them whole.
+    if (stateView.data) {
+      renderStateMap();
+      renderStateDetail();
     }
   }
 
