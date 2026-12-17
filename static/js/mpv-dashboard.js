@@ -249,6 +249,44 @@
     return null;
   }
 
+  // Trend colors live here so the map and the yearly bar panel stay in
+  // lockstep: a state's bars take exactly the shade it has on the map.
+  var TREND_BLUE = [21, 101, 192];  // #1565c0, decreases
+  var TREND_RED = [198, 40, 40];    // #c62828, increases
+
+  function trendMid(dark) { return dark ? [58, 58, 58] : [242, 242, 242]; }
+  function trendGray(dark) { return dark ? '#4a4a4a' : '#d6d6d6'; }
+  function rgbString(c) { return 'rgb(' + c.join(',') + ')'; }
+
+  function trendColorscale(dark) {
+    return [[0, rgbString(TREND_BLUE)], [0.5, rgbString(trendMid(dark))], [1, rgbString(TREND_RED)]];
+  }
+
+  function trendCap(states) {
+    var maxAbs = states.reduce(function (m, s) {
+      return s.significant ? Math.max(m, Math.abs(s.trend_pct_per_year)) : m;
+    }, 1);
+    return Math.min(TREND_CAP, Math.ceil(maxAbs));
+  }
+
+  // Same linear interpolation Plotly applies along trendColorscale().
+  function trendFill(entry, cap, dark) {
+    if (!entry.significant) return trendGray(dark);
+    var t = Math.max(0, Math.min(1, (entry.trend_pct_per_year + cap) / (2 * cap)));
+    var from = t < 0.5 ? TREND_BLUE : trendMid(dark);
+    var to = t < 0.5 ? trendMid(dark) : TREND_RED;
+    var f = t < 0.5 ? t / 0.5 : (t - 0.5) / 0.5;
+    return rgbString(from.map(function (v, i) { return Math.round(v + (to[i] - v) * f); }));
+  }
+
+  function withAlpha(rgb, alpha) {
+    if (rgb.charAt(0) === '#') {
+      var n = parseInt(rgb.slice(1), 16);
+      rgb = 'rgb(' + [(n >> 16) & 255, (n >> 8) & 255, n & 255].join(',') + ')';
+    }
+    return rgb.replace('rgb(', 'rgba(').replace(')', ',' + alpha + ')');
+  }
+
   function outlineWidths(states) {
     return states.map(function (s) { return s.state === stateView.pinned ? 2.5 : 0.5; });
   }
@@ -271,15 +309,14 @@
     if (stateView.mode === 'trend') {
       var sig = states.filter(function (s) { return s.significant; });
       var nonsig = states.filter(function (s) { return !s.significant; });
-      var maxAbs = sig.reduce(function (m, s) { return Math.max(m, Math.abs(s.trend_pct_per_year)); }, 1);
-      var cap = Math.min(TREND_CAP, Math.ceil(maxAbs));
+      var cap = trendCap(states);
       traces = [{
         type: 'choropleth',
         locationmode: 'USA-states',
         locations: nonsig.map(function (s) { return s.state; }),
         z: nonsig.map(function () { return 0; }),
         customdata: nonsig.map(function (s) { return [s.name, trendLabel(s)]; }),
-        colorscale: [[0, dark ? '#4a4a4a' : '#d6d6d6'], [1, dark ? '#4a4a4a' : '#d6d6d6']],
+        colorscale: [[0, trendGray(dark)], [1, trendGray(dark)]],
         showscale: false,
         marker: { line: lineFor(nonsig) },
         hovertemplate: '<b>%{customdata[0]}</b><br>%{customdata[1]}<extra></extra>'
@@ -292,7 +329,7 @@
         zmin: -cap,
         zmax: cap,
         zmid: 0,
-        colorscale: [[0, '#1565c0'], [0.5, dark ? '#3a3a3a' : '#f2f2f2'], [1, '#c62828']],
+        colorscale: trendColorscale(dark),
         marker: { line: lineFor(sig) },
         colorbar: {
           orientation: 'h',
@@ -335,7 +372,7 @@
     var grayKey = document.getElementById('state-gray-key');
     if (grayKey) grayKey.style.visibility = stateView.mode === 'trend' ? 'visible' : 'hidden';
     var swatch = document.getElementById('state-gray-swatch');
-    if (swatch) swatch.style.background = dark ? '#4a4a4a' : '#d6d6d6';
+    if (swatch) swatch.style.background = trendGray(dark);
 
     Plotly.react('chart-states', traces, baseLayout({
       margin: { t: 0, r: 0, l: 0, b: 60 },
@@ -374,13 +411,21 @@
       subtitle = 'All states combined';
     }
 
+    // In trend mode a state's bars match its map shade (red/blue/gray).
+    // The national view and rate mode keep the site's green: it isn't on
+    // the trend scale, so it can't be misread as a trend classification,
+    // and it matches the national "Incidents by Year" chart above.
+    var barColor = (entry && stateView.mode === 'trend')
+      ? trendFill(entry, trendCap(meta.states), isDarkMode())
+      : PALETTE[0];
+
     var partialLabel = meta.partial_year + ' (through ' + formatDateTime(data.source_last_incident_date, { omitYear: true }) + ')';
     var traces = [{
       type: 'bar',
       x: years,
       y: counts,
       marker: {
-        color: years.map(function (y) { return y === meta.partial_year ? 'rgba(76,175,80,0.4)' : PALETTE[0]; })
+        color: years.map(function (y) { return y === meta.partial_year ? withAlpha(barColor, 0.4) : barColor; })
       },
       customdata: years.map(function (y) { return y === meta.partial_year ? partialLabel : String(y); }),
       hovertemplate: '%{customdata}: %{y} incidents<extra></extra>'
@@ -393,7 +438,8 @@
         mode: 'lines',
         x: fitYears,
         y: fitYears.map(function (y) { return Math.exp(entry.beta0 + entry.beta1 * y); }),
-        line: { color: entry.significant ? (entry.beta1 > 0 ? '#c62828' : '#1565c0') : colors.muted, width: 2.5, dash: entry.significant ? 'solid' : 'dot' },
+        // Neutral line: a red/blue line would vanish against same-colored bars.
+        line: { color: colors.font, width: 2, dash: entry.significant ? 'solid' : 'dot' },
         hovertemplate: 'Fitted trend, %{x}: %{y:.1f}<extra></extra>'
       });
     }
