@@ -43,15 +43,26 @@ Looking for recent news or academic research on police shootings instead? See th
         <p class="mpv-chart-note">Most recent ~2 weeks may be undercounted due to MPV's reporting lag.</p>
       </div>
     </div>
-    <div class="mpv-chart-grid mpv-two-col">
+    <div class="mpv-chart-grid">
       <div class="mpv-chart-card">
-        <h3 class="mpv-chart-title">Victim Race/Ethnicity</h3>
-        <div id="chart-race" class="mpv-chart"></div>
-      </div>
-      <div class="mpv-chart-card">
-        <h3 class="mpv-chart-title">Alleged Armed Status</h3>
-        <div id="chart-armed" class="mpv-chart"></div>
-        <p class="mpv-chart-note">Derived from MPV's alleged-weapon field. MPV's separate armed/unarmed coding was dropped from its 2026 export, so these figures aren't comparable with versions of this dashboard before October 2026.</p>
+        <h3 class="mpv-chart-title" id="state-map-title">Fatal Shootings by State</h3>
+        <div class="mpv-toggle" role="group" aria-label="State map metric">
+          <button type="button" class="mpv-toggle-btn active" data-mode="trend" aria-pressed="true">Trend since 2013</button>
+          <button type="button" class="mpv-toggle-btn" data-mode="rate" aria-pressed="false">Rate per 1M (all years)</button>
+        </div>
+        <div class="mpv-state-layout">
+          <div>
+            <div id="chart-states" class="mpv-chart mpv-state-map"></div>
+            <p class="mpv-chart-hint" id="state-gray-key"><span class="mpv-swatch" id="state-gray-swatch"></span>Gray: no statistically significant trend</p>
+          </div>
+          <div class="mpv-state-detail">
+            <div class="mpv-state-detail-name" id="state-detail-name"></div>
+            <div class="mpv-state-detail-sub" id="state-detail-sub"></div>
+            <div id="chart-state-detail" class="mpv-chart"></div>
+            <p class="mpv-chart-hint" id="state-detail-hint">Hover over a state to see its yearly counts; click or tap to keep it selected.</p>
+          </div>
+        </div>
+        <p class="mpv-chart-note" id="state-map-caption"></p>
       </div>
     </div>
     <div class="mpv-chart-grid mpv-two-col">
@@ -76,13 +87,6 @@ Looking for recent news or academic research on police shootings instead? See th
         <h3 class="mpv-chart-title">Fatal Shootings per 100,000 Arrests, by Race (2013–2025)</h3>
         <div id="chart-arrest-rate" class="mpv-chart"></div>
         <p class="mpv-chart-note" id="arrest-rate-caption"></p>
-      </div>
-    </div>
-    <div class="mpv-chart-grid">
-      <div class="mpv-chart-card">
-        <h3 class="mpv-chart-title">Fatal Shootings per 1,000,000 Population, by State (2013–Present)</h3>
-        <div id="chart-states" class="mpv-chart"></div>
-        <p class="mpv-chart-note" id="state-map-caption"></p>
       </div>
     </div>
     <div class="mpv-chart-grid">

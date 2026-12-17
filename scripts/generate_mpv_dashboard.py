@@ -22,12 +22,14 @@ breaks, download the CSV by hand from MPV_SHARE_URL and rerun with
 import argparse
 import io
 import json
+import math
 import os
 import re
 import sys
 import urllib.parse
 from datetime import datetime, timedelta
 
+import numpy as np
 import pandas as pd
 import requests
 
@@ -185,6 +187,12 @@ DOW_LABELS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 # How many of the most recent years to include in the year-over-year
 # cumulative trajectory comparison.
 TRAJECTORY_YEARS = 6
+
+# State trend map: a state's trend is shaded only when its quasi-Poisson
+# slope is significant at this level; states with fewer incidents than
+# this over the fit years get no trend estimate at all.
+STATE_TREND_ALPHA = 0.05
+STATE_TREND_MIN_INCIDENTS = 10
 TOP_N = 15
 
 # MPV incidents get added/verified over time, so the most recent stretch of
@@ -320,25 +328,6 @@ def bucket_race(raw_race):
     return 'Unknown'
 
 
-def bucket_armed_status(raw_weapon):
-    """Derive an armed-status category from the alleged-weapon field
-    (case-insensitive matching per project convention).
-
-    The .us workbook had a separate MPV-coded "Armed/Unarmed Status" column;
-    the 2026 .org export dropped it. The two don't line up -- of records in
-    both, 741 with weapon "Unarmed/did not have a weapon" had been coded
-    "Allegedly Armed" -- so this series isn't comparable with dashboard
-    versions before Oct 2026 (flagged in the chart's caption)."""
-    normalized = raw_weapon.upper().strip() if raw_weapon else ''
-    if normalized in ('', 'NAN', 'UNKNOWN WEAPON', 'UNDETERMINED'):
-        return 'Unclear/Unknown'
-    if normalized.startswith('UNARMED'):
-        return 'Unarmed'
-    if normalized == 'VEHICLE':
-        return 'Vehicle'
-    return 'Allegedly Armed'
-
-
 def build_capped_breakdown(df, col, top_n=8, empty_label='Not Reported', aliases=None):
     """Generic free-text-column breakdown: title-cases each value (which
     also merges casing duplicates in the source data, e.g. "Traffic Stop"
@@ -431,12 +420,6 @@ def build_calendar_heatmap(df, year=None):
     }
 
 
-def build_breakdown(df, col, bucket_fn=None):
-    values = df[col].map(bucket_fn) if bucket_fn else df[col]
-    counts = values.value_counts()
-    return [{'label': str(k), 'count': int(v)} for k, v in counts.items()]
-
-
 def build_top_n(df, col, n=TOP_N):
     # value_counts() leaves ties in arbitrary order, so which tied agency
     # makes the top-n cutoff could flip between runs. Break ties
@@ -487,15 +470,65 @@ def build_disparity_rates(df, state_pop_df):
     return results
 
 
-def build_state_rates(df, state_pop_df):
-    """Per-state rate per 1,000,000 population, cumulative 2013-present, for
-    the state choropleth map. Mirrors build_disparity_rates()'s approach
-    (our own shooting-only incident counts divided by Census population,
-    never MPV's own all-cause rate columns) but sliced by state instead of
-    race. Both sheets already use the same 2-letter USPS codes (confirmed
-    against a live pull), so this is a direct case-insensitive match with
-    no name-mapping step."""
-    incident_counts = df[COL_STATE].str.upper().str.strip().value_counts()
+def fit_quasi_poisson_trend(years, counts, max_iter=50, tol=1e-10):
+    """Quasi-Poisson regression of yearly count on year (log link), fit
+    by IRLS with plain numpy so the weekly Action needs no statsmodels/
+    scipy. Year is centred before fitting for numerical stability; the
+    returned intercept is put back on the raw-year scale so the front end
+    can redraw the fitted curve as exp(beta0 + beta1 * year).
+
+    The slope's standard error is scaled by the Pearson chi-square /
+    df dispersion (floored at 1, so a state is never treated as *less*
+    variable than Poisson). Without that, year-to-year swings beyond
+    Poisson noise make far more states look "significant" than the data
+    support. Two-sided p from a Wald z (normal approximation, as in
+    statsmodels' GLM with scale='X2')."""
+    x = np.asarray(years, dtype=float)
+    y = np.asarray(counts, dtype=float)
+    x_mean = x.mean()
+    X = np.column_stack([np.ones_like(x), x - x_mean])
+
+    beta = np.array([np.log(max(y.mean(), 0.5)), 0.0])
+    for _ in range(max_iter):
+        mu = np.exp(X @ beta)
+        z = X @ beta + (y - mu) / mu
+        XtW = X.T * mu
+        new_beta = np.linalg.solve(XtW @ X, XtW @ z)
+        if np.max(np.abs(new_beta - beta)) < tol:
+            beta = new_beta
+            break
+        beta = new_beta
+
+    mu = np.exp(X @ beta)
+    df_resid = len(y) - X.shape[1]
+    dispersion = max(float(np.sum((y - mu) ** 2 / mu)) / df_resid, 1.0)
+    cov = np.linalg.inv((X.T * mu) @ X) * dispersion
+    slope, se = float(beta[1]), float(np.sqrt(cov[1, 1]))
+    p_value = math.erfc(abs(slope / se) / math.sqrt(2)) if se > 0 else 1.0
+    return {
+        'beta0': float(beta[0] - slope * x_mean),
+        'beta1': slope,
+        'se': se,
+        'dispersion': dispersion,
+        'p_value': p_value,
+    }
+
+
+def build_state_trends(df, state_pop_df, current_year):
+    """Per-state yearly counts (2013 through the current, partial year)
+    plus two map metrics: a quasi-Poisson trend over complete years only
+    (see fit_quasi_poisson_trend) and the cumulative rate per 1,000,000
+    population. The rate mirrors build_disparity_rates()'s approach (our
+    own shooting-only counts over Census population, never MPV's
+    all-cause rate columns). Population is frozen at a single year (see
+    STATE_POPULATION_FILE), so a trend in counts is the same as a trend
+    in the per-capita rate -- noted in the map caption."""
+    first_year = int(df['_date'].dt.year.min())
+    years = list(range(first_year, current_year + 1))
+    fit_years = [y for y in years if y < current_year]
+
+    yearly = (df.assign(_year=df['_date'].dt.year)
+                .groupby([COL_STATE, '_year']).size())
 
     results = []
     for _, row in state_pop_df.iterrows():
@@ -507,18 +540,49 @@ def build_state_rates(df, state_pop_df):
         if pd.isna(population) or population <= 0:
             continue
         population = int(population)
-        count = int(incident_counts.get(code, 0))
-        rate = count / population * 1_000_000
-        results.append({
+
+        counts = [int(yearly.get((code, y), 0)) for y in years]
+        total = sum(counts)
+        fit_counts = counts[:len(fit_years)]
+
+        entry = {
             'state': code,
             'name': STATE_NAME_BY_ABBR.get(code, code),
-            'count': count,
             'population': population,
-            'rate_per_million': round(rate, 2),
-        })
+            'counts': counts,
+            'total': total,
+            'rate_per_million': round(total / population * 1_000_000, 2),
+            'trend_pct_per_year': None,
+            'ci_low': None,
+            'ci_high': None,
+            'p_value': None,
+            'significant': False,
+            'beta0': None,
+            'beta1': None,
+        }
+        if sum(fit_counts) >= STATE_TREND_MIN_INCIDENTS:
+            fit = fit_quasi_poisson_trend(fit_years, fit_counts)
+            pct = lambda b: round((math.exp(b) - 1) * 100, 1)
+            entry.update({
+                'trend_pct_per_year': pct(fit['beta1']),
+                'ci_low': pct(fit['beta1'] - 1.96 * fit['se']),
+                'ci_high': pct(fit['beta1'] + 1.96 * fit['se']),
+                'p_value': round(fit['p_value'], 4),
+                'significant': fit['p_value'] < STATE_TREND_ALPHA,
+                'beta0': round(fit['beta0'], 6),
+                'beta1': round(fit['beta1'], 6),
+            })
+        results.append(entry)
 
-    results.sort(key=lambda r: r['rate_per_million'], reverse=True)
-    return results
+    results.sort(key=lambda r: r['state'])
+    return {
+        'years': years,
+        'fit_years': [fit_years[0], fit_years[-1]],
+        'partial_year': current_year,
+        'alpha': STATE_TREND_ALPHA,
+        'min_incidents': STATE_TREND_MIN_INCIDENTS,
+        'states': results,
+    }
 
 
 def build_arrest_rate_trend(df):
@@ -608,8 +672,6 @@ def build_dashboard_json(df, state_pop_df):
         'yearly_counts': build_yearly_counts(df),
         'cumulative_trajectory': build_cumulative_trajectory(df, as_of),
         'heatmap': build_calendar_heatmap(df),
-        'race_breakdown': build_breakdown(df, COL_RACE, bucket_race),
-        'armed_status_breakdown': build_breakdown(df, COL_WEAPON, bucket_armed_status),
         'encounter_breakdown': build_capped_breakdown(df, COL_ENCOUNTER, empty_label='Not Reported',
                                                       aliases={'None/Unknown': 'Not Reported'}),
         'weapon_breakdown': build_capped_breakdown(df, COL_WEAPON, empty_label='Unknown Weapon',
@@ -617,7 +679,7 @@ def build_dashboard_json(df, state_pop_df):
                                                             'Unarmed/Did Not Have A Weapon': 'Unarmed'}),
         'disparity_rates': build_disparity_rates(df, state_pop_df),
         'arrest_rate_trend': build_arrest_rate_trend(df),
-        'state_rates': build_state_rates(df, state_pop_df),
+        'state_trends': build_state_trends(df, state_pop_df, current_year),
         'top_agencies': build_top_n(df, COL_AGENCY),
     }
 

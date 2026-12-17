@@ -110,7 +110,95 @@
 /* US choropleth needs more vertical room than the default min-height, or
    Plotly's geo subplot renders visibly squashed. */
 #chart-states {
-  min-height: 480px;
+  min-height: 440px;
+}
+
+/* State map + linked yearly panel: side by side on wide screens, stacked
+   below 900px (same breakpoint as .mpv-two-col). */
+.mpv-state-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .mpv-state-layout {
+    grid-template-columns: 3fr 2fr;
+  }
+}
+
+.mpv-state-detail .mpv-chart {
+  min-height: 300px;
+}
+
+.mpv-state-detail-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--heading-color, #1a1a1a);
+}
+
+.mpv-state-detail-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted, #666);
+  min-height: 1.2em;
+}
+
+.mpv-swatch {
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-right: 0.35em;
+  vertical-align: -0.05em;
+  border-radius: 2px;
+}
+
+/* On phones the map's aspect ratio leaves a lot of empty height. */
+@media (max-width: 600px) {
+  #chart-states {
+    min-height: 300px;
+  }
+}
+
+.mpv-chart-hint {
+  font-size: 0.75rem;
+  font-style: italic;
+  color: var(--text-muted, #666);
+  margin: 0.25rem 0 0 0;
+  text-align: center;
+}
+
+/* Segmented toggle above the state map */
+.mpv-toggle {
+  display: inline-flex;
+  border: 1px solid var(--border-color, #e0e0e0);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.mpv-toggle-btn {
+  background: transparent;
+  border: none;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.8rem;
+  color: var(--text-muted, #666);
+  cursor: pointer;
+}
+
+.mpv-toggle-btn + .mpv-toggle-btn {
+  border-left: 1px solid var(--border-color, #e0e0e0);
+}
+
+.mpv-toggle-btn.active {
+  background: #4caf50;
+  color: #fff;
+  font-weight: 600;
+}
+
+.mpv-toggle-btn:focus-visible {
+  outline: 2px solid #4caf50;
+  outline-offset: -2px;
 }
 
 .mpv-chart-note {
