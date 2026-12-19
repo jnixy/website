@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-18T12:28:38Z",
+  "generated_at": "2026-12-19T11:52:03Z",
   "stories": [
+    {
+      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault",
+      "url": "https://www.kten.com/venezuelan-delivery-driver-shot-by-ice-officer-in-texas-pleads-guilty-to-assault/article_87dede9f-9536-5c5d-a619-36435dc43ffe.html",
+      "description": "",
+      "date": "2026-12-16T21:15:00Z",
+      "source": "kten.com",
+      "category": "incident"
+    },
     {
       "title": "Burns police officer shoots , kills woman after confrontation",
       "url": "https://katu.com/news/local/burns-police-officer-shoots-kills-woman-after-confrontation",
@@ -1591,14 +1599,6 @@
       "description": "",
       "date": "2026-08-21T05:15:00Z",
       "source": "dailybreeze.com",
-      "category": "incident"
-    },
-    {
-      "title": "Simi Valley police officer shoots man after alleged hospital attack",
-      "url": "https://nypost.com/2026/08/20/us-news/simi-valley-police-officer-shoots-man-after-alleged-hospital-attack/",
-      "description": "",
-      "date": "2026-08-20T21:45:00Z",
-      "source": "nypost.com",
       "category": "incident"
     }
   ]

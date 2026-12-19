@@ -5,7 +5,15 @@
     <link>https://jnix.netlify.app/police-shooting-news/</link>
     <description>Automated news aggregation tracking police-involved shootings in the United States</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:28:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:52:03 +0000</lastBuildDate>
+    <item>
+      <title>Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault</title>
+      <link>https://www.kten.com/venezuelan-delivery-driver-shot-by-ice-officer-in-texas-pleads-guilty-to-assault/article_87dede9f-9536-5c5d-a619-36435dc43ffe.html</link>
+      <description/>
+      <pubDate>Wed, 16 Dec 2026 21:15:00 +0000</pubDate>
+      <category>incident</category>
+      <source>kten.com</source>
+    </item>
     <item>
       <title>Burns police officer shoots , kills woman after confrontation</title>
       <link>https://katu.com/news/local/burns-police-officer-shoots-kills-woman-after-confrontation</link>
@@ -397,14 +405,6 @@
       <pubDate>Thu, 22 Oct 2026 03:00:00 +0000</pubDate>
       <category>incident</category>
       <source>bnonews.com</source>
-    </item>
-    <item>
-      <title>Texas Deputy Killed , Canton Officer Wounded While Serving Assault Warrants</title>
-      <link>https://www.wbap.com/2026/10/21/texas-deputy-killed-canton-officer-wounded-while-serving-assault-warrants/</link>
-      <description/>
-      <pubDate>Thu, 22 Oct 2026 03:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>wbap.com</source>
     </item>
   </channel>
 </rss>
