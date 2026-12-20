@@ -5,7 +5,15 @@
     <link>https://jnix.netlify.app/police-shooting-news/</link>
     <description>Automated news aggregation tracking police-involved shootings in the United States</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:52:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:58:07 +0000</lastBuildDate>
+    <item>
+      <title>Spokane City Council approves $5 million settlement in fatal police shooting</title>
+      <link>https://kxly920.com/2026/12/16/spokane-city-council-approves-5-million-settlement-in-fatal-police-shooting/</link>
+      <description/>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+      <category>incident</category>
+      <source>kxly920.com</source>
+    </item>
     <item>
       <title>Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault</title>
       <link>https://www.kten.com/venezuelan-delivery-driver-shot-by-ice-officer-in-texas-pleads-guilty-to-assault/article_87dede9f-9536-5c5d-a619-36435dc43ffe.html</link>
@@ -397,14 +405,6 @@
       <pubDate>Thu, 22 Oct 2026 03:15:00 +0000</pubDate>
       <category>incident</category>
       <source>bakersfieldnow.com</source>
-    </item>
-    <item>
-      <title>Van Zandt County deputy killed , officer injured while serving warrants in Texas</title>
-      <link>https://bnonews.com/index.php/2026/10/van-zandt-county-deputy-killed-officer-injured-while-serving-warrants-in-texas/</link>
-      <description/>
-      <pubDate>Thu, 22 Oct 2026 03:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>bnonews.com</source>
     </item>
   </channel>
 </rss>
