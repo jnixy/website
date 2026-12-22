@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-21T16:07:21Z",
-  "total_incidents": 94,
+  "generated_at": "2026-12-22T14:35:44Z",
+  "total_incidents": 97,
   "reviewed_count": 94,
-  "total_sources": 285,
+  "total_sources": 289,
   "date_range": {
     "earliest": "2026-01-05",
-    "latest": "2026-12-13"
+    "latest": "2026-12-21"
   },
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 94,
+    "current_year_to_date": 95,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 355
+    "as_of_day_of_year": 356
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 94
+      "count": 95
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 60
+      "count": 63
     },
     {
       "label": "injured-survived",
@@ -65,14 +65,14 @@
     },
     {
       "label": "unknown",
+      "count": 4
+    },
+    {
+      "label": "loose/roaming dog",
       "count": 3
     },
     {
       "label": "pursuit",
-      "count": 1
-    },
-    {
-      "label": "loose/roaming dog",
       "count": 1
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "label": "county SO",
-      "count": 26
+      "count": 29
     },
     {
       "label": "state",
@@ -109,14 +109,14 @@
       "count": 15
     },
     {
+      "state": "FL",
+      "name": "Florida",
+      "count": 11
+    },
+    {
       "state": "PA",
       "name": "Pennsylvania",
       "count": 9
-    },
-    {
-      "state": "FL",
-      "name": "Florida",
-      "count": 8
     },
     {
       "state": "MD",
@@ -251,7 +251,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 83,
+    "media": 86,
     "official": 5,
     "both": 6
   },
@@ -288,6 +288,27 @@
     }
   ],
   "recent_incidents": [
+    {
+      "incident_date": "2026-12-21",
+      "date_precision": "day",
+      "city": "Miami-Dade",
+      "state": "FL",
+      "agency_name": "Miami-Dade Sheriff's Office",
+      "circumstance": "loose/roaming dog",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "no",
+      "summary": "A Miami-Dade deputy shot and killed a dog named Rocky in southwest Miami-Dade after responding to a call reporting a loose dog acting aggressively. The dog's owner disputes that the dog was aggressive, saying it had escaped earlier that morning and was not acting aggressively when the deputy arrived.",
+      "source_url": "https://www.nbcmiami.com/news/local/miami-dade-deputy-shoots-kills-dog/3903216/",
+      "source_name": "NBC 6 South Florida",
+      "additional_sources": [
+        "https://www.local10.com/video/news/local/2026/12/21/mdso-deputy-shoots-dog-in-southwest-miami-dade/"
+      ],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": false
+    },
     {
       "incident_date": "2026-12-13",
       "date_precision": "day",
@@ -923,31 +944,6 @@
       "source_name": "RLS Media",
       "additional_sources": [
         "https://www.rlsmedia.com/node/64328"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "high",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-28",
-      "date_precision": "day",
-      "city": "Chicago",
-      "state": "IL",
-      "agency_name": "Chicago Police Department",
-      "circumstance": "domestic call",
-      "dog_outcome": "injured-survived",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "no",
-      "summary": "A Chicago police officer fired at a pit bull that allegedly charged at two officers responding to a domestic disturbance call in North Lawndale on Monday morning, September 28, 2026. The dog was struck and taken for medical attention; both officers suffered minor injuries.",
-      "source_url": "https://hoodline.com/2026/09/north-lawndale-officer-shoots-pit-bull-after-domestic-call-turns-chaotic/",
-      "source_name": "Hoodline",
-      "additional_sources": [
-        "https://abc7chicago.com/post/chicago-police-officer-shoots-pit-bull-allegedly-charged-lawndale-west-douglas-boulevard/19883886/",
-        "https://wgntv.com/news/chicago-news/chicago-cop-shoots-dog-who-charged-at-officers-police-say/",
-        "https://www.yahoo.com/news/videos/chicago-police-officer-shoots-dog-161245890.html",
-        "https://cedarnews.net/newstasks/1013692/chicago-officer-shoots-police-dog-allegedly-charged/",
-        "https://www.aol.com/articles/chicago-cop-shoots-dog-charged-165337000.html"
       ],
       "discovery": "media",
       "official_url": "",
