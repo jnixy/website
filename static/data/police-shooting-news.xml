@@ -5,7 +5,15 @@
     <link>https://jnix.netlify.app/police-shooting-news/</link>
     <description>Automated news aggregation tracking police-involved shootings in the United States</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:54:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:52:07 +0000</lastBuildDate>
+    <item>
+      <title>Man shot by ICE officer remains hospitalized as lawyers seek immigration file</title>
+      <link>https://komonews.com/news/nation-world/man-shot-by-ice-officer-remains-hospitalized-as-lawyers-seek-immigration-file</link>
+      <description/>
+      <pubDate>Tue, 22 Dec 2026 01:15:00 +0000</pubDate>
+      <category>incident</category>
+      <source>komonews.com</source>
+    </item>
     <item>
       <title>Spokane City Council approves $5 million settlement in fatal police shooting</title>
       <link>https://kxly920.com/2026/12/16/spokane-city-council-approves-5-million-settlement-in-fatal-police-shooting/</link>
@@ -397,14 +405,6 @@
       <pubDate>Thu, 22 Oct 2026 19:15:00 +0000</pubDate>
       <category>incident</category>
       <source>timesofsandiego.com</source>
-    </item>
-    <item>
-      <title>Second suspect , 16 , surrenders nearly a week after deadly Bakersfield police shooting</title>
-      <link>https://bakersfieldnow.com/news/local/second-suspect-16-surrenders-nearly-a-week-after-deadly-bakersfield-police-shooting-pacheco-road-kern-county-california</link>
-      <description/>
-      <pubDate>Thu, 22 Oct 2026 03:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>bakersfieldnow.com</source>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-21T14:54:38Z",
+  "generated_at": "2026-12-22T13:52:07Z",
   "stories": [
+    {
+      "title": "Man shot by ICE officer remains hospitalized as lawyers seek immigration file",
+      "url": "https://komonews.com/news/nation-world/man-shot-by-ice-officer-remains-hospitalized-as-lawyers-seek-immigration-file",
+      "description": "",
+      "date": "2026-12-22T01:15:00Z",
+      "source": "komonews.com",
+      "category": "incident"
+    },
     {
       "title": "Spokane City Council approves $5 million settlement in fatal police shooting",
       "url": "https://kxly920.com/2026/12/16/spokane-city-council-approves-5-million-settlement-in-fatal-police-shooting/",
@@ -1591,14 +1599,6 @@
       "description": "",
       "date": "2026-08-23T00:45:00Z",
       "source": "foxnews.com",
-      "category": "incident"
-    },
-    {
-      "title": "Welfare check in Green Bay ends in police shooting ; police say suspect brandished firearm",
-      "url": "https://fox11online.com/news/local/green-bay/heavy-police-presence-on-green-bays-west-side",
-      "description": "",
-      "date": "2026-08-22T00:00:00Z",
-      "source": "fox11online.com",
       "category": "incident"
     }
   ]
