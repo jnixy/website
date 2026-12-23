@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T14:17:24Z",
-  "total_incidents": 97,
-  "reviewed_count": 94,
+  "generated_at": "2026-12-23T18:38:34Z",
+  "total_incidents": 95,
+  "reviewed_count": 95,
   "total_sources": 291,
   "date_range": {
     "earliest": "2026-01-05",
@@ -23,7 +23,7 @@
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 63
+      "count": 61
     },
     {
       "label": "injured-survived",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 45
+      "count": 46
     },
     {
       "label": "unrelated call response",
@@ -65,14 +65,14 @@
     },
     {
       "label": "unknown",
-      "count": 4
-    },
-    {
-      "label": "loose/roaming dog",
       "count": 3
     },
     {
       "label": "pursuit",
+      "count": 1
+    },
+    {
+      "label": "loose/roaming dog",
       "count": 1
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "label": "county SO",
-      "count": 29
+      "count": 27
     },
     {
       "label": "state",
@@ -109,13 +109,13 @@
       "count": 15
     },
     {
-      "state": "FL",
-      "name": "Florida",
-      "count": 11
-    },
-    {
       "state": "PA",
       "name": "Pennsylvania",
+      "count": 9
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
       "count": 9
     },
     {
@@ -251,7 +251,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 86,
+    "media": 84,
     "official": 5,
     "both": 6
   },
@@ -291,24 +291,27 @@
     {
       "incident_date": "2026-12-21",
       "date_precision": "day",
-      "city": "Miami-Dade",
+      "city": "",
       "state": "FL",
       "agency_name": "Miami-Dade Sheriff's Office",
-      "circumstance": "loose/roaming dog",
+      "circumstance": "dog attack/bite call",
       "dog_outcome": "killed",
       "dog_targeted": "yes",
       "human_injured_by_fire": "no",
-      "summary": "A Miami-Dade deputy shot and killed a dog named Rocky in southwest Miami-Dade after responding to a call reporting a loose dog acting aggressively. The dog's owner disputes that the dog was aggressive, saying it had escaped earlier that morning and was not acting aggressively when the deputy arrived.",
+      "summary": "Miami-Dade sheriff's deputies dispatched Monday to a home near SW 282nd Street and SW 161st Avenue in southwest Miami-Dade for a report of a loose dog attacking people; as a deputy tried to contact the owner, the dog, Rocky, a 3-year-old terrier mix, ran toward him and he fired, killing it in the owner's yard. The owner disputes that Rocky was aggressive, saying he had slipped out earlier that morning; neighbors told Local 10 he often chased them. Authorities have not confirmed anyone was bitten.",
       "source_url": "https://www.nbcmiami.com/news/local/miami-dade-deputy-shoots-kills-dog/3903216/",
       "source_name": "NBC 6 South Florida",
       "additional_sources": [
         "https://www.local10.com/video/news/local/2026/12/21/mdso-deputy-shoots-dog-in-southwest-miami-dade/",
-        "https://hoodline.com/2026/12/miami-dade-deputy-kills-family-dog-rocky-owner-says-he-was-never-aggressive/"
+        "https://hoodline.com/2026/12/miami-dade-deputy-kills-family-dog-rocky-owner-says-he-was-never-aggressive/",
+        "https://www.nbcmiami.com/video/nbc-6-news/miami-dade-deputy-shoots-and-kills-dog/3903236/",
+        "https://www.nbcmiami.com/video/nbc-6-news/family-shares-pain-after-deputy-shoots-and-kills-dog/3903313/",
+        "https://www.local10.com/news/local/2026/12/21/mdso-deputy-shoots-loose-dog-after-responding-to-report-of-people-being-attacked/"
       ],
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "incident_date": "2026-12-13",
