@@ -768,6 +768,75 @@ DEDUPE_TOOL = {
 }
 
 
+# Agency names too generic to identify a department on their own (a
+# headline-only row sometimes gets just "Sheriff's Office").
+_GENERIC_AGENCIES = {
+    "police", "police department", "sheriff's office", "sheriff's department",
+    "sheriff", "state police", "highway patrol", "unknown", "",
+}
+RECENT_MATCH_DAYS = 3  # how close two rows' date_added must be for recent_agency_match()
+
+
+def _norm_agency(name):
+    s = (name or "").lower().replace("\u2019", "'").strip()
+    s = re.sub(r"^the\s+", "", s)
+    s = re.sub(r"\bdept\.?(?=\s|$)", "department", s)
+    return re.sub(r"\s+", " ", s)
+
+
+def recent_agency_match(new_row, candidates):
+    """Deterministic pre-check ahead of the LLM dedupe: the id of a candidate
+    from the same (specific) agency that was added within RECENT_MATCH_DAYS of
+    the new row, where at least one of the two has no incident_date or both
+    have the same one. Returns None unless exactly one candidate qualifies.
+
+    Why: a headline-only row (video page, no body text) has no date and a
+    one-line summary ("A Miami-Dade deputy shot and killed a dog."), so the
+    LLM, which wants a shared specific detail, never matches it. Observed
+    2026-12-22: one Miami-Dade SO shooting (Rocky, Dec 21) became rows 108,
+    109 and 110 in a single run. One agency producing two separate dog
+    shootings in the news within a few days, one of them undated, is rare
+    enough to accept; two dated rows on different days still go to the LLM."""
+    agency = _norm_agency(new_row.get("agency_name"))
+    if agency in _GENERIC_AGENCIES:
+        return None
+    added = new_row.get("date_added", "")
+    new_date = new_row.get("incident_date", "")
+    hits = []
+    for r in candidates:
+        if _norm_agency(r.get("agency_name")) != agency:
+            continue
+        gap = _date_gap(r.get("date_added", ""), added)
+        if gap is None or gap > RECENT_MATCH_DAYS:
+            continue
+        old_date = r.get("incident_date", "")
+        if not new_date or not old_date or new_date == old_date:
+            hits.append(int(r["id"]))
+    return hits[0] if len(hits) == 1 else None
+
+
+def upgrade_thin_row(existing, new_row):
+    """On a dedupe match, let a dated row replace an undated, unreviewed one.
+
+    Without this, whichever copy of an incident arrives first keeps the row,
+    and that is often the headline-only copy. Only an unreviewed row with no
+    incident_date is ever touched -- a human-reviewed row is never
+    overwritten. Keeps id, date_added and the agency-record fields; the old
+    primary source moves into additional_sources. Returns True if upgraded."""
+    if existing.get("reviewed") == "yes" or existing.get("incident_date") or not new_row.get("incident_date"):
+        return False
+    keep = {"id", "date_added", "discovery", "official_ref", "official_url", "reviewed"}
+    old_url = existing.get("source_url", "")
+    extra = [u for u in (existing.get("additional_sources") or "").split() if u]
+    for k, v in new_row.items():
+        if k not in keep:
+            existing[k] = v
+    if old_url and old_url != existing["source_url"] and old_url not in extra:
+        extra.insert(0, old_url)
+    existing["additional_sources"] = " ".join(u for u in extra if u != existing["source_url"])
+    return True
+
+
 def find_duplicate(client, new_row, existing_rows):
     """Block candidates by state, then ask the model. Returns the matching id or
     None.
@@ -788,6 +857,10 @@ def find_duplicate(client, new_row, existing_rows):
         return None
     if not candidates:
         return None
+    # Before the cap below: undated rows sort last and would be cut first.
+    quick = recent_agency_match(new_row, candidates)
+    if quick is not None:
+        return quick
     candidates.sort(key=lambda r: r.get("incident_date", ""), reverse=True)
     candidates = candidates[:MAX_DEDUPE_CANDIDATES]
 
@@ -1608,6 +1681,8 @@ def main():
         if dup_id is not None:
             for r in incidents:
                 if int(r["id"]) == dup_id:
+                    if upgrade_thin_row(r, row):
+                        print(f"  upgrade incident {dup_id}: undated row replaced by dated copy")
                     extra = [u for u in (r.get("additional_sources") or "").split() if u]
                     if a["url"] not in extra and a["url"] != r.get("source_url"):
                         extra.append(a["url"])
