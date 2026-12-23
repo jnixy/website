@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T14:35:44Z",
+  "generated_at": "2026-12-23T14:17:24Z",
   "total_incidents": 97,
   "reviewed_count": 94,
-  "total_sources": 289,
+  "total_sources": 291,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-21"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 95,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 356
+    "as_of_day_of_year": 357
   },
   "yearly_counts": [
     {
@@ -302,7 +302,8 @@
       "source_url": "https://www.nbcmiami.com/news/local/miami-dade-deputy-shoots-kills-dog/3903216/",
       "source_name": "NBC 6 South Florida",
       "additional_sources": [
-        "https://www.local10.com/video/news/local/2026/12/21/mdso-deputy-shoots-dog-in-southwest-miami-dade/"
+        "https://www.local10.com/video/news/local/2026/12/21/mdso-deputy-shoots-dog-in-southwest-miami-dade/",
+        "https://hoodline.com/2026/12/miami-dade-deputy-kills-family-dog-rocky-owner-says-he-was-never-aggressive/"
       ],
       "discovery": "media",
       "official_url": "",
