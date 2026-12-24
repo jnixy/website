@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T18:38:34Z",
+  "generated_at": "2026-12-24T14:19:25Z",
   "total_incidents": 95,
   "reviewed_count": 95,
-  "total_sources": 291,
+  "total_sources": 292,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-21"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 95,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 357
+    "as_of_day_of_year": 358
   },
   "yearly_counts": [
     {
@@ -545,7 +545,8 @@
         "https://www.wbng.com/video/2026/11/24/dog-shot-by-police-during-fire-scene-along-susquehanna-river-binghamton-2/",
         "https://www.binghamtonhomepage.com/news/top-stories/kraham-condemns-tree-lighting-protests-threatening-graffiti/amp/",
         "https://wisevoter.com/world/us/ny/binghamton/2026/12/01/binghamton-council-seeks-answers-police-dog-shooting",
-        "https://www.bupipedream.com/news/binghamton-police-shoot-and-kill-dog-at-unhoused-encampment/200328/"
+        "https://www.bupipedream.com/news/binghamton-police-shoot-and-kill-dog-at-unhoused-encampment/200328/",
+        "https://www.pressconnects.com/story/news/public-safety/2026/12/23/why-binghamton-police-say-officer-was-justified-in-shooting-pet-pit-bull/93363077007/"
       ],
       "discovery": "media",
       "official_url": "",
