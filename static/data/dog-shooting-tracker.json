@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T14:19:25Z",
-  "total_incidents": 95,
+  "generated_at": "2026-12-25T14:17:01Z",
+  "total_incidents": 96,
   "reviewed_count": 95,
-  "total_sources": 292,
+  "total_sources": 293,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-21"
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 95,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 358
+    "as_of_day_of_year": 359
   },
   "yearly_counts": [
     {
@@ -23,7 +23,7 @@
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 61
+      "count": 62
     },
     {
       "label": "injured-survived",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 46
+      "count": 47
     },
     {
       "label": "unrelated call response",
@@ -100,6 +100,10 @@
     {
       "label": "other",
       "count": 1
+    },
+    {
+      "label": "unknown",
+      "count": 1
     }
   ],
   "state_counts": [
@@ -144,6 +148,11 @@
       "count": 4
     },
     {
+      "state": "MI",
+      "name": "Michigan",
+      "count": 4
+    },
+    {
       "state": "OH",
       "name": "Ohio",
       "count": 3
@@ -151,11 +160,6 @@
     {
       "state": "VA",
       "name": "Virginia",
-      "count": 3
-    },
-    {
-      "state": "MI",
-      "name": "Michigan",
       "count": 3
     },
     {
@@ -251,7 +255,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 84,
+    "media": 85,
     "official": 5,
     "both": 6
   },
