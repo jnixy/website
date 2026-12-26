@@ -5,7 +5,7 @@
     <link>https://jnix.netlify.app/police-shooting-news/</link>
     <description>Automated news aggregation tracking police-involved shootings in the United States</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:32:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:50:50 +0000</lastBuildDate>
     <item>
       <title>Man shot by ICE officer remains hospitalized as lawyers seek immigration file</title>
       <link>https://komonews.com/news/nation-world/man-shot-by-ice-officer-remains-hospitalized-as-lawyers-seek-immigration-file</link>
@@ -39,6 +39,30 @@
       <source>katu.com</source>
     </item>
     <item>
+      <title>Man shot by ICE officer in San Antonio in critical condition – NBC 5 Dallas - Fort Worth</title>
+      <link>https://www.nbcdfw.com/news/national-international/man-shot-by-ice-officer-critical-condition-san-antonio/4114738/</link>
+      <description/>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 +0000</pubDate>
+      <category>incident</category>
+      <source>nbcdfw.com</source>
+    </item>
+    <item>
+      <title>Man shot by ICE in San Antonio in critical but stable condition , Hispanic civil rights group says</title>
+      <link>https://www.wmtw.com/article/san-antonio-ice-shooting-honduran-man-critical-condition/74620564</link>
+      <description/>
+      <pubDate>Sat, 05 Dec 2026 21:30:00 +0000</pubDate>
+      <category>incident</category>
+      <source>wmtw.com</source>
+    </item>
+    <item>
+      <title>LAPD Officer Shoots Himself in Leg During Unintentional Discharge at Rampart Patrol Division</title>
+      <link>https://www.officer.com/tactical/firearms/news/55422216/lapd-officer-shoots-himself-in-leg-during-unintentional-discharge-at-rampart-patrol-division</link>
+      <description/>
+      <pubDate>Tue, 01 Dec 2026 20:30:00 +0000</pubDate>
+      <category>incident</category>
+      <source>officer.com</source>
+    </item>
+    <item>
       <title>Casa Grande Police Shooting Leaves Three Officers Hurt , Suspect Dead</title>
       <link>https://www.lawofficer.com/casa-grande-police-shooting/</link>
       <description/>
@@ -47,12 +71,28 @@
       <source>lawofficer.com</source>
     </item>
     <item>
+      <title>LAPD officer shoots self in  unintentional discharge  inside commander office</title>
+      <link>https://www.latimes.com/california/story/2026-11-30/lapd-unintentional-shooting-self</link>
+      <description/>
+      <pubDate>Mon, 30 Nov 2026 21:45:00 +0000</pubDate>
+      <category>incident</category>
+      <source>latimes.com</source>
+    </item>
+    <item>
       <title>Suspect dead , officer shot after pursuit in Antioch , California</title>
       <link>https://bnonews.com/index.php/2026/11/suspect-dead-officer-shot-after-pursuit-in-antioch-california/</link>
       <description/>
       <pubDate>Mon, 30 Nov 2026 02:30:00 +0000</pubDate>
       <category>incident</category>
       <source>bnonews.com</source>
+    </item>
+    <item>
+      <title>Police officer shot at train station in Midtown Atlanta , MARTA says</title>
+      <link>https://www.ajc.com/news/2026/11/police-officer-shot-at-train-station-in-midtown-atlanta-marta-says/</link>
+      <description/>
+      <pubDate>Mon, 30 Nov 2026 01:30:00 +0000</pubDate>
+      <category>incident</category>
+      <source>ajc.com</source>
     </item>
     <item>
       <title>CHP Officer Shot Multiple Times , Suspect Dead Following Stolen Vehicle Pursuit In Antioch</title>
@@ -365,46 +405,6 @@
       <pubDate>Fri, 23 Oct 2026 04:00:00 +0000</pubDate>
       <category>incident</category>
       <source>thegazette.com</source>
-    </item>
-    <item>
-      <title>Suspect , 2 officers injured in Woodstock police shooting , officials say</title>
-      <link>https://www.fox5atlanta.com/news/suspect-2-officers-injured-woodstock-police-shooting-officials-say</link>
-      <description/>
-      <pubDate>Fri, 23 Oct 2026 04:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>fox5atlanta.com</source>
-    </item>
-    <item>
-      <title>State releases footage of police shooting of 1 - year - old Kohen Wiley</title>
-      <link>https://www.walb.com/2026/10/23/state-releases-footage-police-shooting-1-year-old-kohen-wiley/</link>
-      <description/>
-      <pubDate>Fri, 23 Oct 2026 02:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>walb.com</source>
-    </item>
-    <item>
-      <title>No charges filed in deadly Mundelein police shooting of Mary Alice Love , family files wrongful death lawsuit</title>
-      <link>https://abc7chicago.com/post/no-charges-filed-deadly-mundelein-police-shooting-mary-alice-love-family-files-wrongful-death-lawsuit/19969695/</link>
-      <description/>
-      <pubDate>Thu, 22 Oct 2026 23:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>abc7chicago.com</source>
-    </item>
-    <item>
-      <title>Kohen Wiley family disputes Mississippi finding that fatal police shooting was justified</title>
-      <link>https://www.wokv.com/news/national/family-1-year-old/QKBFKJXXVE2RHLS75TXDZY6HAA/</link>
-      <description/>
-      <pubDate>Thu, 22 Oct 2026 23:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>wokv.com</source>
-    </item>
-    <item>
-      <title>SDPD officer shoots , kills man said to have been armed with an ax</title>
-      <link>https://timesofsandiego.com/crime/2026/10/22/san-diego-police-ax-wielding-man-shot-killed/</link>
-      <description/>
-      <pubDate>Thu, 22 Oct 2026 19:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>timesofsandiego.com</source>
     </item>
   </channel>
 </rss>

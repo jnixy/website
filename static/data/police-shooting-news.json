@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:32:20Z",
+  "generated_at": "2026-12-26T12:50:50Z",
   "stories": [
     {
       "title": "Man shot by ICE officer remains hospitalized as lawyers seek immigration file",
@@ -34,6 +34,30 @@
       "category": "incident"
     },
     {
+      "title": "Man shot by ICE officer in San Antonio in critical condition – NBC 5 Dallas - Fort Worth",
+      "url": "https://www.nbcdfw.com/news/national-international/man-shot-by-ice-officer-critical-condition-san-antonio/4114738/",
+      "description": "",
+      "date": "2026-12-06T04:15:00Z",
+      "source": "nbcdfw.com",
+      "category": "incident"
+    },
+    {
+      "title": "Man shot by ICE in San Antonio in critical but stable condition , Hispanic civil rights group says",
+      "url": "https://www.wmtw.com/article/san-antonio-ice-shooting-honduran-man-critical-condition/74620564",
+      "description": "",
+      "date": "2026-12-05T21:30:00Z",
+      "source": "wmtw.com",
+      "category": "incident"
+    },
+    {
+      "title": "LAPD Officer Shoots Himself in Leg During Unintentional Discharge at Rampart Patrol Division",
+      "url": "https://www.officer.com/tactical/firearms/news/55422216/lapd-officer-shoots-himself-in-leg-during-unintentional-discharge-at-rampart-patrol-division",
+      "description": "",
+      "date": "2026-12-01T20:30:00Z",
+      "source": "officer.com",
+      "category": "incident"
+    },
+    {
       "title": "Casa Grande Police Shooting Leaves Three Officers Hurt , Suspect Dead",
       "url": "https://www.lawofficer.com/casa-grande-police-shooting/",
       "description": "",
@@ -42,11 +66,27 @@
       "category": "incident"
     },
     {
+      "title": "LAPD officer shoots self in  unintentional discharge  inside commander office",
+      "url": "https://www.latimes.com/california/story/2026-11-30/lapd-unintentional-shooting-self",
+      "description": "",
+      "date": "2026-11-30T21:45:00Z",
+      "source": "latimes.com",
+      "category": "incident"
+    },
+    {
       "title": "Suspect dead , officer shot after pursuit in Antioch , California",
       "url": "https://bnonews.com/index.php/2026/11/suspect-dead-officer-shot-after-pursuit-in-antioch-california/",
       "description": "",
       "date": "2026-11-30T02:30:00Z",
       "source": "bnonews.com",
+      "category": "incident"
+    },
+    {
+      "title": "Police officer shot at train station in Midtown Atlanta , MARTA says",
+      "url": "https://www.ajc.com/news/2026/11/police-officer-shot-at-train-station-in-midtown-atlanta-marta-says/",
+      "description": "",
+      "date": "2026-11-30T01:30:00Z",
+      "source": "ajc.com",
       "category": "incident"
     },
     {
@@ -1559,46 +1599,6 @@
       "description": "",
       "date": "2026-08-26T23:15:00Z",
       "source": "koat.com",
-      "category": "incident"
-    },
-    {
-      "title": "Officer shot , suspect killed after pursuit ends at Sam Club near Fort Worth , Texas",
-      "url": "https://bnonews.com/index.php/2026/08/officer-shot-suspect-killed-after-pursuit-ends-at-sams-club-near-fort-worth-texas/",
-      "description": "",
-      "date": "2026-08-25T07:00:00Z",
-      "source": "bnonews.com",
-      "category": "incident"
-    },
-    {
-      "title": "Calls for justice continue 2 months after fatal police shooting of Kadir Skinner",
-      "url": "https://www.yahoo.com/news/us/articles/calls-justice-continue-2-months-035440411.html",
-      "description": "",
-      "date": "2026-08-25T04:30:00Z",
-      "source": "yahoo.com",
-      "category": "incident"
-    },
-    {
-      "title": "Neighbor recalls fatal Prince George County Police shooting in his front yard",
-      "url": "https://www.fox5dc.com/news/neighbor-recalls-fatal-prince-georges-county-police-shooting-his-front-yard",
-      "description": "",
-      "date": "2026-08-24T23:30:00Z",
-      "source": "fox5dc.com",
-      "category": "incident"
-    },
-    {
-      "title": "Sayreville police shooting : Suspect with knife injured after confrontation with NJ officer",
-      "url": "https://abc7ny.com/post/sayreville-police-shooting-suspect-knife-injured-confrontation-nj-officer/19729229/",
-      "description": "",
-      "date": "2026-08-24T22:15:00Z",
-      "source": "abc7ny.com",
-      "category": "incident"
-    },
-    {
-      "title": "Police shooting in Connecticut leaves 2 officers wounded , suspect dead",
-      "url": "https://www.foxnews.com/us/connecticut-police-officers-shot-suspect-killed-attempted-arrest-sparks-hectic-chase",
-      "description": "",
-      "date": "2026-08-23T00:45:00Z",
-      "source": "foxnews.com",
       "category": "incident"
     }
   ]
