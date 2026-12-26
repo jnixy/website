@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-25T14:17:01Z",
-  "total_incidents": 96,
+  "generated_at": "2026-12-26T13:41:12Z",
+  "total_incidents": 97,
   "reviewed_count": 95,
-  "total_sources": 293,
+  "total_sources": 294,
   "date_range": {
     "earliest": "2026-01-05",
-    "latest": "2026-12-21"
+    "latest": "2026-12-23"
   },
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 95,
+    "current_year_to_date": 96,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 359
+    "as_of_day_of_year": 360
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 95
+      "count": 96
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 62
+      "count": 63
     },
     {
       "label": "injured-survived",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 47
+      "count": 48
     },
     {
       "label": "unrelated call response",
@@ -91,7 +91,7 @@
     },
     {
       "label": "county SO",
-      "count": 27
+      "count": 28
     },
     {
       "label": "state",
@@ -135,7 +135,7 @@
     {
       "state": "TX",
       "name": "Texas",
-      "count": 5
+      "count": 6
     },
     {
       "state": "IL",
@@ -255,7 +255,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 85,
+    "media": 86,
     "official": 5,
     "both": 6
   },
@@ -292,6 +292,25 @@
     }
   ],
   "recent_incidents": [
+    {
+      "incident_date": "2026-12-23",
+      "date_precision": "day",
+      "city": "Fulton",
+      "state": "TX",
+      "agency_name": "Aransas County Sheriff's Department",
+      "circumstance": "dog attack/bite call",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "unknown",
+      "summary": "An Aransas County Sheriff's deputy responded to a call about aggressive dogs in Fulton on Dec. 23 and shot and killed a 3-year-old XL Bully named Nova that had escaped its backyard. The dog's owner disputed that the dog was aggressive and questioned why deadly force was used; the sheriff's department said it was responding to a report of two aggressive dogs that had trapped a resident in his garage.",
+      "source_url": "https://www.southtexasnews.com/rockport_pilot/aransas-county-opens-internal-investigation-into-fatal-shooting-of-dog-by-deputy/article_5d40b3c1-e29f-40f4-aabb-6b600f7b4723.html",
+      "source_name": "SouthTexasNews.com",
+      "additional_sources": [],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": false
+    },
     {
       "incident_date": "2026-12-21",
       "date_precision": "day",
@@ -936,27 +955,6 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "medium",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-09-29",
-      "date_precision": "day",
-      "city": "Newark",
-      "state": "NJ",
-      "agency_name": "Newark Police Department",
-      "circumstance": "dog attack/bite call",
-      "dog_outcome": "injured-survived",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "A Newark Special Police Officer fired at a pit bull that attacked two civilians and then turned on the officer near Fleming Avenue and Christie Street. The dog was struck but survived and fled the area.",
-      "source_url": "https://www.rlsmedia.com/article/newark-special-police-officer-shoots-pit-bull-after-dog-attacks-two-people-turns-officer",
-      "source_name": "RLS Media",
-      "additional_sources": [
-        "https://www.rlsmedia.com/node/64328"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "high",
       "reviewed": true
     }
   ]
