@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-26T13:41:12Z",
-  "total_incidents": 97,
+  "generated_at": "2026-12-27T13:55:55Z",
+  "total_incidents": 98,
   "reviewed_count": 95,
-  "total_sources": 294,
+  "total_sources": 295,
   "date_range": {
     "earliest": "2026-01-05",
-    "latest": "2026-12-23"
+    "latest": "2026-12-24"
   },
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 96,
+    "current_year_to_date": 97,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 360
+    "as_of_day_of_year": 361
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 96
+      "count": 97
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 63
+      "count": 64
     },
     {
       "label": "injured-survived",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 48
+      "count": 49
     },
     {
       "label": "unrelated call response",
@@ -87,7 +87,7 @@
   "agency_type_breakdown": [
     {
       "label": "municipal PD",
-      "count": 66
+      "count": 67
     },
     {
       "label": "county SO",
@@ -153,6 +153,11 @@
       "count": 4
     },
     {
+      "state": "GA",
+      "name": "Georgia",
+      "count": 3
+    },
+    {
       "state": "OH",
       "name": "Ohio",
       "count": 3
@@ -170,11 +175,6 @@
     {
       "state": "WA",
       "name": "Washington",
-      "count": 2
-    },
-    {
-      "state": "GA",
-      "name": "Georgia",
       "count": 2
     },
     {
@@ -255,7 +255,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 86,
+    "media": 87,
     "official": 5,
     "both": 6
   },
@@ -292,6 +292,25 @@
     }
   ],
   "recent_incidents": [
+    {
+      "incident_date": "2026-12-24",
+      "date_precision": "day",
+      "city": "Brookhaven",
+      "state": "GA",
+      "agency_name": "Brookhaven Police Department",
+      "circumstance": "dog attack/bite call",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "unknown",
+      "summary": "Three dogs being walked together began fighting on Christmas Eve in Brookhaven; the dogs attacked two women. A responding officer fired at two of the dogs after they charged at him, killing one; a third dog fled the scene.",
+      "source_url": "https://hoodline.com/2026/12/brookhaven-officer-shoots-kills-dog-after-christmas-eve-attack-injures-two-women/",
+      "source_name": "Hoodline",
+      "additional_sources": [],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": false
+    },
     {
       "incident_date": "2026-12-23",
       "date_precision": "day",
@@ -934,27 +953,6 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "high",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-10-01",
-      "date_precision": "month",
-      "city": "Muncie",
-      "state": "IN",
-      "agency_name": "Muncie Police Department",
-      "circumstance": "warrant service",
-      "dog_outcome": "injured-survived",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "unknown",
-      "summary": "A Muncie police officer fired approximately five rounds at a one-year-old dog named Memphis during a child support warrant service, striking the dog in both rear legs; one leg requires amputation. The officer deactivated his body camera before the shooting and reactivated it afterward, and his account that the dog was charging toward him is disputed by the location of the injuries.",
-      "source_url": "https://www.hoosierenquirer.com/post/shocking-cover-up-muncie-cop-switches-bodycam-off-then-blasts-1-year-old-dog-five-times-both-rea",
-      "source_name": "Hoosier Enquirer",
-      "additional_sources": [
-        "https://www.hoosierenquirer.com/post/hoosier-enquirer-asks-mayor-ridenour-for-independent-review-after-muncie-officer-turns-off-body-came"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "medium",
       "reviewed": true
     }
   ]
