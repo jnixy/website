@@ -31,9 +31,12 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
 import requests
+
+from feed_llm import get_client, label_batch
 import xml.etree.ElementTree as ET
 from xml.dom import minidom
 
@@ -50,7 +53,62 @@ CONTACT_EMAIL = 'jnix@unomaha.edu'  # OpenAlex/Crossref polite-pool identity
 # on-page feed and keeps a longer rolling history so a single quiet/failed
 # fetch never blanks the page (see MAX_JSON_ITEMS below).
 MAX_RSS_ITEMS = 30
-MAX_JSON_ITEMS = 100
+MAX_JSON_ITEMS = 1000
+WINDOW_DAYS = 180  # wide searches run in slices this long, to stay under per-query caps
+
+# Papers Claude judged off-topic (DOI or URL -> title). Delete an entry to have
+# the paper reconsidered; add one to keep a paper off the page.
+EXCLUDED_FILE = 'datasets/police-research-excluded.json'
+LABEL_BATCH = 12
+
+TOPICS = [
+    'Deadly force',
+    'Use of force',
+    'Race & disparities',
+    'Health effects',
+    'Body-worn cameras',
+    'Accountability & misconduct',
+    'Public opinion',
+    'Training & de-escalation',
+    'Pursuits',
+    'Officer safety',
+]
+
+LABEL_SYSTEM = """You sort academic papers for a public tracker of research on police shootings and use of force, run by a criminologist. You see each paper's journal, title and abstract.
+
+on_topic = true when police use of force, police violence or killings, police misconduct and accountability, body-worn cameras, pursuits, or violence against police is a main subject of the paper. The country does not matter.
+on_topic = false when policing is incidental: police records used only as a data source, general crime or victimization, media portrayals, general trust in police, or methods papers that merely use a policing example.
+
+topics: the one to three labels that best describe the paper, most central first.
+- Deadly force: police shootings, killings by police, or decisions to use lethal force
+- Use of force: force in general, including less-lethal weapons
+- Race & disparities: racial, ethnic or neighborhood differences are a main question
+- Health effects: health or well-being consequences of police violence or contact
+- Body-worn cameras
+- Accountability & misconduct: complaints, discipline, oversight, lawsuits, whistleblowing, legislation
+- Public opinion: surveys or experiments on how the public views police conduct
+- Training & de-escalation
+- Pursuits
+- Officer safety: assaults on or killings of officers"""
+
+LABEL_PROPS = {
+    'on_topic': {'type': 'boolean'},
+    'topics': {'type': 'array', 'items': {'type': 'string', 'enum': TOPICS}},
+}
+
+# Sources render some titles differently; show one spelling per journal.
+JOURNAL_DISPLAY = {
+    'policing an international journal': 'Policing: An International Journal',
+    'policing a journal of policy & practice': 'Policing: A Journal of Policy and Practice',
+    'policing & society': 'Policing and Society',
+    'plos one': 'PLOS ONE',
+    'american journal of public health': 'American Journal of Public Health',
+    'american journal of preventive medicine': 'American Journal of Preventive Medicine',
+    'american journal of epidemiology': 'American Journal of Epidemiology',
+    'annals of internal medicine': 'Annals of Internal Medicine',
+    'social science & medicine': 'Social Science & Medicine',
+    'injury prevention': 'Injury Prevention',
+}
 
 SEARCH_QUERIES = [
     'police shooting',
@@ -278,7 +336,7 @@ def get_with_retry(url, params=None, headers=None, max_attempts=4):
             time.sleep(wait)
 
 
-def fetch_openalex(query, days_back=DAYS_BACK):
+def fetch_openalex(query, days_back=DAYS_BACK, days_ago=0):
     """
     Fetch articles from OpenAlex (free key via OPENALEX_API_KEY; see params below).
     Docs: https://docs.openalex.org
@@ -290,7 +348,7 @@ def fetch_openalex(query, days_back=DAYS_BACK):
     url = 'https://api.openalex.org/works'
 
     from_date = (datetime.now() - timedelta(days=days_back)).strftime('%Y-%m-%d')
-    to_date = datetime.now().strftime('%Y-%m-%d')
+    to_date = (datetime.now() - timedelta(days=days_ago)).strftime('%Y-%m-%d')
 
     filters = ','.join([
         f'from_publication_date:{from_date}',
@@ -330,7 +388,7 @@ def fetch_openalex(query, days_back=DAYS_BACK):
     return results
 
 
-def fetch_pubmed(query, days_back=DAYS_BACK):
+def fetch_pubmed(query, days_back=DAYS_BACK, days_ago=0):
     """
     Fetch articles from PubMed (free, no key required for basic searches).
     Good for public health and medical journals.
@@ -343,7 +401,7 @@ def fetch_pubmed(query, days_back=DAYS_BACK):
     search_url = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi'
 
     from_date = (datetime.now() - timedelta(days=days_back)).strftime('%Y/%m/%d')
-    to_date = datetime.now().strftime('%Y/%m/%d')
+    to_date = (datetime.now() - timedelta(days=days_ago)).strftime('%Y/%m/%d')
 
     search_params = {
         'db': 'pubmed',
@@ -622,6 +680,10 @@ def is_relevant_article(title, abstract):
     return True
 
 
+def display_journal(name):
+    return JOURNAL_DISPLAY.get(normalize_journal_name(name), name)
+
+
 def is_whitelisted_journal(source_name):
     """Check if article is from a whitelisted journal (normalized matching)."""
     return normalize_journal_name(source_name) in WHITELISTED_JOURNALS
@@ -812,7 +874,7 @@ def create_rss_feed(stories):
         if story.get('journal'):
             desc_parts.append(f"<strong>Journal:</strong> {story['journal']}")
         if story.get('abstract'):
-            desc_parts.append(f"<p>{story['abstract'][:500]}...</p>")
+            desc_parts.append(f"<p>{html.escape(story['abstract'][:500])}...</p>")
 
         item_desc = ET.SubElement(item, 'description')
         item_desc.text = '<br>'.join(desc_parts)
@@ -825,7 +887,7 @@ def create_rss_feed(stories):
             pub_date.text = datetime.now().strftime('%a, %d %b %Y %H:%M:%S +0000')
 
         item_category = ET.SubElement(item, 'category')
-        item_category.text = 'research'
+        item_category.text = (story.get('topics') or ['research'])[0]
 
         item_source = ET.SubElement(item, 'source')
         item_source.text = story.get('journal', 'Academic Journal')
@@ -846,34 +908,68 @@ def prettify_xml(elem):
 def collect_articles(days_back):
     """Run every source against every query and return parsed (uncanonicalized-
     filter) story dicts. Raises on any HTTP/parse failure so main() can fail loud."""
+    windows = [(min(start + WINDOW_DAYS, days_back), start)
+               for start in range(0, days_back, WINDOW_DAYS)]
     all_articles = []
     source_counts = {}
 
-    print("\n=== Searching OpenAlex ===")
-    openalex_raw = 0
-    for i, query in enumerate(SEARCH_QUERIES, 1):
-        print(f"[{i}/{len(SEARCH_QUERIES)}] Query: {query}")
-        items = fetch_openalex(query, days_back)
-        openalex_raw += len(items)
-        print(f"         Found {len(items)} raw results")
-        for item in items:
-            all_articles.append(parse_openalex_article(item))
-        time.sleep(1)  # Be nice to the API
-    source_counts['OpenAlex'] = openalex_raw
-
-    print("\n=== Searching PubMed ===")
-    pubmed_raw = 0
-    for i, query in enumerate(SEARCH_QUERIES, 1):
-        print(f"[{i}/{len(SEARCH_QUERIES)}] Query: {query}")
-        items = fetch_pubmed(query, days_back)
-        pubmed_raw += len(items)
-        print(f"         Found {len(items)} raw results")
-        for item in items:
-            all_articles.append(parse_pubmed_article(item))
-        time.sleep(1)  # Be nice to the API
-    source_counts['PubMed'] = pubmed_raw
+    for name, fetch, parse in [('OpenAlex', fetch_openalex, parse_openalex_article),
+                               ('PubMed', fetch_pubmed, parse_pubmed_article)]:
+        print(f"\n=== Searching {name} ===")
+        source_counts[name] = 0
+        for i, query in enumerate(SEARCH_QUERIES, 1):
+            found = 0
+            for back, ago in windows:
+                items = fetch(query, back, ago)
+                found += len(items)
+                all_articles.extend(parse(item) for item in items)
+                time.sleep(1)  # Be nice to the API
+            print(f"[{i}/{len(SEARCH_QUERIES)}] {query}: {found} raw results")
+            source_counts[name] += found
 
     return all_articles, source_counts
+
+
+def story_key(story):
+    return story.get('doi') or story.get('url', '')
+
+
+def load_excluded():
+    if not os.path.exists(EXCLUDED_FILE):
+        return {}
+    with open(EXCLUDED_FILE, 'r', encoding='utf-8') as f:
+        return json.load(f)
+
+
+def label_stories(stories, excluded):
+    """Ask Claude for topics on every story that has none, moving off-topic
+    papers into `excluded`. Best effort: if Claude is unavailable the papers
+    still publish, unlabeled, and are retried next run."""
+    todo = [s for s in stories if 'topics' not in s]
+    client = get_client() if todo else None
+    if client is None:
+        return stories
+    batches = [todo[i:i + LABEL_BATCH] for i in range(0, len(todo), LABEL_BATCH)]
+
+    def run(batch):
+        return label_batch(client, LABEL_SYSTEM, [
+            f"{s['journal']} | {s['title']}\n{(s.get('abstract') or '(no abstract)')[:1500]}\n"
+            for s in batch], LABEL_PROPS)
+
+    with ThreadPoolExecutor(6) as pool:
+        results = list(pool.map(run, batches))
+    for batch, result in zip(batches, results):
+        for i, story in enumerate(batch):
+            record = (result or {}).get(i)
+            if record is None:
+                continue
+            if record['on_topic']:
+                story['topics'] = list(dict.fromkeys(record['topics']))[:3]
+            else:
+                excluded[story_key(story)] = story['title']
+                print(f"  off-topic: {story['title'][:100]}")
+    print(f"Labeled {sum('topics' in s for s in todo)} of {len(todo)} papers")
+    return [s for s in stories if story_key(s) not in excluded]
 
 
 def main():
@@ -961,7 +1057,16 @@ def main():
 
     # Merge with history so a quiet/failed run never blanks the page
     previous_stories = load_previous_stories(JSON_OUTPUT_FILE)
-    merged_stories = merge_stories(previous_stories, new_stories)
+    # A refetched paper is a new dict, so carry its topics over.
+    known_topics = {story_key(s): s['topics'] for s in previous_stories if 'topics' in s}
+    excluded = load_excluded()
+    merged_stories = [s for s in merge_stories(previous_stories, new_stories)
+                      if story_key(s) not in excluded]
+    for s in merged_stories:
+        s['journal'] = display_journal(s['journal'])
+        if story_key(s) in known_topics:
+            s['topics'] = known_topics[story_key(s)]
+    merged_stories = label_stories(merged_stories, excluded)
 
     print(f"\n{'=' * 70}")
     print(f"Total stories after merge with history: {len(merged_stories)}")
@@ -979,6 +1084,8 @@ def main():
             'generated_at': datetime.now().strftime('%Y-%m-%dT%H:%M:%SZ'),
             'stories': json_stories,
         }, f, indent=2, ensure_ascii=False)
+    with open(EXCLUDED_FILE, 'w', encoding='utf-8') as f:
+        json.dump(excluded, f, indent=1, ensure_ascii=False, sort_keys=True)
     print(f"JSON feed saved to: {JSON_OUTPUT_FILE} ({len(json_stories)} stories)")
 
     rss = create_rss_feed(rss_stories)

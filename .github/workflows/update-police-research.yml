@@ -4,7 +4,13 @@ on:
   schedule:
     # Run weekly on Mondays at 6 AM UTC
     - cron: '0 6 * * 1'
-  workflow_dispatch:  # Allow manual triggering
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: 'Search the last ~3 years instead of 6 months'
+        type: boolean
+        required: false
+        default: false
 
 jobs:
   update-feed:
@@ -29,12 +35,14 @@ jobs:
         # Free key from https://openalex.org/settings/api. Without it, requests
         # share a $0.10/day per-IP budget that runner IPs exhaust (401s).
         OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        # Topic labels (Claude). Without it papers still publish, unlabeled.
+        ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       run: |
-        python scripts/generate_police_shooting_research.py
+        python -u scripts/generate_police_shooting_research.py ${{ inputs.backfill && '--backfill' || '' }}
 
     - name: Commit and push if changes
       run: |
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
         git config --local user.name "github-actions[bot]"
-        git add static/data/police-shooting-research.xml static/data/police-shooting-research.json
+        git add static/data/police-shooting-research.xml static/data/police-shooting-research.json datasets/police-research-excluded.json
         git diff --quiet && git diff --staged --quiet || (git commit -m "Update police shooting research feed [automated]" && git pull --rebase && git push)

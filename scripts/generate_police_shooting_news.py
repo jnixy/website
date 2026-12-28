@@ -1,500 +1,342 @@
 #!/usr/bin/env python3
 """
 Police Shooting News Feed Generator
-Fetches recent news about police shootings and writes both an RSS feed
-(static/data/police-shooting-news.xml) and a JSON sidecar
-(static/data/police-shooting-news.json) consumed by the shared NewsFeed
-front-end component (static/js/news-feed.js).
+
+  1. discover - Google News RSS (GDELT was dropped 2026-12-28: over the previous
+                45 runs, 82% of its queries failed, mostly 429s)
+  2. screen   - Claude reads each new headline: is it about U.S. police shooting
+                a person, and if so what kind of story is it?
+  3. group    - Claude assigns stories about the same shooting a shared `event`
+                id, so the page can show one card per event
+  4. resolve  - swap Google News redirect links for the publisher's URL
+  5. emit     - static/data/police-shooting-news.json (page) and .xml (RSS)
+
+A headline is judged once: rejected ones are remembered in SEEN_FILE. Stories
+already in the JSON without an `event` field are screened like new ones, which
+is how pre-2026-12-28 history was cleaned up.
+
+Fails loudly (exit 1, nothing written) if every news query comes back empty or
+Claude can't be reached, so a broken run turns the Actions job red.
+
+Usage:
+  python scripts/generate_police_shooting_news.py            # last 3 days
+  python scripts/generate_police_shooting_news.py --days 30  # wider catch-up
 """
 
+import argparse
 import json
 import os
+import re
+import sys
 import time
-from datetime import datetime
-
-import requests
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from xml.dom import minidom
 
-# Configuration
+from feed_llm import get_client, label_batch
+from generate_dog_shooting_tracker import _blocked, _non_us, fetch_google_news, resolve_url
+
 RSS_OUTPUT_FILE = 'static/data/police-shooting-news.xml'
 JSON_OUTPUT_FILE = 'static/data/police-shooting-news.json'
-DAYS_BACK = 30
+SEEN_FILE = 'datasets/police-news-rejected.json'  # not data/, which Hugo parses
 
-# The RSS feed is a short "what's new" subscription; the JSON file backs the
-# on-page feed and keeps a longer rolling history so a single quiet/failed
-# fetch never blanks the page (see MAX_JSON_ITEMS below).
+DAYS_BACK = 3
 MAX_RSS_ITEMS = 50
-MAX_JSON_ITEMS = 200
+MAX_JSON_ITEMS = 500
+SCREEN_BATCH = 40
+GROUP_BATCH = 50
+GROUP_WINDOW_DAYS = 90   # how far back an existing event can pick up new stories
+MAX_KNOWN_EVENTS = 150
+WORKERS = 6
 
-# Simplified search queries - NewsAPI has query length limits
-# Includes both local/state and federal law enforcement
+# Quoted phrases must appear verbatim. Google returns at most 100 per query.
 SEARCH_QUERIES = [
-    'police shooting',
-    'officer-involved shooting',
-    'police shot killed',
-    'officer shot suspect',
-    'federal agent shooting',      # federal law enforcement
-    'ICE agent shot',               # Immigration and Customs Enforcement
-    'Border Patrol shooting',       # Customs and Border Protection
+    '"police shooting"',
+    '"officer-involved shooting"',
+    '"deputy-involved shooting"',
+    '"shot by police"',
+    '"shot by officer"',
+    '"shot by deputy"',
+    '"killed by police"',
+    '"police shoot" man',
+    '"officer shoots"',
+    '"officers shoot"',
+    '"deputy shoots"',
+    '"deputies shoot"',
+    '"trooper shoots"',
+    '"officer who shot"',
+    '"fatally shot" police officer suspect',
+    '"police shooting" lawsuit OR settlement',
+    '"police shooting" charged OR indicted OR trial',
+    '"police shooting" bodycam OR "body camera"',
+    '"deadly force" police',
+    '"shot by ICE"',
+    '"ICE agent" shoots OR shot',
+    '"federal agents" shooting man',
+    '"Border Patrol" agent shoots OR shot',
 ]
 
-# Categories for classification
-CATEGORIES = {
-    'incident': ['shooting', 'killed', 'fatal', 'death', 'shot', 'fired'],
-    'investigation': ['investigation', 'probe', 'review', 'inquiry', 'examining', 'district attorney'],
-    'accountability': ['reform', 'policy', 'training', 'accountability', 'discipline', 'fired', 'terminated'],
-    'legal': ['lawsuit', 'charges', 'trial', 'court', 'verdict', 'indictment', 'arrested', 'charged'],
-    'research': ['study', 'research', 'data', 'analysis', 'report', 'findings']
+CATEGORIES = ['incident', 'investigation', 'accountability', 'legal', 'research']
+
+SCREEN_SYSTEM = """You screen news headlines for a public tracker of police shootings in the United States, run by a criminologist. You see only the outlet and headline.
+
+keep = true when the story is about a U.S. law enforcement officer (local, state, federal, including ICE and Border Patrol) shooting or shooting at a person, or about the aftermath of such a shooting: investigation, video release, protest, discipline, charges, lawsuit, settlement, policy, or data and research on police shootings. A shootout in which officers were hurt or killed counts only if the headline also indicates police shot someone.
+
+keep = false for:
+- an officer being shot or killed with no sign that police shot anyone
+- shootings by civilians that police are merely investigating or responding to
+- officers shooting themselves or one another, accidental discharges
+- animals being shot
+- events outside the U.S.
+- a "shot" that is not gunfire (Tasers, photos, sports), entertainment, and training exercises
+"Police shooting" as a phrase normally means police did the shooting; accept it unless the headline shows otherwise.
+
+category (always pick one; it is ignored when keep is false):
+- incident: the shooting itself, first reports, identification of those involved
+- investigation: findings, video or report releases, outside-agency reviews, autopsies
+- legal: criminal charges against anyone involved, prosecutors' charging decisions, trials, lawsuits, settlements
+- accountability: firing, discipline, policy or training changes, protests, vigils, community and political response
+- research: studies, statistics, or data journalism on police shootings"""
+
+SCREEN_PROPS = {
+    'keep': {'type': 'boolean'},
+    'category': {'type': 'string', 'enum': CATEGORIES},
 }
 
+GROUP_SYSTEM = """You group news stories about U.S. police shootings by the shooting they concern. You see date, outlet and headline, plus a list of events already on file.
 
-def fix_mojibake(text):
-    """
-    Repair text that was UTF-8 but got mis-decoded as Latin-1 upstream
-    (shows up as sequences like 'â€™' for a right single quote). Falls back
-    to the original text if it isn't actually mojibake.
-    """
-    if not text:
-        return text
-    try:
-        return text.encode('latin1').decode('utf-8')
-    except (UnicodeDecodeError, UnicodeEncodeError):
-        return text
+For each story return `event`:
+- the exact id of an event on file, if the story is clearly about that same shooting (follow-ups such as lawsuits, charges and video releases belong to the original shooting);
+- otherwise a new id such as "austin-tx-ice-delivery-driver" (lowercase words joined by hyphens: city, state if known, then a distinguishing detail). Use the same new id for every story in this list about that shooting;
+- "" if the story covers no single shooting (trends, studies, general policy).
+
+Outlet names can hint at location. Two shootings in the same city are different events unless names, dates or details match. When unsure, give the story its own new id: a missed match is better than merging two different shootings."""
+
+GROUP_PROPS = {'event': {'type': 'string'}}
 
 
-def parse_gdelt_date(gdelt_date):
-    """Convert GDELT date format (YYYYMMDDTHHMMSSZ) to ISO format (YYYY-MM-DDTHH:MM:SSZ)"""
-    try:
-        dt = datetime.strptime(gdelt_date, '%Y%m%dT%H%M%SZ')
-        return dt.strftime('%Y-%m-%dT%H:%M:%SZ')
-    except Exception:
-        return datetime.now().strftime('%Y-%m-%dT%H:%M:%SZ')
+def utcnow():
+    return datetime.now(timezone.utc)
 
 
-def fetch_gdelt(query, days_back=DAYS_BACK):
-    """
-    Fetch news from GDELT DOC 2.0 API — free, no API key, no server restrictions.
-    Returns articles normalized to this script's canonical story shape:
-    title, url, description, date, source (flat string).
-    """
-    url = 'https://api.gdeltproject.org/api/v2/doc/doc'
-
-    params = {
-        'query': f'{query} sourcecountry:US',
-        'mode': 'artlist',
-        'maxrecords': 250,
-        'format': 'json',
-        'timespan': f'{days_back}d',
-    }
-
-    try:
-        response = requests.get(url, params=params, timeout=30)
-        response.raise_for_status()
-        raw_articles = response.json().get('articles', [])
-        return [
-            {
-                'title': fix_mojibake(a.get('title', '')),
-                'url': a.get('url', ''),
-                # GDELT's artlist mode doesn't return a description/summary field.
-                'description': '',
-                'date': parse_gdelt_date(a.get('seendate', '')),
-                'source': a.get('domain', 'News Source'),
-            }
-            for a in raw_articles
-        ]
-    except Exception as e:
-        print(f"Error fetching from GDELT: {e}")
-        return []
+def clean_title(title, source=''):
+    """Undo GDELT's spaced-out punctuation in older rows and drop the
+    ' - Outlet' suffix Google News appends."""
+    t = ' '.join((title or '').split())
+    if source and t.lower().endswith(' - ' + source.lower()):
+        t = t[:-len(source) - 3]
+    t = re.sub(r'(\d) \. (\d)', r'\1.\2', t)
+    t = re.sub(r'\bU \. S \.', 'U.S.', t)
+    t = re.sub(r' ([,;:?!.])(?=\s|$)', r'\1', t)
+    t = re.sub(r'(?<=[a-z0-9]) - (?=[a-z])', '-', t)
+    t = re.sub(r'\b(Off|I|Charlotte|Denver) - (?=\w)', r'\1-', t)
+    return t.strip()
 
 
-def is_relevant_story(title, description):
-    """
-    Filter to identify stories about police shooting civilians (not investigating shootings)
-    Returns True if story appears to be about police shooting someone
-    """
-    if not title:
-        return False
-
-    text = (title + ' ' + (description or '')).lower()
-
-    # Comprehensive positive indicators
-    # Includes local/state AND federal law enforcement
-    # Includes both passive ("shot by") and active ("shoots") voice
-    positive_indicators = [
-        'police shot',
-        'officer shot',
-        'police shooting',
-        'officer-involved shooting',
-        'police opened fire',
-        'officer opened fire',
-        'police killed',
-        'officer killed',
-        'shot by police',
-        'shot by officer',
-        'police fatally shot',
-        'officer fatally shot',
-        'deputy shot',
-        'deputy killed',
-        'deputies shot',
-        'deputies killed',
-        'trooper shot',
-        'trooper killed',
-        'state trooper shot',
-        'shooting by police',
-        'shooting by officer',
-        'police fire',  # as in "police fire at"
-        'officers fire',
-        'deputy fatally shot',
-        'trooper fatally shot',
-        'police shoots',           # Active voice
-        'officer shoots',          # Active voice
-        'deputy shoots',           # Active voice
-        'trooper shoots',          # Active voice
-        # Federal law enforcement
-        'agent shot',
-        'agent killed',
-        'agent fatally shot',
-        'federal agent shot',
-        'ice agent shot',              # Immigration and Customs Enforcement
-        'ice agent killed',
-        'ice agent shoots',            # Active voice
-        'ice agent fatally shot',
-        'ice officer shot',            # ICE uses "officer" too
-        'ice officer killed',
-        'ice officer shoots',          # Active voice
-        'ice officer fatally shot',
-        'ice officer fatally shoots',  # Active voice
-        'fbi agent shot',
-        'fbi agent shoots',
-        'dea agent shot',
-        'dea agent shoots',
-        'atf agent shot',
-        'atf agent shoots',
-        'border patrol shot',
-        'border patrol agent shot',
-        'border patrol shoots',
-        'marshal shot',
-        'marshal shoots',
-        'shot by agent',
-        'shot by federal',
-        'shot by ice',
-        'killed by ice',
-        'killed by agent',
-        'killed by federal',
-        'agent shoots',                # Active voice
-        'agent kills',                 # Active voice
-        'federal agent shoots',
-        'federal agent kills',
-    ]
-
-    has_positive = any(phrase in text for phrase in positive_indicators)
-    if not has_positive:
-        return False
-
-    # Exclude if officer is the victim
-    # Includes local/state AND federal law enforcement as victims
-    # IMPORTANT: These must be specific enough to not catch cases where officer/agent is the SHOOTER
-    officer_victim_phrases = [
-        'officer was shot',
-        'officer shot and killed by',    # "by" indicates officer is victim
-        'deputy was shot',
-        'deputy shot and killed by',
-        'trooper was shot',
-        'trooper shot and killed by',
-        'officer killed in ambush',
-        'officer killed in attack',
-        'deputy killed in ambush',
-        'deputy killed in attack',
-        'trooper killed in ambush',
-        'trooper killed in attack',
-        'shot and killed officer',       # officer is object (victim)
-        'shot and killed deputy',
-        'shot and killed trooper',
-        'gunman killed officer',
-        'shooter killed officer',
-        'suspect killed officer',
-        'killed the officer',
-        'killed the deputy',
-        'officer died from',             # "from" indicates victim
-        'deputy died from',
-        'officer dies after being',      # "after being" indicates victim
-        'deputy dies after being',
-        # Federal law enforcement as victims
-        'agent was shot',
-        'agent shot and killed by',      # "by" indicates agent is victim
-        'agent killed in ambush',
-        'agent killed in attack',
-        'shot and killed agent',         # agent is object (victim)
-        'ice agent was shot',
-        'ice agent was killed',
-        'fbi agent was shot',
-        'fbi agent was killed',
-        'dea agent was shot',
-        'dea agent was killed',
-        'atf agent was shot',
-        'atf agent was killed',
-        'border patrol agent was shot',
-        'border patrol agent was killed',
-        'marshal was shot',
-        'marshal was killed',
-        'agent died from',
-        'agent dies after being',
-        'suspect killed agent',
-        'gunman killed agent',
-        'shooter killed agent',
-    ]
-
-    if any(phrase in text for phrase in officer_victim_phrases):
-        return False
-
-    # Only exclude if it's CLEARLY just about investigating, not the incident itself
-    investigation_only = [
-        'police are investigating a shooting that',
-        'investigating a shooting at',
-        'arrived at scene of shooting',
-        'officers responded to reports of a shooting',
-    ]
-
-    has_investigation_phrase = any(phrase in text for phrase in investigation_only)
-    if has_investigation_phrase:
-        incident_details = ['killed', 'fatal', 'death', 'died', 'wounded', 'injured', 'opened fire']
-        if not any(detail in text for detail in incident_details):
-            return False
-
-    # Exclude international stories (check for specific location mentions)
-    international_locations = [
-        'london police', 'met police', 'uk police',
-        'toronto police', 'rcmp', 'canadian police',
-        'australian police', 'sydney police',
-        'new zealand police',
-        'in london', 'in toronto', 'in sydney', 'in melbourne',
-        'in canada', 'in australia', 'in uk',
-    ]
-
-    if any(location in text for location in international_locations):
-        return False
-
-    # Additional quality filters
-    if len(title) < 20:
-        return False
-
-    # Exclude if title is mostly capitalized (often wire service duplicates)
-    if title.isupper():
-        return False
-
-    return True
+def title_key(title):
+    return re.sub(r'[^a-z0-9]+', ' ', (title or '').lower()).strip()
 
 
-def categorize_article(title, description):
-    """Categorize article based on content"""
-    text = (title + ' ' + (description or '')).lower()
-
-    scores = {}
-    for category, keywords in CATEGORIES.items():
-        scores[category] = sum(1 for keyword in keywords if keyword in text)
-
-    # Return category with highest score, or 'incident' if no matches
-    max_category = max(scores, key=scores.get)
-    return max_category if scores[max_category] > 0 else 'incident'
+def load_json(path, default):
+    if not os.path.exists(path):
+        return default
+    with open(path, 'r', encoding='utf-8') as f:
+        return json.load(f)
 
 
-def normalize_title(title):
-    """Normalize titles for deduplication across outlets"""
-    if not title:
-        return ''
-    return (
-        fix_mojibake(title)
-        .lower()
-        .replace(':', '')
-        .replace(';', '')
-        .replace('"', '')
-        .replace("'", '')
-        .strip()
-    )
+def discover(days):
+    """Run every query; return unique candidate stories, keyed by title."""
+    found = {}
+    raw = 0
+    for query in SEARCH_QUERIES:
+        articles = fetch_google_news(query, days)
+        raw += len(articles)
+        print(f'  {len(articles):4d}  {query}')
+        for a in articles:
+            title = clean_title(a['title'], a['source'])
+            key = title_key(title)
+            if len(title) < 20 or key in found:
+                continue
+            found[key] = {**a, 'title': title}
+        time.sleep(1)
+    if raw == 0:
+        print('ERROR: every Google News query returned nothing; treating as an outage.')
+        sys.exit(1)
+    return found
 
 
-def load_previous_stories(json_path):
-    """
-    Load stories written by a previous run so a quiet/failed fetch never
-    wipes the page — new results are merged on top of this history rather
-    than replacing it outright.
-    """
-    if not os.path.exists(json_path):
-        return []
-    try:
-        with open(json_path, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-        return data.get('stories', [])
-    except Exception as e:
-        print(f"Warning: could not read previous {json_path} ({e}); starting fresh")
-        return []
+def chunks(items, size):
+    return [items[i:i + size] for i in range(0, len(items), size)]
 
 
-def merge_stories(previous, new_stories):
-    """Combine previous and newly-fetched stories, deduplicated by URL
-    (falling back to normalized title), newest first."""
-    seen_urls = set()
-    seen_titles = set()
-    merged = []
+def screen(client, stories):
+    """Split stories into (kept, rejected, unjudged). Sets `category` on kept."""
+    batches = chunks(stories, SCREEN_BATCH)
 
-    for story in list(new_stories) + list(previous):
-        url = story.get('url', '')
-        norm_title = normalize_title(story.get('title', ''))
-        if url and url in seen_urls:
-            continue
-        if norm_title and norm_title in seen_titles:
-            continue
-        if url:
-            seen_urls.add(url)
-        if norm_title:
-            seen_titles.add(norm_title)
-        merged.append(story)
+    def run(batch):
+        return label_batch(client, SCREEN_SYSTEM,
+                           [f"{s['source']}: {s['title']}" for s in batch], SCREEN_PROPS)
 
-    merged.sort(key=lambda s: s.get('date', ''), reverse=True)
-    return merged
+    with ThreadPoolExecutor(WORKERS) as pool:
+        results = list(pool.map(run, batches))
+    if batches and all(r is None for r in results):
+        print('ERROR: Claude could not screen any headlines. Aborting without writing.')
+        sys.exit(1)
+
+    kept, rejected, unjudged = [], [], []
+    for batch, result in zip(batches, results):
+        for i, story in enumerate(batch):
+            record = (result or {}).get(i)
+            if record is None:
+                unjudged.append(story)
+            elif record['keep']:
+                story['category'] = record['category']
+                kept.append(story)
+            else:
+                rejected.append(story)
+    return kept, rejected, unjudged
+
+
+def slug(text):
+    return re.sub(r'[^a-z0-9]+', '-', (text or '').lower()).strip('-')[:80]
+
+
+def assign_events(client, new_stories, existing):
+    """Set `event` on each story, oldest first so follow-ups see the original.
+    Stories in a failed batch get no `event`, so the next run retries them."""
+    cutoff = (utcnow() - timedelta(days=GROUP_WINDOW_DAYS)).strftime('%Y-%m-%d')
+    known = {}  # event id -> sample "date headline"
+    for s in sorted(existing, key=lambda s: s['date']):
+        if s.get('event') and s['date'] >= cutoff:
+            known.pop(s['event'], None)  # re-insert so the most recent sort last
+            known[s['event']] = f"{s['date'][:10]} {s['title']}"
+
+    for batch in chunks(sorted(new_stories, key=lambda s: s['date']), GROUP_BATCH):
+        recent = list(known.items())[-MAX_KNOWN_EVENTS:]
+        system = GROUP_SYSTEM + '\n\nEvents on file:\n' + (
+            '\n'.join(f'{k} | {v}' for k, v in recent) or '(none)')
+        lines = [f"{s['date'][:10]} | {s['source']} | {s['title']}" for s in batch]
+        result = label_batch(client, system, lines, GROUP_PROPS)
+        for i, story in enumerate(batch):
+            record = (result or {}).get(i)
+            if record is None:
+                continue
+            story['event'] = slug(record['event'])
+            if story['event']:
+                known.pop(story['event'], None)
+                known[story['event']] = f"{story['date'][:10]} {story['title']}"
+
+
+def resolve_links(stories):
+    """Replace Google redirect links with publisher URLs. A link that can't be
+    decoded is left alone: it still takes the reader to the article."""
+    with ThreadPoolExecutor(4) as pool:
+        ok = sum(pool.map(resolve_url, stories))
+    print(f'Resolved {ok}/{len(stories)} links to the publisher')
+
+
+def public_story(s):
+    """Only the fields the page and RSS need."""
+    out = {k: s[k] for k in ('title', 'url', 'date', 'source', 'category')}
+    if 'event' in s:
+        out['event'] = s['event']
+    return out
 
 
 def create_rss_feed(stories):
-    """Create RSS 2.0 feed from a list of story dicts"""
+    """One item per event and category -- the earliest story, so an item never
+    changes identity as more outlets pick the event up."""
+    first = {}
+    for s in sorted(stories, key=lambda s: s['date']):
+        key = (s['event'], s['category']) if s.get('event') else s['url']
+        first.setdefault(key, s)
+    items = sorted(first.values(), key=lambda s: s['date'], reverse=True)[:MAX_RSS_ITEMS]
 
     rss = ET.Element('rss', version='2.0')
-    rss.set('xmlns:atom', 'http://www.w3.org/2005/Atom')
-
     channel = ET.SubElement(rss, 'channel')
-
-    title = ET.SubElement(channel, 'title')
-    title.text = 'U.S. Police Shooting News Tracker'
-
-    link = ET.SubElement(channel, 'link')
-    link.text = 'https://jnix.netlify.app/police-shooting-news/'
-
-    description = ET.SubElement(channel, 'description')
-    description.text = 'Automated news aggregation tracking police-involved shootings in the United States'
-
-    language = ET.SubElement(channel, 'language')
-    language.text = 'en-us'
-
-    last_build = ET.SubElement(channel, 'lastBuildDate')
-    last_build.text = datetime.now().strftime('%a, %d %b %Y %H:%M:%S +0000')
-
-    for story in stories:
+    for tag, text in [
+        ('title', 'U.S. Police Shooting News Tracker'),
+        ('link', 'https://jnix.netlify.app/police-shooting-news/'),
+        ('description', 'News coverage of police shootings in the United States'),
+        ('language', 'en-us'),
+        ('lastBuildDate', utcnow().strftime('%a, %d %b %Y %H:%M:%S +0000')),
+    ]:
+        ET.SubElement(channel, tag).text = text
+    for s in items:
         item = ET.SubElement(channel, 'item')
-
-        item_title = ET.SubElement(item, 'title')
-        item_title.text = story['title']
-
-        item_link = ET.SubElement(item, 'link')
-        item_link.text = story['url']
-
-        item_desc = ET.SubElement(item, 'description')
-        item_desc.text = story.get('description', '')
-
-        pub_date = ET.SubElement(item, 'pubDate')
-        try:
-            dt = datetime.strptime(story['date'], '%Y-%m-%dT%H:%M:%SZ')
-            pub_date.text = dt.strftime('%a, %d %b %Y %H:%M:%S +0000')
-        except Exception:
-            pub_date.text = datetime.now().strftime('%a, %d %b %Y %H:%M:%S +0000')
-
-        item_category = ET.SubElement(item, 'category')
-        item_category.text = story.get('category', 'incident')
-
-        item_source = ET.SubElement(item, 'source')
-        item_source.text = story.get('source', 'News Source')
-
-    return rss
-
-
-def prettify_xml(elem):
-    """Return a pretty-printed XML string"""
-    rough_string = ET.tostring(elem, encoding='unicode')
-    reparsed = minidom.parseString(rough_string)
-    return reparsed.toprettyxml(indent='  ')
+        ET.SubElement(item, 'title').text = s['title']
+        ET.SubElement(item, 'link').text = s['url']
+        ET.SubElement(item, 'guid', isPermaLink='false').text = s['url']
+        ET.SubElement(item, 'description').text = f"{s['source']} ({s['category']})"
+        date = datetime.strptime(s['date'], '%Y-%m-%dT%H:%M:%SZ')
+        ET.SubElement(item, 'pubDate').text = date.strftime('%a, %d %b %Y %H:%M:%S +0000')
+        ET.SubElement(item, 'category').text = s['category']
+    return minidom.parseString(ET.tostring(rss, encoding='unicode')).toprettyxml(indent='  ')
 
 
 def main():
-    """Main execution function"""
-    print("Fetching police shooting news...")
-    print("=" * 60)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--days', type=int, default=DAYS_BACK)
+    args = parser.parse_args()
 
-    all_articles = []
+    client = get_client()
+    if client is None:
+        sys.exit(1)
 
-    for query in SEARCH_QUERIES:
-        print(f"\nSearching for: {query}")
-        articles = fetch_gdelt(query)
-        print(f"  Raw results: {len(articles)} articles")
-        all_articles.extend(articles)
+    previous = load_json(JSON_OUTPUT_FILE, {}).get('stories', [])
+    for s in previous:
+        s['title'] = clean_title(s['title'])
+    done = [s for s in previous if 'event' in s]
+    # Legacy or retry stories: judge them again alongside the new ones.
+    pending = [s for s in previous if 'event' not in s]
 
-    print(f"\n{'=' * 60}")
-    print(f"Total articles before filtering: {len(all_articles)}")
+    rejected_before = load_json(SEEN_FILE, {})  # title key -> date rejected
 
-    # Apply relevance filtering
-    filtered_articles = [
-        article for article in all_articles
-        if is_relevant_story(article.get('title', ''), article.get('description', ''))
-    ]
+    print(f'Searching Google News, last {args.days} days')
+    found = discover(args.days)
+    known = {title_key(s['title']) for s in previous} | set(rejected_before)
+    fresh = [s for k, s in found.items()
+             if k not in known and (s['needs_decode'] or not (_blocked(s['url']) or _non_us(s['url'])))]
+    print(f'{len(found)} unique headlines, {len(fresh)} new, {len(pending)} older ones to re-check')
 
-    print(f"Articles after relevance filtering: {len(filtered_articles)}")
+    kept, rejected, unjudged = screen(client, fresh + pending)
+    print(f'Kept {len(kept)}, rejected {len(rejected)}, not judged {len(unjudged)}')
+    for s in rejected[:25]:
+        print(f"  - {s['title'][:110]}")
 
-    # Categorize and dedupe within this run
-    new_stories = []
-    seen_titles = set()
-    for article in filtered_articles:
-        norm_title = normalize_title(article.get('title'))
-        if not norm_title or norm_title in seen_titles:
-            continue
-        seen_titles.add(norm_title)
-        article['category'] = categorize_article(article['title'], article.get('description', ''))
-        new_stories.append(article)
+    assign_events(client, kept, done)
+    resolve_links([s for s in kept if s.get('needs_decode')])
 
-    print(f"New stories this run: {len(new_stories)}")
+    # Unjudged stories already on the page stay; brand-new ones wait for a retry.
+    stories = done + kept + [s for s in unjudged if 'needs_decode' not in s]
+    merged, urls = [], set()
+    for s in sorted(stories, key=lambda s: s['date'], reverse=True):
+        if s['url'] not in urls:
+            urls.add(s['url'])
+            merged.append(public_story(s))
+    merged = merged[:MAX_JSON_ITEMS]
+    if not merged:
+        print('ERROR: no stories left to publish. Aborting without writing.')
+        sys.exit(1)
 
-    if len(new_stories) == 0:
-        print("\nWARNING: No new articles found this run. This could mean:")
-        print("  - No relevant stories in the past 30 days")
-        print("  - Filtering is too strict")
-        print("  - GDELT returned no results")
-        print("Falling back to previously published stories so the page isn't wiped.")
-
-    # Merge with history so a quiet/failed run never blanks the page
-    previous_stories = load_previous_stories(JSON_OUTPUT_FILE)
-    merged_stories = merge_stories(previous_stories, new_stories)
-
-    print(f"\n{'=' * 60}")
-    print(f"Total stories after merge with history: {len(merged_stories)}")
-
-    if len(merged_stories) == 0:
-        print("\nERROR: No stories available (first run with no fetch results). Nothing to write.")
-        return
-
-    json_stories = merged_stories[:MAX_JSON_ITEMS]
-    rss_stories = merged_stories[:MAX_RSS_ITEMS]
-
-    # Save JSON (backs the on-page NewsFeed component)
-    os.makedirs(os.path.dirname(JSON_OUTPUT_FILE), exist_ok=True)
+    now = utcnow()
     with open(JSON_OUTPUT_FILE, 'w', encoding='utf-8') as f:
-        json.dump({
-            'generated_at': datetime.now().strftime('%Y-%m-%dT%H:%M:%SZ'),
-            'stories': json_stories,
-        }, f, indent=2, ensure_ascii=False)
-    print(f"JSON feed saved to: {JSON_OUTPUT_FILE} ({len(json_stories)} stories)")
-
-    # Save RSS (subscription feed)
-    rss = create_rss_feed(rss_stories)
-    os.makedirs(os.path.dirname(RSS_OUTPUT_FILE), exist_ok=True)
+        json.dump({'generated_at': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'stories': merged},
+                  f, indent=1, ensure_ascii=False)
     with open(RSS_OUTPUT_FILE, 'w', encoding='utf-8') as f:
-        f.write(prettify_xml(rss))
-    print(f"RSS feed saved to: {RSS_OUTPUT_FILE} ({len(rss_stories)} items)")
+        f.write(create_rss_feed(merged))
 
-    print(f"Generated at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+    # Rejections only need to outlive the search window.
+    today = now.strftime('%Y-%m-%d')
+    rejected_before.update({title_key(s['title']): today for s in rejected})
+    oldest = (now - timedelta(days=45)).strftime('%Y-%m-%d')
+    with open(SEEN_FILE, 'w', encoding='utf-8') as f:
+        json.dump({k: v for k, v in sorted(rejected_before.items()) if v >= oldest},
+                  f, indent=0, ensure_ascii=False)
 
-    print(f"\n{'=' * 60}")
-    print("Sample titles from feed (most recent):")
-    for i, story in enumerate(json_stories[:10], 1):
-        print(f"  {i}. [{story.get('date', 'Unknown date')[:10]}] {story['title']}")
-
-    print(f"\n{'=' * 60}")
+    events = {s['event'] for s in merged if s.get('event')}
+    print(f'Published {len(merged)} stories covering {len(events)} events')
 
 
 if __name__ == '__main__':

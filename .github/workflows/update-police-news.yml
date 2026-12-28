@@ -4,7 +4,13 @@ on:
   schedule:
     # Run daily at 6 AM UTC (adjust to your timezone)
     - cron: '0 6 * * *'
-  workflow_dispatch:  # Allow manual triggering
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'How many days back to search'
+        type: number
+        required: false
+        default: 3
 
 jobs:
   update-feed:
@@ -25,12 +31,15 @@ jobs:
         pip install -r requirements.txt
 
     - name: Generate news feed
+      env:
+        ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        DAYS: ${{ inputs.days || 3 }}
       run: |
-        python scripts/generate_police_shooting_news.py
+        python -u scripts/generate_police_shooting_news.py --days "$DAYS"
 
     - name: Commit and push if changes
       run: |
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
         git config --local user.name "github-actions[bot]"
-        git add static/data/police-shooting-news.xml static/data/police-shooting-news.json
+        git add static/data/police-shooting-news.xml static/data/police-shooting-news.json datasets/police-news-rejected.json
         git diff --quiet && git diff --staged --quiet || (git commit -m "Update police shooting news feed [automated]" && git pull --rebase && git push)
