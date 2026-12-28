@@ -1,6 +1,182 @@
 {
- "generated_at": "2026-12-28T18:59:23Z",
+ "generated_at": "2026-12-28T21:57:21Z",
  "stories": [
+  {
+   "title": "Police shoot suspect after 2 stabbed, 3rd assaulted at Taylor gas station",
+   "url": "https://www.cbsnews.com/detroit/video/police-shoot-suspect-2-stabbed-3rd-assaulted-at-taylor-gas-station/",
+   "date": "2026-12-28T21:16:00Z",
+   "source": "CBS News",
+   "category": "incident",
+   "event": "taylor-mi-gas-station-stabbing-police-shooting"
+  },
+  {
+   "title": "Irving police fatally shoot driver who fired at officers after chase, cops say",
+   "url": "https://www.star-telegram.com/news/local/crime/article318763687.html",
+   "date": "2026-12-28T21:01:43Z",
+   "source": "Fort Worth Star-Telegram",
+   "category": "incident",
+   "event": "dallas-tx-irving-chase-officer-shooting"
+  },
+  {
+   "title": "BREAKING: Officer-involved shooting in Belle Isle near the Beachline",
+   "url": "https://www.clickorlando.com/news/local/2026/12/28/breaking-officer-involved-shooting-in-belle-isle-near-the-beachline/",
+   "date": "2026-12-28T20:58:59Z",
+   "source": "WKMG",
+   "category": "incident",
+   "event": "belle-isle-fl-mccoy-road-officer-shooting"
+  },
+  {
+   "title": "Belle Isle police investigate officer involved shooting near McCoy Road",
+   "url": "https://www.fox35orlando.com/news/belle-isle-police-investigate-officer-involved-shooting-near-mccoy-road",
+   "date": "2026-12-28T20:51:49Z",
+   "source": "FOX 35 Orlando",
+   "category": "incident",
+   "event": "belle-isle-fl-mccoy-road-officer-shooting"
+  },
+  {
+   "title": "Laramie County investigates after deputy-involved shooting Christmas morning",
+   "url": "https://www.yourwyominglink.com/news/crime/laramie-county-investigates-after-deputy-involved-shooting-christmas-morning/article_320658c4-4273-40d4-9c7f-e0c15bc92a6d.html",
+   "date": "2026-12-28T20:45:00Z",
+   "source": "Your Wyoming Link",
+   "category": "investigation",
+   "event": "laramie-county-wy-car-chase-deputy-shooting"
+  },
+  {
+   "title": "Belle Isle police investigate officer-involved shooting on McCoy Road",
+   "url": "https://www.wftv.com/news/local/belle-isle-police-investigate-officer-involved-shooting-mccoy-road/BKW3ETIHG5G53JFSMTR7CN3IRA/",
+   "date": "2026-12-28T20:44:06Z",
+   "source": "WFTV",
+   "category": "incident",
+   "event": "belle-isle-fl-mccoy-road-officer-shooting"
+  },
+  {
+   "title": "Officers shoot 15-year-old after teen shoots deputy and K9",
+   "url": "https://www.11alive.com/video/news/crime/officers-shoot-15-year-old-after-teen-shoots-deputy-and-k9/85-23e0d187-1c6f-4efd-bd42-ccc1b4a00a79",
+   "date": "2026-12-28T20:10:00Z",
+   "source": "11Alive.com",
+   "category": "incident",
+   "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
+  {
+   "title": "Woman critically injured after police shooting in Glendale",
+   "url": "https://www.12news.com/video/news/local/arizona/woman-critically-injured-after-police-shooting-in-glendale/75-42d8aeb8-1936-4342-ac62-60199ecf0c06",
+   "date": "2026-12-28T20:04:00Z",
+   "source": "12News",
+   "category": "incident",
+   "event": "glendale-az-armed-woman-family-fight-police-shooting"
+  },
+  {
+   "title": "Katie Timmerman police shooting in Burns, Oregon, explained",
+   "url": "https://www.themarysue.com/utah-woman-stops-at-an-oregon-store-on-her-drive-home-for-christmas-then-a-police-officer-fatally-shoots-her-in-the-parking-lot/",
+   "date": "2026-12-28T20:00:00Z",
+   "source": "The Mary Sue",
+   "category": "investigation",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "Evicted woman wields shotgun and is shot by Jacksonville officer",
+   "url": "https://www.jacksonville.com/videos/news/crime/2026/12/28/evicted-woman-wields-shotgun-and-is-shot-by-jacksonville-officer/93399895007/",
+   "date": "2026-12-28T19:56:09Z",
+   "source": "The Florida Times-Union",
+   "category": "incident",
+   "event": "jacksonville-fl-evergreen-avenue-officer-shooting"
+  },
+  {
+   "title": "Hill Country police shoot man carrying pickaxe during domestic disturbance",
+   "url": "https://www.expressnews.com/hill-country/article/fair-oaks-ranch-police-shot-pickaxe-hill-country-22600146.php",
+   "date": "2026-12-28T19:54:18Z",
+   "source": "San Antonio Express-News",
+   "category": "incident",
+   "event": "fair-oaks-ranch-tx-pickaxe-police-shooting"
+  },
+  {
+   "title": "Police Shooting Kills Teen, Injures Deputy And K9: GA Cops",
+   "url": "https://patch.com/georgia/douglasville/police-shooting-kills-teen-injures-deputy-k9-ga-cops",
+   "date": "2026-12-28T19:38:14Z",
+   "source": "Patch",
+   "category": "incident",
+   "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
+  {
+   "title": "Woman with shotgun is shot by Jacksonville police serving eviction",
+   "url": "https://www.jacksonville.com/story/news/crime/2026/12/28/woman-wielding-shotgun-during-eviction-is-shot-by-jacksonville-officer/93398326007/",
+   "date": "2026-12-28T19:33:19Z",
+   "source": "The Florida Times-Union",
+   "category": "incident",
+   "event": "jacksonville-fl-evergreen-avenue-officer-shooting"
+  },
+  {
+   "title": "Woman with shotgun is shot by Jacksonville police serving eviction notice",
+   "url": "https://www.yahoo.com/news/us/articles/woman-shotgun-shot-jacksonville-police-192949279.html",
+   "date": "2026-12-28T19:29:49Z",
+   "source": "Yahoo",
+   "category": "incident",
+   "event": "jacksonville-fl-evergreen-avenue-officer-shooting"
+  },
+  {
+   "title": "Police release video of deadly officer-involved shooting in South Bend",
+   "url": "https://www.wndu.com/2026/12/28/police-release-video-deadly-officer-involved-shooting-south-bend/",
+   "date": "2026-12-28T19:21:00Z",
+   "source": "WNDU",
+   "category": "investigation",
+   "event": "south-bend-in-east-fox-street-police-shooting"
+  },
+  {
+   "title": "JSO Responds to Officer-Involved Shooting on Evergreen Avenue in Jacksonville",
+   "url": "https://hoodline.com/2026/12/jso-responds-to-officer-involved-shooting-on-evergreen-avenue-in-jacksonville/",
+   "date": "2026-12-28T19:19:22Z",
+   "source": "Hoodline",
+   "category": "incident",
+   "event": "jacksonville-fl-evergreen-avenue-officer-shooting"
+  },
+  {
+   "title": "Officers shoot woman in arm after she points shotgun at them during eviction, JSO says",
+   "url": "https://www.actionnewsjax.com/news/local/jacksonville-police-responding-officer-involved-shooting-evergreen-street/AUSMVOILSBFQFJYDY7SDPR5LDA/",
+   "date": "2026-12-28T19:18:32Z",
+   "source": "Action News Jax",
+   "category": "incident",
+   "event": "jacksonville-fl-evergreen-avenue-officer-shooting"
+  },
+  {
+   "title": "Family of woman shot, killed by Oregon police during Christmas trip say they have ‘virtually no information about what happened’",
+   "url": "https://wgntv.com/news/family-of-woman-shot-killed-by-oregon-police-during-christmas-trip-say-they-have-virtually-no-information-about-what-happened/",
+   "date": "2026-12-28T19:10:44Z",
+   "source": "WGN-TV",
+   "category": "investigation",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "Taylor police shoot suspect accused of double stabbing at gas station",
+   "url": "https://www.thenewsherald.com/2026/12/28/taylor-police-shoot-suspect-after-double-stabbing-at-gas-station/",
+   "date": "2026-12-28T18:55:24Z",
+   "source": "Southgate News Herald",
+   "category": "incident",
+   "event": "taylor-mi-gas-station-stabbing-police-shooting"
+  },
+  {
+   "title": "15-year-old killed in Douglas County shooting; K9 injured",
+   "url": "https://www.fox5atlanta.com/video/fmc-x4ulbi6fuy0ktjw8",
+   "date": "2026-12-28T18:53:20Z",
+   "source": "FOX 5 Atlanta",
+   "category": "incident",
+   "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
+  {
+   "title": "Hines responds to questions about Burns police shooting, clarifies department's involvement",
+   "url": "https://www.triyaknews.com/news/hines-responds-to-questions-about-burns-police-shooting-clarifies-departments-involvement/article_921e4d45-ed13-458f-bc57-63494966142d.html",
+   "date": "2026-12-28T18:42:00Z",
+   "source": "TriYakNews.com",
+   "category": "investigation",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "15-year-old killed by police, deputy injured in shooting near Douglas County schools, GBI says",
+   "url": "https://www.cbsnews.com/atlanta/news/gbi-called-in-after-shooting-involving-a-douglas-county-officer-near-two-schools/",
+   "date": "2026-12-28T18:36:00Z",
+   "source": "CBS News",
+   "category": "incident",
+   "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
   {
    "title": "15-year-old dies in officer-involved shooting near Douglasville high school, GBI says",
    "url": "https://www.wsbtv.com/news/local/gbi-investigating-officer-involved-shooting-near-douglasville-high-school/G322UFNJRFEBDGL4YEDEF2GG7E/",
@@ -8,6 +184,78 @@
    "source": "WSB-TV",
    "category": "incident",
    "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
+  {
+   "title": "Mississippi's Top Prosecutor Cleared Cops in Nearly Every Police Shooting Her Office Reviewed. Now Emmett Till's Cousin Is Coming for Her",
+   "url": "https://atlantablackstar.com/2026/12/28/mississippis-top-prosecutor-cleared-cops-in-nearly-every-police-shooting-her-office-reviewed/",
+   "date": "2026-12-28T18:24:20Z",
+   "source": "Atlanta Black Star",
+   "category": "accountability",
+   "event": ""
+  },
+  {
+   "title": "Family of Logan woman fatally shot by Oregon police officer seeks answers as chief confirms video exists",
+   "url": "https://www.hjnews.com/news/family-of-logan-woman-fatally-shot-by-oregon-police-officer-seeks-answers-as-chief-confirms/article_71685e55-ab94-4268-b80b-5870e7c8693f.html",
+   "date": "2026-12-28T18:17:00Z",
+   "source": "The Herald Journal",
+   "category": "investigation",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "Road blocked in Douglasville officer-involved shooting investigation",
+   "url": "https://www.11alive.com/video/news/road-blocked-in-douglasville-officer-involved-shooting-investigation/85-85c8f25e-7d52-4674-9826-c8f821e661a6",
+   "date": "2026-12-28T18:10:00Z",
+   "source": "11Alive.com",
+   "category": "incident",
+   "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
+  {
+   "title": "Irving Police shoot, kill suspect after traffic stop leads to police chase, officials say",
+   "url": "https://www.wfaa.com/article/news/crime/officers-respond-to-barricaded-suspect-incident-after-police-chase-officials-say/287-9b0da43e-81d4-4ab2-b5a2-a4da7781fb54",
+   "date": "2026-12-28T18:00:18Z",
+   "source": "WFAA",
+   "category": "incident",
+   "event": "dallas-tx-irving-chase-officer-shooting"
+  },
+  {
+   "title": "City of Hines disavows role in Burns Police shooting probe, cites council member tie",
+   "url": "https://elkhornmediagroup.com/city-of-hines-disavows-role-in-burns-police-shooting-probe-cites-council-member-tie/",
+   "date": "2026-12-28T17:54:42Z",
+   "source": "Elkhorn Media Group",
+   "category": "investigation",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "Glendale police shoot armed woman during confrontation",
+   "url": "https://www.newsbreak.com/12-news-524537/5095455784538-glendale-police-shoot-armed-woman-during-confrontation",
+   "date": "2026-12-28T17:54:28Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "incident",
+   "event": "glendale-az-armed-woman-family-fight-police-shooting"
+  },
+  {
+   "title": "Police identify officers involved in deadly shooting in Ellettsville",
+   "url": "https://www.ipm.org/news/2026-12-28/police-identify-officers-involved-in-deadly-shooting-in-ellettsville",
+   "date": "2026-12-28T17:54:00Z",
+   "source": "Indiana Public Media",
+   "category": "incident",
+   "event": "monroe-county-in-burglary-police-shooting"
+  },
+  {
+   "title": "GBI investigating officer-involved shooting near Douglasville high school",
+   "url": "https://www.wsbtv.com/video/local-video/gbi-investigating-officer-involved-shooting-near-douglasville-high-school/6ee5814e-6aa6-4763-88d4-a9f89c99f44d/",
+   "date": "2026-12-28T17:52:53Z",
+   "source": "WSB-TV",
+   "category": "incident",
+   "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
+  {
+   "title": "Woman traveling home for Christmas killed by police officer in mysterious encounter as family outraged",
+   "url": "https://www.foxnews.com/us/woman-traveling-home-christmas-killed-police-officer-mysterious-encounter-family-outraged",
+   "date": "2026-12-28T17:43:23Z",
+   "source": "Fox News",
+   "category": "incident",
+   "event": "burns-or-katie-timmerman-police-shooting"
   },
   {
    "title": "JSO reporting officer-involved shooting in Jacksonville's Urban Core",
@@ -24,6 +272,22 @@
    "source": "News4JAX",
    "category": "investigation",
    "event": "jacksonville-fl-evergreen-avenue-officer-shooting"
+  },
+  {
+   "title": "Jacksonville police responding to officer-involved shooting on Evergreen Street",
+   "url": "https://www.wokv.com/news/local/jacksonville-police-responding-officer-involved-shooting-evergreen-street/AUSMVOILSBFQFJYDY7SDPR5LDA/",
+   "date": "2026-12-28T17:33:58Z",
+   "source": "104.5 WOKV",
+   "category": "incident",
+   "event": "jacksonville-fl-evergreen-avenue-officer-shooting"
+  },
+  {
+   "title": "Taylor police shoot suspect after stabbing at gas station",
+   "url": "https://www.detroitnews.com/story/news/local/wayne-county/2026/12/28/taylor-police-shoot-assault-suspect-gas-station-exxon/93394750007/",
+   "date": "2026-12-28T17:31:00Z",
+   "source": "The Detroit News",
+   "category": "incident",
+   "event": "taylor-mi-gas-station-stabbing-police-shooting"
   },
   {
    "title": "Family of woman shot, killed by police during Christmas trip say they have ‘virtually no information about what happened’",
@@ -74,6 +338,30 @@
    "event": "douglas-county-ga-15-year-old-deputy-shooting"
   },
   {
+   "title": "Texas Bill Would Establish New Factors for Evaluating Police Use of Force",
+   "url": "https://www.officer.com/command-hq/news/55427202/texas-bill-would-establish-new-factors-for-evaluating-police-use-of-force",
+   "date": "2026-12-28T16:22:13Z",
+   "source": "Officer",
+   "category": "accountability",
+   "event": ""
+  },
+  {
+   "title": "Law enforcement investigating shooting involving officer in Douglas Co.",
+   "url": "https://www.11alive.com/video/news/latest-news-ott/law-enforcement-investigating-shooting-involving-officer-in-douglas-co/85-e1c7a47b-878a-4356-a68c-f05932ff592d",
+   "date": "2026-12-28T16:07:00Z",
+   "source": "11Alive.com",
+   "category": "incident",
+   "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
+  {
+   "title": "Glendale Family Fight Call Ends In Police Shooting, Suspect Now In Custody",
+   "url": "https://hoodline.com/2026/12/glendale-family-fight-call-ends-in-police-shooting-suspect-now-in-custody/",
+   "date": "2026-12-28T15:49:38Z",
+   "source": "Hoodline",
+   "category": "incident",
+   "event": "glendale-az-armed-woman-family-fight-police-shooting"
+  },
+  {
    "title": "Suspect dies after officer-involved shooting in South Bend",
    "url": "https://www.wndu.com/2026/12/28/suspect-dies-after-officer-involved-shooting-fox-street/",
    "date": "2026-12-28T15:34:00Z",
@@ -106,6 +394,14 @@
    "event": "dallas-tx-irving-chase-officer-shooting"
   },
   {
+   "title": "Glendale police shoot woman during domestic violence response",
+   "url": "https://www.newsbreak.com/12-news-524537/5095214836645-glendale-police-shoot-woman-during-domestic-violence-response",
+   "date": "2026-12-28T15:04:06Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "incident",
+   "event": "glendale-az-armed-woman-family-fight-police-shooting"
+  },
+  {
    "title": "Man shot by police on East Fox Street dies",
    "url": "https://wsbt.com/news/local/shooting-shots-fired-gunfire-gun-violence-crime-police-investigation-man-killed-charges-dismissed-attempted-murder-criminal-recklessness-east-fox-street-south-bend-mishawaka-st-joseph-county-indiana",
    "date": "2026-12-28T14:49:18Z",
@@ -130,20 +426,12 @@
    "event": "troup-county-ga-hamilton-road-deputy-shooting"
   },
   {
-   "title": "Property owner mourns fatal Burns Police shooting, denounces threats as state probe continues",
-   "url": "https://elkhornmediagroup.com/property-owner-mourns-fatal-burns-police-shooting-denounces-threats-as-state-probe-continues/",
-   "date": "2026-12-28T14:13:58Z",
-   "source": "Elkhorn Media Group",
-   "category": "accountability",
-   "event": "burns-or-katie-timmerman-police-shooting"
-  },
-  {
-   "title": "Burns Police Chief releases full statement on December 15th fatal shooting as state investigation continues",
-   "url": "https://elkhornmediagroup.com/burns-police-chief-releases-full-statement-on-december-15th-fatal-shooting-as-state-investigation-continues/",
-   "date": "2026-12-28T14:08:57Z",
-   "source": "Elkhorn Media Group",
-   "category": "investigation",
-   "event": "burns-or-katie-timmerman-police-shooting"
+   "title": "Columbus Officer Opens Fire as Teen Exits Stolen Ford Escape After Crash",
+   "url": "https://hoodline.com/2026/12/columbus-officer-opens-fire-as-teen-exits-stolen-ford-escape-after-crash/",
+   "date": "2026-12-28T13:58:40Z",
+   "source": "Hoodline",
+   "category": "incident",
+   "event": "columbus-oh-stolen-ford-escape-teen-shooting"
   },
   {
    "title": "Glendale police officers shoot and critically injure a woman who raised a handgun toward them",
@@ -170,12 +458,60 @@
    "event": "glendale-az-armed-woman-family-fight-police-shooting"
   },
   {
+   "title": "Fair Oaks Ranch Officer-Involved Shooting Leaves No Officers Hurt, Details Still Unclear",
+   "url": "https://hoodline.com/2026/12/fair-oaks-ranch-officer-involved-shooting-leaves-no-officers-hurt-details-still-unclear/",
+   "date": "2026-12-28T13:04:09Z",
+   "source": "Hoodline",
+   "category": "incident",
+   "event": "fair-oaks-ranch-tx-pickaxe-police-shooting"
+  },
+  {
    "title": "ICE agents shot 3 people in Texas this year. Here’s where the cases stand.",
    "url": "https://www.houstonchronicle.com/news/houston-texas/immigration/article/ice-violence-shooting-detention-22569552.php",
    "date": "2026-12-28T12:09:36Z",
    "source": "Houston Chronicle",
    "category": "investigation",
    "event": ""
+  },
+  {
+   "title": "Suspect shot by police after stabbing victims at gas station",
+   "url": "https://www.yahoo.com/news/videos/suspect-shot-police-stabbing-victims-114034677.html",
+   "date": "2026-12-28T11:40:34Z",
+   "source": "Yahoo",
+   "category": "incident",
+   "event": "taylor-mi-gas-station-stabbing-police-shooting"
+  },
+  {
+   "title": "Topeka and officers claim qualified immunity in hostage shooting suit",
+   "url": "https://www.cjonline.com/story/news/local/2026/12/28/topeka-officers-seek-dismissal-of-suit-by-hostage-shooting-victim/93353806007/",
+   "date": "2026-12-28T10:07:00Z",
+   "source": "The Topeka Capital-Journal",
+   "category": "legal",
+   "event": ""
+  },
+  {
+   "title": "GBI investigates deadly shooting involving officer",
+   "url": "https://www.newsbreak.com/atlanta-news-first-1982272/5095219948111-gbi-investigates-deadly-shooting-involving-officer",
+   "date": "2026-12-28T09:00:00Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "investigation",
+   "event": "douglas-county-ga-15-year-old-deputy-shooting"
+  },
+  {
+   "title": "Cabell County Prosecutor Rules Officer-Involved Shooting Justified",
+   "url": "https://www.wvnews.com/article/cabell-county-prosecutor-rules-officer-involved-shooting-justified",
+   "date": "2026-12-28T06:24:16Z",
+   "source": "WV News",
+   "category": "legal",
+   "event": "cabell-county-wv-officer-involved-shooting-justified"
+  },
+  {
+   "title": "Suspect in custody following shooting involving Glendale police",
+   "url": "https://www.yahoo.com/news/videos/suspect-custody-following-shooting-involving-053941218.html",
+   "date": "2026-12-28T05:39:00Z",
+   "source": "Yahoo",
+   "category": "incident",
+   "event": "glendale-az-armed-woman-family-fight-police-shooting"
   },
   {
    "title": "Man killed in deputy-involved shooting in Georgia",
@@ -186,12 +522,20 @@
    "event": "ga-deputy-involved-shooting-dec-28-unlocated"
   },
   {
-   "title": "Family fight call leads to police shooting in Glendale",
-   "url": "https://www.wdbj7.com/video/2026/12/28/family-fight-call-leads-police-shooting-glendale/",
-   "date": "2026-12-28T05:11:00Z",
-   "source": "WDBJ7",
+   "title": "Fair Oaks Ranch Officer Involved Shooting",
+   "url": "https://www.newsbreak.com/kens-5-eyewitness-news-524530/5094471677730-fair-oaks-ranch-officer-involved-shooting",
+   "date": "2026-12-28T05:06:15Z",
+   "source": "NewsBreak: Local News & Alerts",
    "category": "incident",
-   "event": "glendale-az-armed-woman-family-fight-police-shooting"
+   "event": "fair-oaks-ranch-tx-pickaxe-police-shooting"
+  },
+  {
+   "title": "Columbus detectives investigate police-involved shooting, teen driver arrested",
+   "url": "https://www.newsbreak.com/10tv-524550/5094459465431-columbus-detectives-investigate-police-involved-shooting-teen-driver-arrested",
+   "date": "2026-12-28T04:48:04Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "incident",
+   "event": "columbus-oh-stolen-ford-escape-teen-shooting"
   },
   {
    "title": "Suspect shot, killed during officer involved shooting, no deputies wounded",
@@ -202,12 +546,36 @@
    "event": "ga-deputy-involved-shooting-dec-28-unlocated"
   },
   {
-   "title": "Armed woman shot by officers after making threats at Glendale apartment: PD",
-   "url": "https://www.fox10phoenix.com/news/family-fight-call-leads-glendale-officer-involved-shooting",
-   "date": "2026-12-28T04:23:06Z",
-   "source": "FOX 10 Phoenix",
+   "title": "ICE Shootings Analysis Finds Vehicles Involved in 26 of 29 Incidents",
+   "url": "https://gadget.qoo10.co.id/en/news/ice-shootings-analysis-vehicles-26-of-29-incidents/",
+   "date": "2026-12-28T04:29:36Z",
+   "source": "gadget.qoo10.co.id",
+   "category": "research",
+   "event": ""
+  },
+  {
+   "title": "Hamilton Road has reopened after being closed most the afternoon and evening following an officer involved shooting",
+   "url": "https://www.yahoo.com/news/videos/hamilton-road-reopened-being-closed-042606668.html",
+   "date": "2026-12-28T04:26:00Z",
+   "source": "Yahoo",
    "category": "incident",
-   "event": "glendale-az-armed-woman-family-fight-police-shooting"
+   "event": "troup-county-ga-hamilton-road-deputy-shooting"
+  },
+  {
+   "title": "Washington Post Analysis Reveals Pattern in ICE Shootings",
+   "url": "https://cwibc.co.id/en/ice-vehicle-shootings-analysis",
+   "date": "2026-12-28T04:25:56Z",
+   "source": "cwibc.co.id",
+   "category": "research",
+   "event": ""
+  },
+  {
+   "title": "Washington Post Finds Vehicle Pattern in ICE Shootings",
+   "url": "https://peradaban.id/en/ice-vehicle-shooting-pattern",
+   "date": "2026-12-28T04:22:23Z",
+   "source": "Peradaban.id",
+   "category": "research",
+   "event": ""
   },
   {
    "title": "Armed woman shot by officers after family fight call in Glendale",
@@ -223,7 +591,7 @@
    "date": "2026-12-28T03:59:00Z",
    "source": "CBS News",
    "category": "investigation",
-   "event": "irving-tx-christmas-eve-police-shooting"
+   "event": "irving-tx-mental-health-call-police-shooting"
   },
   {
    "title": "Man dies following deputy-involved shooting along Hamilton Road in Troup County",
@@ -232,6 +600,14 @@
    "source": "CNAW2",
    "category": "incident",
    "event": "troup-county-ga-hamilton-road-deputy-shooting"
+  },
+  {
+   "title": "Cable theft suspect killed in police shooting, accomplice on the run",
+   "url": "https://newswav.com/article/cable-theft-suspect-killed-in-police-shooting-accomplice-on-the-run-A2612_pqHMA1",
+   "date": "2026-12-28T03:06:41Z",
+   "source": "Newswav",
+   "category": "incident",
+   "event": "cable-theft-suspect-police-shooting-accomplice-at-large"
   },
   {
    "title": "Suspect hospitalized after officer-involved shooting in Fair Oaks Ranch",
@@ -258,12 +634,12 @@
    "event": ""
   },
   {
-   "title": "Oregon State Police to investigate Dec. 15 deadly police shooting in Burns",
-   "url": "https://www.kivitv.com/news/oregon-state-police-to-investigate-dec-15-deadly-police-shooting-in-burns",
-   "date": "2026-12-28T00:50:11Z",
-   "source": "Idaho News 6",
-   "category": "investigation",
-   "event": "burns-or-katie-timmerman-police-shooting"
+   "title": "Man shot, killed in officer involved shooting in Troup County",
+   "url": "https://www.wsbtv.com/video/local-video/man-shot-killed-officer-involved-shooting-troup-county/96e57ca6-4e32-4b5a-81db-b0042de2f459/",
+   "date": "2026-12-28T01:39:13Z",
+   "source": "WSB-TV",
+   "category": "incident",
+   "event": "troup-county-ga-hamilton-road-deputy-shooting"
   },
   {
    "title": "Alleged robbery suspect shot, killed in deputy-involved shooting, investigation underway",
@@ -274,6 +650,14 @@
    "event": "troup-county-ga-hamilton-road-deputy-shooting"
   },
   {
+   "title": "Police Shoot Suspect At Taylor Gas Station After He Stabs 2 People. It All Began With An Uber Drive.",
+   "url": "https://www.deadlinedetroit.com/articles/35471/police_shoot_suspect_at_taylor_gas_station_after_he_stabs_2_people_it_all_began_with_an_uber_drive",
+   "date": "2026-12-28T00:03:38Z",
+   "source": "Deadline Detroit",
+   "category": "incident",
+   "event": "taylor-mi-gas-station-stabbing-police-shooting"
+  },
+  {
    "title": "Troup County deputies shoot, kill armed robbery suspect after chase, officials say",
    "url": "https://www.11alive.com/article/news/crime/troup-county-deputies-shoot-kill-armed-robbery-suspect-hamilton-road-lagrange/85-17307051-2ec9-4e39-ad34-0b87b75bbae7",
    "date": "2026-12-27T23:45:00Z",
@@ -282,12 +666,12 @@
    "event": "troup-county-ga-hamilton-road-deputy-shooting"
   },
   {
-   "title": "A woman was fatally shot in Oregon. Police say there is video evidence",
-   "url": "https://www.usatoday.com/story/news/nation/2026/12/27/oregon-police-shooting-katherine-timmerman-video-evidence/93389329007/",
-   "date": "2026-12-27T23:12:00Z",
-   "source": "USA Today",
+   "title": "Man hospitalized after officer-involved shooting on Preakness Lane",
+   "url": "https://comal.news/news/fair-oaks-ranch-preakness-lane-officer-involved-shooting-dec-27-2026",
+   "date": "2026-12-27T23:34:57Z",
+   "source": "comal.news",
    "category": "incident",
-   "event": "burns-or-katie-timmerman-police-shooting"
+   "event": "comal-tx-preakness-lane-officer-shooting"
   },
   {
    "title": "Fair Oaks Ranch police shoot man who allegedly pulled out pickaxe, city says",
@@ -295,6 +679,14 @@
    "date": "2026-12-27T22:47:58Z",
    "source": "KSAT",
    "category": "incident",
+   "event": "fair-oaks-ranch-tx-pickaxe-police-shooting"
+  },
+  {
+   "title": "Texas Rangers investigating a shooting between police, man with pickaxe in Fair Oaks Ranch",
+   "url": "https://www.kens5.com/article/news/crime/texas-crime-san-antonio-shooting-police-man-pickaxe-fair-oaks-ranch/273-8e83ca06-52e1-4314-9216-c3d690545051",
+   "date": "2026-12-27T22:38:34Z",
+   "source": "kens5.com",
+   "category": "investigation",
    "event": "fair-oaks-ranch-tx-pickaxe-police-shooting"
   },
   {
@@ -306,12 +698,12 @@
    "event": "taylor-mi-gas-station-stabbing-police-shooting"
   },
   {
-   "title": "Oregon Officer Who Fatally Shot Katie Timmerman Wore a Body Camera, Police Confirm",
-   "url": "https://www.lawcommentary.com/articles/katie-timmerman-burns-oregon-police-shooting-body-camera",
-   "date": "2026-12-27T21:13:00Z",
-   "source": "Law Commentary",
-   "category": "investigation",
-   "event": "burns-or-katie-timmerman-police-shooting"
+   "title": "Officer-involved shooting reported in Fair Oaks Ranch, Texas",
+   "url": "https://cedarnews.net/newstasks/1354479/officer-involved-shooting-reported-fair-oaks-ranch/",
+   "date": "2026-12-27T21:09:44Z",
+   "source": "cedarnews.net",
+   "category": "incident",
+   "event": "fair-oaks-ranch-tx-pickaxe-police-shooting"
   },
   {
    "title": "Texas Bill Would Set Standard for Judging Police Use of Force",
@@ -338,6 +730,38 @@
    "event": "il-home-invasion-fires-police-shooting"
   },
   {
+   "title": "Suspect shot by police after multiple people stabbed at Taylor gas station",
+   "url": "https://www.newsbreak.com/wxyz-detroit-7-action-news-563681/5093824613568-suspect-shot-by-police-after-multiple-people-stabbed-at-taylor-gas-station",
+   "date": "2026-12-27T18:15:40Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "incident",
+   "event": "taylor-mi-gas-station-stabbing-police-shooting"
+  },
+  {
+   "title": "Official: High-speed pursuit ends in shooting on I-79 — The Exponent Telegram",
+   "url": "https://www.wvnews.com/theet/news/official-high-speed-pursuit-ends-in-shooting-on-i-79",
+   "date": "2026-12-27T16:45:33Z",
+   "source": "WV News",
+   "category": "incident",
+   "event": "i-79-wv-pursuit-shooting"
+  },
+  {
+   "title": "West Virginia State Police investigating officer-involved shooting in Mingo County",
+   "url": "https://www.wvnews.com/article/west-virginia-state-police-investigating-officer-involved-shooting-in-mingo-county",
+   "date": "2026-12-27T16:43:39Z",
+   "source": "WV News",
+   "category": "incident",
+   "event": "mingo-county-wv-officer-involved-shooting"
+  },
+  {
+   "title": "Metro-east crime roundup: Murder, fraud and a fatal police shooting. What to know",
+   "url": "https://www.yahoo.com/news/articles/metro-east-crime-roundup-murder-151550840.html",
+   "date": "2026-12-27T15:15:50Z",
+   "source": "Yahoo",
+   "category": "incident",
+   "event": ""
+  },
+  {
    "title": "Suspect shot by police after 2 people stabbed at Taylor gas station",
    "url": "https://www.wxyz.com/news/region/wayne-county/suspect-shot-by-police-after-multiple-people-stabbed-at-taylor-gas-station",
    "date": "2026-12-27T15:14:00Z",
@@ -362,11 +786,27 @@
    "event": "bloomfield-nj-2020-police-shooting-settlement"
   },
   {
+   "title": "Rushed into the job, some ICE recruits made unlawful arrests and used deadly force",
+   "url": "https://www.yahoo.com/news/us/articles/rushed-job-ice-recruits-made-100000962.html",
+   "date": "2026-12-27T10:00:00Z",
+   "source": "Yahoo",
+   "category": "accountability",
+   "event": ""
+  },
+  {
    "title": "Family remembers Irving man fatally shot by police during mental health call",
    "url": "https://www.cbsnews.com/texas/news/irving-police-shooting-sterling-marks-christmas-eve-december-2026/",
    "date": "2026-12-27T05:25:00Z",
    "source": "CBS News",
    "category": "incident",
+   "event": "irving-tx-mental-health-call-police-shooting"
+  },
+  {
+   "title": "Family questions fatal Irving police shooting of man on Christmas Eve",
+   "url": "https://www.cbsnews.com/texas/video/family-questions-fatal-irving-police-shooting-of-man-on-christmas-eve-1/",
+   "date": "2026-12-27T05:11:00Z",
+   "source": "CBS News",
+   "category": "investigation",
    "event": "irving-tx-mental-health-call-police-shooting"
   },
   {
@@ -376,6 +816,14 @@
    "source": "CBS News",
    "category": "accountability",
    "event": "chicago-il-quintonio-legrier-police-shooting-2015"
+  },
+  {
+   "title": "City of Chico agrees to pay $1.3 million to settle lawsuit over deadly officer-involved shooting",
+   "url": "https://www.actionnewsnow.com/video/city-of-chico-agrees-to-pay-1-3-million-to-settle-lawsuit-over-deadly-officer/video_98b8313b-792f-5a83-81e4-951d9c1b8beb.html",
+   "date": "2026-12-27T02:28:00Z",
+   "source": "Action News Now",
+   "category": "legal",
+   "event": "chico-ca-1-3-million-settlement-officer-shooting"
   },
   {
    "title": "North Texas police officer shoots Fort Worth woman, claims she came at him with knife",
@@ -402,6 +850,14 @@
    "event": "dc-rodney-zephyrin-police-shooting"
   },
   {
+   "title": "ISP identifies officers who fired shots in deadly Ellettsville police shooting",
+   "url": "https://www.wthr.com/video/news/crime/isp-identifies-officers-who-fired-shots-in-deadly-ellettsville-police-shooting/531-f23a59e6-6af1-459b-b7a9-a2339635dccc",
+   "date": "2026-12-26T23:08:00Z",
+   "source": "WTHR",
+   "category": "incident",
+   "event": "monroe-county-in-burglary-police-shooting"
+  },
+  {
    "title": "Davidson community begins to heal after Christmas Eve officer-involved shooting",
    "url": "https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/davidson/davidson-community-begins-to-heal-after-christmas-eve-officer-involved-shooting/",
    "date": "2026-12-26T22:53:23Z",
@@ -414,6 +870,38 @@
    "url": "https://www.nbcdfw.com/news/local/woman-shot-after-threatening-police-during-decatur-traffic-stop-police-say/4121992/",
    "date": "2026-12-26T22:46:22Z",
    "source": "NBC 5 Dallas-Fort Worth",
+   "category": "incident",
+   "event": "decatur-tx-woman-knife-police-shooting"
+  },
+  {
+   "title": "ISP IDs man killed, 3 officers involved in Monroe County police shooting",
+   "url": "https://www.indystar.com/story/news/crime/2026/12/26/isp-identifies-man-killed-3-officers-involved-in-monroe-county-police-shooting-ellettsville-indiana/93383653007/",
+   "date": "2026-12-26T22:14:00Z",
+   "source": "IndyStar",
+   "category": "incident",
+   "event": "monroe-county-in-burglary-police-shooting"
+  },
+  {
+   "title": "Officers identified in fatal Ellettsville officer-involved shooting",
+   "url": "https://www.wbiw.com/2026/12/26/officers-identified-in-fatal-ellettsville-officer-involved-shooting/",
+   "date": "2026-12-26T20:18:40Z",
+   "source": "WBIW",
+   "category": "incident",
+   "event": "monroe-county-in-burglary-police-shooting"
+  },
+  {
+   "title": "Indiana State Police identify officers involved in fatal Ellettsville shooting",
+   "url": "https://www.wishtv.com/news/crime-watch-8/indiana-state-police-identify-officers-involved-in-fatal-ellettsville-shooting/",
+   "date": "2026-12-26T20:16:00Z",
+   "source": "WISH-TV",
+   "category": "incident",
+   "event": "monroe-county-in-burglary-police-shooting"
+  },
+  {
+   "title": "Decatur Police Shoot Woman in Traffic Stop, Texas Rangers Investigate",
+   "url": "https://hoodline.com/2026/12/decatur-officer-shoots-fort-worth-woman-who-advanced-with-box-cutter-police-say/",
+   "date": "2026-12-26T19:03:56Z",
+   "source": "Hoodline",
    "category": "incident",
    "event": "decatur-tx-woman-knife-police-shooting"
   },
@@ -442,6 +930,30 @@
    "event": "decatur-tx-woman-knife-police-shooting"
   },
   {
+   "title": "DHS Fires ICE Agent Who Shot And Killed Migrant In Maine, But Not Because He Killed A Man",
+   "url": "https://newsone.com/6878677/ice-agent-maine-killed-migrant-fired/",
+   "date": "2026-12-26T17:12:04Z",
+   "source": "NewsOne",
+   "category": "accountability",
+   "event": "biddeford-me-man-shot-by-ice"
+  },
+  {
+   "title": "ICE missed its body-camera rollout target, leaving disputed shootings without agency footage",
+   "url": "https://www.latintimes.com/cameras-off-shots-fired-san-antonio-case-exposing-gap-ices-accountability-push-603484",
+   "date": "2026-12-26T16:32:56Z",
+   "source": "Latin Times",
+   "category": "investigation",
+   "event": ""
+  },
+  {
+   "title": "Suspect dead, officer recovering after Davidson standoff",
+   "url": "https://myfox8.com/news/north-carolina/suspect-dead-officer-recovering-after-davidson-standoff/",
+   "date": "2026-12-26T15:46:32Z",
+   "source": "FOX8 WGHP",
+   "category": "incident",
+   "event": "davidson-nc-christmas-eve-officer-shooting"
+  },
+  {
    "title": "Dramatic bodycam captures California cop fatally shooting armed suspect after eight minute chase",
    "url": "https://nypost.com/2026/12/26/us-news/california-cop-fatally-shoots-armed-suspect-after-high-speed-chase-ends-in-dramatic-crash-caught-on-bodycam/",
    "date": "2026-12-26T14:00:00Z",
@@ -458,11 +970,27 @@
    "event": "minneapolis-mn-renee-good-ice-shooting"
   },
   {
+   "title": "ILLINOIS STATE POLICE ASSIST LEBANON POLICE DEPARTMENT IN OFFICER INVOLVED SHOOTING",
+   "url": "https://www.wfiwradio.com/2026/12/26/illinois-state-police-assist-lebanon-police-department-in-officer-involved-shooting/",
+   "date": "2026-12-26T12:37:42Z",
+   "source": "WFIW",
+   "category": "incident",
+   "event": "lebanon-il-sharp-tool-officer-shooting"
+  },
+  {
    "title": "Minnesota prosecutors have charged 3 immigration agents with crimes. What happens now?",
    "url": "https://news.lee.net/news/nation-world/minnesota-prosecutors-have-charged-3-immigration-agents-with-crimes-what-happens-now/article_ab8a20d7-9e22-4548-97b5-e0ed60f79e77.html",
    "date": "2026-12-26T12:30:00Z",
    "source": "Lee News Central",
    "category": "legal",
+   "event": ""
+  },
+  {
+   "title": "Mississippi Attorney General Lynn Fitch has cleared nearly every officer who shot a civilian. The public rarely learns why",
+   "url": "https://cdispatch.com/news/mississippi-attorney-general-lynn-fitch-has-cleared-nearly-every-officer-who-shot-a-civilian-the-public-rarely-learns-why/",
+   "date": "2026-12-26T09:08:38Z",
+   "source": "Commercial Dispatch",
+   "category": "investigation",
    "event": ""
   },
   {
@@ -472,6 +1000,46 @@
    "source": "Iron Mountain Daily News",
    "category": "incident",
    "event": ""
+  },
+  {
+   "title": "In California, Border Patrol agents fatally shot a b",
+   "url": "https://www.newsbreak.com/bats-out-and-about-1812646/3355123902014-bandit-shot-by-border-patrol-robbing-migrants",
+   "date": "2026-12-26T06:15:15Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "incident",
+   "event": "california-border-patrol-fatal-shooting-dec-26"
+  },
+  {
+   "title": "Deputy who shot, killed unarmed Lee's Summit man speaks for the first time in newly obtained records",
+   "url": "https://www.kshb.com/news/local-news/missouri/jackson-county/deputy-who-shot-killed-unarmed-lees-summit-man-speaks-for-the-first-time-in-newly-obtained-records",
+   "date": "2026-12-26T01:53:00Z",
+   "source": "KSHB 41 Kansas City",
+   "category": "investigation",
+   "event": "lees-summit-mo-deputy-shooting-unarmed-man"
+  },
+  {
+   "title": "Judge Orders Second Competency Evaluation for Toledo Veteran Shot by Police in May",
+   "url": "https://www.newsbreak.com/newsforce-24-7-411463152/5091346043727-judge-orders-second-competency-evaluation-for-toledo-veteran-shot-by-police-in-may",
+   "date": "2026-12-26T00:02:36Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "legal",
+   "event": "toledo-oh-veteran-police-shooting"
+  },
+  {
+   "title": "2026 was a violent year for immigration enforcement",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6081731/2026-was-a-violent-year-for-immigration-enforcement",
+   "date": "2026-12-25T23:06:53Z",
+   "source": "NPR",
+   "category": "research",
+   "event": ""
+  },
+  {
+   "title": "Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
+   "url": "https://www.eldoradonews.com/news/2026/dec/25/department-of-homeland-security-has-fired-an-ice/",
+   "date": "2026-12-25T22:00:00Z",
+   "source": "El Dorado News-Times",
+   "category": "accountability",
+   "event": "biddeford-me-man-shot-by-ice"
   },
   {
    "title": "UPDATE: Coroner ID’s suspect in reported home invasion, officer-involved shooting",
@@ -1050,28 +1618,12 @@
    "event": ""
   },
   {
-   "title": "ICE officer who fatally shot Colombian father in Maine is fired over policy violation",
-   "url": "https://www.nbcnewyork.com/news/national-international/ice-officer-shot-colombian-father-maine-fired/6588099/",
-   "date": "2026-12-23T18:24:13Z",
-   "source": "NBC New York",
-   "category": "accountability",
-   "event": "biddeford-me-man-shot-by-ice"
-  },
-  {
    "title": "Peoria man killed by Bloomington Police after reported domestic incidents overnight",
    "url": "https://www.wglt.org/local-news/2026-12-23/peoria-man-killed-by-bloomington-police-after-reported-domestic-incidents-overnight",
    "date": "2026-12-23T18:22:41Z",
    "source": "WGLT",
    "category": "incident",
    "event": "bloomington-il-peoria-man-police-shooting"
-  },
-  {
-   "title": "ICE officer who fatally shot immigrant in Maine fired from agency over unrelated violation: official",
-   "url": "https://www.washingtontimes.com/news/2026/dec/23/ice-fires-officer-involved-july-shooting-maine/",
-   "date": "2026-12-23T18:17:19Z",
-   "source": "Washington Times",
-   "category": "accountability",
-   "event": "biddeford-me-man-shot-by-ice"
   },
   {
    "title": "IDENTIFIED: Clovis Police name man killed in police shooting",
@@ -2234,12 +2786,20 @@
    "event": "monroe-county-in-burglary-police-shooting"
   },
   {
-   "title": "New video reviewed as Austin police, Texas Rangers investigate ICE shooting",
-   "url": "https://foxsanantonio.com/news/local/gallery/ice-officer-who-shot-austin-doordash-driver-was-not-wearing-body-camera-wilber-garces-perez-video-homeland-security?photo=3",
-   "date": "2026-12-19T11:39:40Z",
-   "source": "KABB",
+   "title": "Burglary investigation leads to fatal police shooting in Monroe County",
+   "url": "https://fox59.com/news/indiana-state-police-investigating-police-shooting-in-ellettsville/",
+   "date": "2026-12-19T08:00:00Z",
+   "source": "Fox 59",
+   "category": "incident",
+   "event": "monroe-county-in-burglary-police-shooting"
+  },
+  {
+   "title": "ISP investigating fatal officer-involved shooting at Ellettsville laundromat",
+   "url": "https://www.indystar.com/story/news/crime/2026/12/19/isp-investigating-fatal-officer-involved-shooting-at-ellettsville-laundromat/93309733007/",
+   "date": "2026-12-19T08:00:00Z",
+   "source": "IndyStar",
    "category": "investigation",
-   "event": "austin-tx-ice-agent-shooting-north-austin"
+   "event": "monroe-county-in-burglary-police-shooting"
   },
   {
    "title": "Suspect killed in officer-involved shooting near southbound I-25 in Colorado Springs",
@@ -2312,22 +2872,6 @@
    "source": "KTLA",
    "category": "incident",
    "event": "hesperia-ca-chp-mariposa-road-shooting"
-  },
-  {
-   "title": "Burglary investigation leads to fatal police shooting in Monroe County",
-   "url": "https://fox59.com/news/indiana-state-police-investigating-police-shooting-in-ellettsville/",
-   "date": "2026-12-19T08:00:00Z",
-   "source": "Fox 59",
-   "category": "incident",
-   "event": "monroe-county-in-burglary-police-shooting"
-  },
-  {
-   "title": "ISP investigating fatal officer-involved shooting at Ellettsville laundromat",
-   "url": "https://www.indystar.com/story/news/crime/2026/12/19/isp-investigating-fatal-officer-involved-shooting-at-ellettsville-laundromat/93309733007/",
-   "date": "2026-12-19T08:00:00Z",
-   "source": "IndyStar",
-   "category": "investigation",
-   "event": "monroe-county-in-burglary-police-shooting"
   },
   {
    "title": "Eugene police shoot, injure person in car after domestic violence call",
@@ -3282,10 +3826,10 @@
    "event": "davis-ca-ice-seven-shots-federal-trial"
   },
   {
-   "title": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
-   "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
+   "title": "Oregon State Police investigating officer involved shooting in Harney County",
+   "url": "https://elkhornmediagroup.com/oregon-state-police-investigating-officer-involved-shooting-in-harney-county/",
    "date": "2026-12-15T08:00:00Z",
-   "source": "ABC News - Breaking News, Latest News and Videos",
+   "source": "Elkhorn Media Group",
    "category": "investigation",
    "event": "burns-or-katie-timmerman-police-shooting"
   },
@@ -3360,14 +3904,6 @@
    "source": "NBC 5 Dallas-Fort Worth",
    "category": "investigation",
    "event": "fort-worth-tx-mental-health-clinic-shooting"
-  },
-  {
-   "title": "Oregon State Police investigating officer involved shooting in Harney County",
-   "url": "https://elkhornmediagroup.com/oregon-state-police-investigating-officer-involved-shooting-in-harney-county/",
-   "date": "2026-12-15T08:00:00Z",
-   "source": "Elkhorn Media Group",
-   "category": "investigation",
-   "event": "burns-or-katie-timmerman-police-shooting"
   },
   {
    "title": "Officer-involved shooting under investigation in Morgantown",
