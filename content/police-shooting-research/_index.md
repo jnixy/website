@@ -52,7 +52,7 @@ Looking for news coverage? Check out my [news tracker](/police-shooting-news/).
     containerId: 'research-feed',
     jsonPath: '/data/police-shooting-research.json',
     noun: 'papers',
-    searchFields: ['title', 'authors', 'journal', 'abstract', 'topics'],
+    searchFields: ['title', 'all_authors', 'authors', 'journal', 'abstract', 'topics'],
     filterField: 'topics',
     filters: TOPICS.map(function(t) { return { value: t, label: t }; }),
     selectField: 'journal',

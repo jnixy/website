@@ -28,7 +28,7 @@ def get_client():
     return anthropic.Anthropic(max_retries=4)
 
 
-def label_batch(client, system, lines, properties):
+def label_batch(client, system, lines, properties, effort='medium'):
     """
     Label `lines` (list of strings). `properties` is the JSON-schema property
     map for one record; an integer `n` (the item number) is added here.
@@ -54,7 +54,7 @@ def label_batch(client, system, lines, properties):
             model=MODEL,
             max_tokens=MAX_TOKENS,
             system=system,
-            output_config={'effort': 'low',
+            output_config={'effort': effort,
                            'format': {'type': 'json_schema', 'schema': schema}},
             messages=[{'role': 'user', 'content': user}],
         )

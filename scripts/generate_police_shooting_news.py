@@ -11,7 +11,7 @@ Police Shooting News Feed Generator
   4. resolve  - swap Google News redirect links for the publisher's URL
   5. emit     - static/data/police-shooting-news.json (page) and .xml (RSS)
 
-A headline is judged once: rejected ones are remembered in SEEN_FILE. Stories
+A headline is judged once: every one seen is remembered in SEEN_FILE. Stories
 already in the JSON without an `event` field are screened like new ones, which
 is how pre-2026-12-28 history was cleaned up.
 
@@ -39,15 +39,16 @@ from generate_dog_shooting_tracker import _blocked, _non_us, fetch_google_news, 
 
 RSS_OUTPUT_FILE = 'static/data/police-shooting-news.xml'
 JSON_OUTPUT_FILE = 'static/data/police-shooting-news.json'
-SEEN_FILE = 'datasets/police-news-rejected.json'  # not data/, which Hugo parses
+SEEN_FILE = 'datasets/police-news-seen.json'  # not data/, which Hugo parses
 
 DAYS_BACK = 3
 MAX_RSS_ITEMS = 50
-MAX_JSON_ITEMS = 500
+MAX_JSON_ITEMS = 1500
+MAX_PER_EVENT = 10  # a heavily covered shooting keeps its first story and the newest ones
 SCREEN_BATCH = 40
 GROUP_BATCH = 50
 GROUP_WINDOW_DAYS = 90   # how far back an existing event can pick up new stories
-MAX_KNOWN_EVENTS = 150
+MAX_KNOWN_EVENTS = 600
 WORKERS = 6
 
 # Quoted phrases must appear verbatim. Google returns at most 100 per query.
@@ -81,23 +82,23 @@ CATEGORIES = ['incident', 'investigation', 'accountability', 'legal', 'research'
 
 SCREEN_SYSTEM = """You screen news headlines for a public tracker of police shootings in the United States, run by a criminologist. You see only the outlet and headline.
 
-keep = true when the story is about a U.S. law enforcement officer (local, state, federal, including ICE and Border Patrol) shooting or shooting at a person, or about the aftermath of such a shooting: investigation, video release, protest, discipline, charges, lawsuit, settlement, policy, or data and research on police shootings. A shootout in which officers were hurt or killed counts only if the headline also indicates police shot someone.
+keep = true when the story is about a U.S. law enforcement officer (local, state, federal, including ICE and Border Patrol) shooting or shooting at a person, or about the aftermath of such a shooting: investigation, video release, protest, discipline, charges, lawsuit, settlement, policy, or data and research on police shootings. A shootout in which officers were hurt or killed counts if the headline also indicates the suspect was shot or killed in it.
 
 keep = false for:
 - an officer being shot or killed with no sign that police shot anyone
 - shootings by civilians that police are merely investigating or responding to
 - officers shooting themselves or one another, accidental discharges
 - animals being shot
-- events outside the U.S.
+- events outside the U.S. Watch place and agency names (Edmonton, Queensland, Jamaica, ASIRT, RCMP, "constable") and foreign outlets
 - a "shot" that is not gunfire (Tasers, photos, sports), entertainment, and training exercises
-"Police shooting" as a phrase normally means police did the shooting; accept it unless the headline shows otherwise.
+"Police shooting", "officer-involved shooting", "deputy-involved shooting", "shot dead by NYPD" and "killed by police" normally mean police shot a person; keep these unless the headline shows otherwise (such as a car crash). What the person allegedly did first does not matter.
 
 category (always pick one; it is ignored when keep is false):
 - incident: the shooting itself, first reports, identification of those involved
 - investigation: findings, video or report releases, outside-agency reviews, autopsies
 - legal: criminal charges against anyone involved, prosecutors' charging decisions, trials, lawsuits, settlements
 - accountability: firing, discipline, policy or training changes, protests, vigils, community and political response
-- research: studies, statistics, or data journalism on police shootings"""
+- research: the story itself is a study, statistics, or data journalism about many shootings. A report on one shooting that mentions a yearly count is an incident"""
 
 SCREEN_PROPS = {
     'keep': {'type': 'boolean'},
@@ -114,6 +115,12 @@ For each story return `event`:
 Outlet names can hint at location. Two shootings in the same city are different events unless names, dates or details match. When unsure, give the story its own new id: a missed match is better than merging two different shootings."""
 
 GROUP_PROPS = {'event': {'type': 'string'}}
+
+MERGE_SYSTEM = """A tracker of U.S. police shootings files news stories under event ids. Sometimes one shooting ends up under two ids, for example one naming the city and another the county, or one naming the person shot and another the agency.
+
+For each numbered event, compare its headlines with the events on file. Return `same_as`: the id of a different event on file that is clearly the same shooting (same place and date, or the same person or officer), otherwise "". Different shootings in one city, or by one agency, are not the same event. When unsure, return ""."""
+
+MERGE_PROPS = {'same_as': {'type': 'string'}}
 
 
 def utcnow():
@@ -228,6 +235,58 @@ def assign_events(client, new_stories, existing):
                 known[story['event']] = f"{story['date'][:10]} {story['title']}"
 
 
+def merge_events(client, new_stories, all_stories):
+    """Second look at events created this run: fold any that duplicate another."""
+    cutoff = (utcnow() - timedelta(days=GROUP_WINDOW_DAYS)).strftime('%Y-%m-%d')
+    events = {}
+    for s in sorted(all_stories, key=lambda s: s['date']):
+        if s.get('event') and s['date'] >= cutoff:
+            events.setdefault(s['event'], []).append(s)
+    touched = {s['event'] for s in new_stories if s.get('event')}
+
+    def describe(event):
+        stories = events[event]
+        picks = stories if len(stories) <= 3 else [stories[0], stories[len(stories) // 2], stories[-1]]
+        return f"{event} | {stories[0]['date'][:10]} | " + ' / '.join(s['title'] for s in picks)
+
+    system = MERGE_SYSTEM + '\n\nEvents on file:\n' + '\n'.join(
+        describe(e) for e in list(events)[-MAX_KNOWN_EVENTS:])
+    order = list(events)  # oldest first; the older id survives a merge
+    canonical = {}
+
+    def find(e):
+        while e in canonical:
+            e = canonical[e]
+        return e
+
+    for batch in chunks([e for e in order if e in touched], GROUP_BATCH):
+        result = label_batch(client, system, [describe(e) for e in batch], MERGE_PROPS) or {}
+        for i, event in enumerate(batch):
+            other = result.get(i, {}).get('same_as', '')
+            if other not in events:
+                continue
+            keep, drop = sorted((find(event), find(other)), key=order.index)
+            if keep != drop:
+                canonical[drop] = keep
+                print(f'  merged {drop} -> {keep}')
+    for s in all_stories:
+        if s.get('event'):
+            s['event'] = find(s['event'])
+
+
+def trim_events(stories):
+    """Cap stories per event: keep the first report and the newest others."""
+    groups, out = {}, []
+    for s in sorted(stories, key=lambda s: s['date'], reverse=True):
+        if s.get('event'):
+            groups.setdefault(s['event'], []).append(s)
+        else:
+            out.append(s)
+    for group in groups.values():
+        out += group if len(group) <= MAX_PER_EVENT else group[:MAX_PER_EVENT - 1] + group[-1:]
+    return out
+
+
 def resolve_links(stories):
     """Replace Google redirect links with publisher URLs. A link that can't be
     decoded is left alone: it still takes the reader to the article."""
@@ -291,11 +350,11 @@ def main():
     # Legacy or retry stories: judge them again alongside the new ones.
     pending = [s for s in previous if 'event' not in s]
 
-    rejected_before = load_json(SEEN_FILE, {})  # title key -> date rejected
+    seen = load_json(SEEN_FILE, {})  # title key -> date judged
 
     print(f'Searching Google News, last {args.days} days')
     found = discover(args.days)
-    known = {title_key(s['title']) for s in previous} | set(rejected_before)
+    known = {title_key(s['title']) for s in previous} | set(seen)
     fresh = [s for k, s in found.items()
              if k not in known and (s['needs_decode'] or not (_blocked(s['url']) or _non_us(s['url'])))]
     print(f'{len(found)} unique headlines, {len(fresh)} new, {len(pending)} older ones to re-check')
@@ -306,10 +365,14 @@ def main():
         print(f"  - {s['title'][:110]}")
 
     assign_events(client, kept, done)
-    resolve_links([s for s in kept if s.get('needs_decode')])
+    merge_events(client, kept, done + kept)
 
     # Unjudged stories already on the page stay; brand-new ones wait for a retry.
-    stories = done + kept + [s for s in unjudged if 'needs_decode' not in s]
+    stories = trim_events(done + kept) + [s for s in unjudged if 'needs_decode' not in s]
+    resolve_links([s for s in stories if s.get('needs_decode')])
+    # Publisher domains are only known now, so foreign and blocked ones drop here.
+    # (An unresolved link is a news.google.com one, which is fine to publish.)
+    stories = [s for s in stories if s.get('needs_decode') or not (_blocked(s['url']) or _non_us(s['url']))]
     merged, urls = [], set()
     for s in sorted(stories, key=lambda s: s['date'], reverse=True):
         if s['url'] not in urls:
@@ -327,12 +390,12 @@ def main():
     with open(RSS_OUTPUT_FILE, 'w', encoding='utf-8') as f:
         f.write(create_rss_feed(merged))
 
-    # Rejections only need to outlive the search window.
+    # Entries only need to outlive the search window.
     today = now.strftime('%Y-%m-%d')
-    rejected_before.update({title_key(s['title']): today for s in rejected})
+    seen.update({title_key(s['title']): today for s in rejected + kept})
     oldest = (now - timedelta(days=45)).strftime('%Y-%m-%d')
     with open(SEEN_FILE, 'w', encoding='utf-8') as f:
-        json.dump({k: v for k, v in sorted(rejected_before.items()) if v >= oldest},
+        json.dump({k: v for k, v in sorted(seen.items()) if v >= oldest},
                   f, indent=0, ensure_ascii=False)
 
     events = {s['event'] for s in merged if s.get('event')}

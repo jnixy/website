@@ -110,7 +110,7 @@ class NewsFeed {
       btn.setAttribute('aria-pressed', active);
     });
     this.root.querySelector('.news-count').textContent = `${items.length} ${config.noun}` +
-      (cards.length < items.length ? ` in ${cards.length} groups` : '');
+      (cards.length < items.length ? ` on ${cards.length} cards` : '');
     this.root.querySelector('.news-grid').innerHTML =
       cards.slice(start, start + config.cardsPerPage).map(c => config.renderCard(c[0], c.slice(1))).join('') ||
       `<div class="no-stories">No ${NewsFeed.escapeHtml(config.noun)} match. Try a different search or filter.</div>`;

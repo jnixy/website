@@ -76,7 +76,7 @@ TOPICS = [
 
 LABEL_SYSTEM = """You sort academic papers for a public tracker of research on police shootings and use of force, run by a criminologist. You see each paper's journal, title and abstract.
 
-on_topic = true when police use of force, police violence or killings, police misconduct and accountability, body-worn cameras, pursuits, or violence against police is a main subject of the paper. The country does not matter.
+on_topic = true when police use of force, police violence or killings, police misconduct and accountability, body-worn cameras, pursuits, or violence against police is a main subject of the paper. The country does not matter, and studies of brutality or killings by police always count.
 on_topic = false when policing is incidental: police records used only as a data source, general crime or victimization, media portrayals, general trust in police, or methods papers that merely use a policing example.
 
 topics: the one to three labels that best describe the paper, most central first.
@@ -102,12 +102,6 @@ JOURNAL_DISPLAY = {
     'policing a journal of policy & practice': 'Policing: A Journal of Policy and Practice',
     'policing & society': 'Policing and Society',
     'plos one': 'PLOS ONE',
-    'american journal of public health': 'American Journal of Public Health',
-    'american journal of preventive medicine': 'American Journal of Preventive Medicine',
-    'american journal of epidemiology': 'American Journal of Epidemiology',
-    'annals of internal medicine': 'Annals of Internal Medicine',
-    'social science & medicine': 'Social Science & Medicine',
-    'injury prevention': 'Injury Prevention',
 }
 
 SEARCH_QUERIES = [
@@ -680,8 +674,17 @@ def is_relevant_article(title, abstract):
     return True
 
 
-def display_journal(name):
-    return JOURNAL_DISPLAY.get(normalize_journal_name(name), name)
+def unify_journal_names(stories):
+    """One spelling per journal: an override, else the most capitalized variant
+    seen (PubMed writes 'Race and justice', OpenAlex 'Race and Justice')."""
+    best = {}
+    for s in stories:
+        key, name = normalize_journal_name(s['journal']), s['journal']
+        if sum(map(str.isupper, name)) > sum(map(str.isupper, best.get(key, ''))):
+            best[key] = name
+    for s in stories:
+        key = normalize_journal_name(s['journal'])
+        s['journal'] = JOURNAL_DISPLAY.get(key) or best.get(key, s['journal'])
 
 
 def is_whitelisted_journal(source_name):
@@ -739,6 +742,8 @@ def parse_openalex_article(work):
         'date': pub_date.strftime('%Y-%m-%dT%H:%M:%SZ'),
         'journal': journal,
         'authors': format_openalex_authors(work.get('authorships', [])),
+        'all_authors': [n for n in ((a.get('author') or {}).get('display_name')
+                                    for a in work.get('authorships', [])) if n],
         'abstract': reconstruct_abstract(work.get('abstract_inverted_index')),
         'type': work.get('type', 'journal-article'),
         'doi': doi,
@@ -781,6 +786,7 @@ def parse_pubmed_article(item):
         'date': pub_date.strftime('%Y-%m-%dT%H:%M:%SZ'),
         'journal': journal,
         'authors': format_name_list(item.get('authors', [])),
+        'all_authors': item.get('authors', []),
         'abstract': html.unescape(strip_jats_markup(item.get('abstract', ''))),
         'type': 'journal-article',
         'doi': doi,
@@ -1063,9 +1069,9 @@ def main():
     merged_stories = [s for s in merge_stories(previous_stories, new_stories)
                       if story_key(s) not in excluded]
     for s in merged_stories:
-        s['journal'] = display_journal(s['journal'])
         if story_key(s) in known_topics:
             s['topics'] = known_topics[story_key(s)]
+    unify_journal_names(merged_stories)
     merged_stories = label_stories(merged_stories, excluded)
 
     print(f"\n{'=' * 70}")
