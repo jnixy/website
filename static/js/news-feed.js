@@ -1,324 +1,150 @@
-/**
- * News Feed JavaScript Component
- * Version: 2.0.0 - January 2025 Update
- * - Removed card summaries
- * - Added topic tags, mention badges, article links
- * - Crimson Red (#DC143C) theme
- */
+/* Card feed for the OIS News and OIS Research pages: search, filters, paging,
+   and (for news) one card per event. Each page passes its own config:
+
+   containerId, jsonPath, noun ('stories'), searchFields, renderCard(item, related),
+   filterField + filters [{value, label}]  buttons; the field may hold a string or a list
+   selectField + selectLabel               optional dropdown built from the data
+   groupField                              optional; items sharing a value become one card */
 
 class NewsFeed {
   constructor(config) {
-    this.config = config;
-    this.allStories = [];
-    this.filteredStories = [];
-    this.currentPage = 1;
-    this.cardsPerPage = config.cardsPerPage || 12;
-    this.filterField = config.filterField || 'mention_type';
-    this.filterTypes = config.filterTypes || [];
-    this.dateField = config.dateField || 'date';
-    this.renderCard = config.renderCard || this.defaultRenderCard.bind(this);
-    this.hasFeatured = config.hasFeatured !== false;
-    
-    // Log version to console for debugging
-    console.log('NewsFeed v2.0.0 loaded');
-    
-    this.init();
+    this.config = Object.assign({ cardsPerPage: 12, noun: 'items', searchFields: ['title'], filters: [] }, config);
+    this.root = document.getElementById(config.containerId);
+    this.state = { query: '', filter: 'all', select: '', page: 1 };
+    if (this.root) this.init();
   }
 
   async init() {
     try {
       const response = await fetch(this.config.jsonPath);
-      if (!response.ok) {
-        throw new Error(`Failed to load ${this.config.jsonPath}: ${response.statusText}`);
-      }
-      
+      if (!response.ok) throw new Error(response.statusText);
       const data = await response.json();
-      this.allStories = data.stories || [];
-      
-      if (this.allStories.length === 0) {
-        this.showNoStories();
-        return;
-      }
-      
-      // Sort by date (newest first)
-      this.allStories.sort((a, b) => {
-        const dateA = new Date(a[this.dateField]);
-        const dateB = new Date(b[this.dateField]);
-        return dateB - dateA;
-      });
-      
-      this.filteredStories = [...this.allStories];
+      this.items = (data.stories || []).sort((a, b) => new Date(b.date) - new Date(a.date));
+      this.buildControls(data.generated_at);
       this.render();
-      
     } catch (error) {
-      console.error('Error loading news feed:', error);
-      this.showError(error.message);
+      console.error('Error loading feed:', error);
+      this.root.innerHTML = '<div class="no-stories">This feed could not be loaded. Please try refreshing the page.</div>';
     }
+  }
+
+  values(item, field) {
+    return [].concat(item[field] || []);
+  }
+
+  /* Controls are built once, so typing in the search box never loses focus. */
+  buildControls(generatedAt) {
+    const { config, state } = this;
+    const esc = NewsFeed.escapeHtml;
+    const used = new Set(this.items.flatMap(i => this.values(i, config.filterField)));
+    const filters = config.filters.filter(f => used.has(f.value));
+
+    let html = '<div class="news-controls"><div class="news-search-row">' +
+      `<input type="search" class="news-search" placeholder="Search ${esc(config.noun)}" aria-label="Search ${esc(config.noun)}">`;
+    if (config.selectField) {
+      const options = Array.from(new Set(this.items.flatMap(i => this.values(i, config.selectField))))
+        .sort((a, b) => a.localeCompare(b));
+      html += `<select class="news-select" aria-label="${esc(config.selectLabel)}"><option value="">${esc(config.selectLabel)}</option>` +
+        options.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join('') + '</select>';
+    }
+    html += '</div>';
+    if (filters.length > 1) {
+      html += '<div class="news-filters">' +
+        [{ value: 'all', label: 'All' }].concat(filters).map(f =>
+          `<button type="button" class="filter-btn" data-filter="${esc(f.value)}">${esc(f.label)}</button>`).join('') +
+        '</div>';
+    }
+    html += '<div class="news-stats"><span class="news-count" aria-live="polite"></span>' +
+      (generatedAt ? `<span>Updated ${NewsFeed.formatDate(generatedAt)}</span>` : '') +
+      '</div></div><div class="news-grid" role="list"></div><nav class="pagination" aria-label="Pages"></nav>';
+    this.root.innerHTML = html;
+
+    const update = change => { Object.assign(state, change, { page: 1 }); this.render(); };
+    this.root.querySelector('.news-search').addEventListener('input', e => update({ query: e.target.value }));
+    const select = this.root.querySelector('.news-select');
+    if (select) select.addEventListener('change', () => update({ select: select.value }));
+    this.root.querySelectorAll('.filter-btn').forEach(btn =>
+      btn.addEventListener('click', () => update({ filter: btn.dataset.filter })));
+    this.root.querySelector('.pagination').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-page]');
+      if (!btn) return;
+      state.page = Number(btn.dataset.page);
+      this.render();
+      this.root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  matching() {
+    const { config, state } = this;
+    const words = state.query.toLowerCase().split(/\s+/).filter(Boolean);
+    return this.items.filter(item => {
+      if (state.filter !== 'all' && !this.values(item, config.filterField).includes(state.filter)) return false;
+      if (state.select && !this.values(item, config.selectField).includes(state.select)) return false;
+      if (!words.length) return true;
+      const text = config.searchFields.map(f => this.values(item, f).join(' ')).join(' ').toLowerCase();
+      return words.every(w => text.includes(w));
+    });
+  }
+
+  /* [[lead, ...related], ...]; the newest item leads and sets the card's position. */
+  group(items) {
+    const groups = new Map();
+    items.forEach((item, i) => {
+      const key = (this.config.groupField && item[this.config.groupField]) || `#${i}`;
+      if (groups.has(key)) groups.get(key).push(item);
+      else groups.set(key, [item]);
+    });
+    return Array.from(groups.values());
   }
 
   render() {
-    const container = document.getElementById(this.config.containerId);
-    if (!container) {
-      console.error(`Container ${this.config.containerId} not found`);
-      return;
-    }
+    const { config, state } = this;
+    const items = this.matching();
+    const cards = this.group(items);
+    const pages = Math.max(1, Math.ceil(cards.length / config.cardsPerPage));
+    const start = (state.page - 1) * config.cardsPerPage;
 
-    const featured = this.filteredStories.filter(s => s.featured);
-    const regular = this.filteredStories.filter(s => !s.featured);
-
-    let html = '';
-
-    // Featured section
-    if (this.hasFeatured && featured.length > 0) {
-      html += '<div class="featured-section">';
-      html += '<div class="featured-header">';
-      html += '<span class="featured-icon">★</span>';
-      html += '<h3>Featured Coverage</h3>';
-      html += '</div>';
-      html += '<div class="news-grid">';
-      featured.forEach(story => {
-        html += this.renderCard(story, true);
-      });
-      html += '</div>';
-      html += '</div>';
-    }
-
-    // Stats and filters bar
-    html += '<div class="news-controls">';
-    html += `<div class="news-stats">${this.filteredStories.length} stories found</div>`;
-    
-    if (this.filterTypes.length > 0) {
-      html += '<div class="news-filters">';
-      html += '<button class="filter-btn active" data-filter="all">All</button>';
-      this.filterTypes.forEach(type => {
-        html += `<button class="filter-btn" data-filter="${type}">${this.capitalize(type)}</button>`;
-      });
-      html += '</div>';
-    }
-    html += '</div>';
-
-    // Regular stories grid with pagination
-    const startIdx = (this.currentPage - 1) * this.cardsPerPage;
-    const endIdx = startIdx + this.cardsPerPage;
-    const paginated = regular.slice(startIdx, endIdx);
-
-    html += '<div class="news-grid" role="list">';
-    if (paginated.length > 0) {
-      paginated.forEach(story => {
-        html += this.renderCard(story, false);
-      });
-    } else if (regular.length === 0 && featured.length === 0) {
-      html += '<div class="no-stories">No stories found</div>';
-    }
-    html += '</div>';
-
-    // Pagination
-    const totalPages = Math.ceil(regular.length / this.cardsPerPage);
-    if (totalPages > 1) {
-      html += this.renderPagination(totalPages);
-    }
-
-    container.innerHTML = html;
-    this.attachEventListeners();
-  }
-
-  renderPagination(totalPages) {
-    let html = '<div class="pagination">';
-    
-    html += `<button class="pagination-btn pagination-prev" ${this.currentPage === 1 ? 'disabled' : ''}>← Previous</button>`;
-
-    for (let i = 1; i <= Math.min(totalPages, 7); i++) {
-      const activeClass = i === this.currentPage ? ' active' : '';
-      html += `<button class="pagination-btn pagination-page${activeClass}" data-page="${i}">${i}</button>`;
-    }
-
-    if (totalPages > 7) {
-      html += '<span class="pagination-info">...</span>';
-      html += `<button class="pagination-btn pagination-page" data-page="${totalPages}">${totalPages}</button>`;
-    }
-
-    html += `<span class="pagination-info">Page ${this.currentPage} of ${totalPages}</span>`;
-    html += `<button class="pagination-btn pagination-next" ${this.currentPage === totalPages ? 'disabled' : ''}>Next →</button>`;
-
-    html += '</div>';
-    return html;
-  }
-
-  attachEventListeners() {
-    // Filter buttons
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        const filter = e.target.getAttribute('data-filter');
-        this.applyFilter(filter, e.target);
-      });
+    this.root.querySelectorAll('.filter-btn').forEach(btn => {
+      const active = btn.dataset.filter === state.filter;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active);
     });
+    this.root.querySelector('.news-count').textContent = `${items.length} ${config.noun}` +
+      (cards.length < items.length ? ` in ${cards.length} groups` : '');
+    this.root.querySelector('.news-grid').innerHTML =
+      cards.slice(start, start + config.cardsPerPage).map(c => config.renderCard(c[0], c.slice(1))).join('') ||
+      `<div class="no-stories">No ${NewsFeed.escapeHtml(config.noun)} match. Try a different search or filter.</div>`;
+    this.root.querySelector('.pagination').innerHTML = pages > 1 ? this.pagination(pages) : '';
+  }
 
-    // Pagination buttons
-    const prevBtn = document.querySelector('.pagination-prev');
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => this.previousPage());
+  pagination(pages) {
+    const page = this.state.page;
+    const btn = (label, target, extra) =>
+      `<button type="button" class="pagination-btn${target === page && !extra ? ' active' : ''}" data-page="${target}" ${extra || ''}` +
+      `${target === page && !extra ? 'aria-current="page"' : ''}>${label}</button>`;
+    let html = btn('← Previous', page - 1, page === 1 ? 'disabled' : 'data-step');
+    let last = 0;
+    for (let i = 1; i <= pages; i++) {
+      if (i !== 1 && i !== pages && Math.abs(i - page) > 2) continue;
+      if (i - last > 1) html += '<span class="pagination-gap">…</span>';
+      html += btn(i, i);
+      last = i;
     }
-
-    const nextBtn = document.querySelector('.pagination-next');
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => this.nextPage());
-    }
-
-    document.querySelectorAll('.pagination-page').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        const pageNum = parseInt(e.target.getAttribute('data-page'));
-        this.goToPage(pageNum);
-      });
-    });
+    return html + btn('Next →', page + 1, page === pages ? 'disabled' : 'data-step');
   }
 
-  applyFilter(filterValue, clickedBtn) {
-    if (filterValue === 'all') {
-      this.filteredStories = [...this.allStories];
-    } else {
-      this.filteredStories = this.allStories.filter(story => {
-        return story[this.filterField] === filterValue;
-      });
-    }
-
-    this.currentPage = 1;
-    this.render();
-
-    // Update active state after re-render
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.classList.remove('active');
-      if (btn.getAttribute('data-filter') === filterValue) {
-        btn.classList.add('active');
-      }
-    });
+  static escapeHtml(text) {
+    return String(text == null ? '' : text).replace(/[&<>"']/g, c =>
+      ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
 
-  goToPage(pageNum) {
-    this.currentPage = pageNum;
-    this.render();
-    this.scrollToTop();
-  }
-
-  nextPage() {
-    const regular = this.filteredStories.filter(s => !s.featured);
-    const totalPages = Math.ceil(regular.length / this.cardsPerPage);
-    if (this.currentPage < totalPages) {
-      this.currentPage++;
-      this.render();
-      this.scrollToTop();
-    }
-  }
-
-  previousPage() {
-    if (this.currentPage > 1) {
-      this.currentPage--;
-      this.render();
-      this.scrollToTop();
-    }
-  }
-
-  scrollToTop() {
-    const container = document.getElementById(this.config.containerId);
-    if (container) {
-      container.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  }
-
-  showNoStories() {
-    const container = document.getElementById(this.config.containerId);
-    if (container) {
-      container.innerHTML = '<div class="no-stories">No media mentions found.</div>';
-    }
-  }
-
-  showError(message) {
-    const container = document.getElementById(this.config.containerId);
-    if (container) {
-      container.innerHTML = `<div class="no-stories">Error loading media feed: ${message}</div>`;
-    }
-  }
-
-  capitalize(str) {
-    if (!str) return '';
-    return str.charAt(0).toUpperCase() + str.slice(1);
-  }
-
-  formatDate(dateStr) {
-    if (!dateStr) return 'Unknown';
-    try {
-      const date = new Date(dateStr);
-      return date.toLocaleDateString('en-US', {
-        year: 'numeric',
-        month: 'short',
-        day: 'numeric'
-      });
-    } catch {
-      return dateStr;
-    }
-  }
-
-  escapeHtml(text) {
-    if (!text) return '';
-    const div = document.createElement('div');
-    div.textContent = text;
-    return div.innerHTML;
-  }
-
-  defaultRenderCard(story, isFeatured = false) {
-    const cardClass = isFeatured ? 'news-card featured' : 'news-card';
-    
-    // Source icon (first letter)
-    const sourceInitial = (story.source || 'N')[0].toUpperCase();
-    const sourceName = this.escapeHtml(story.source || 'Unknown');
-    
-    // Title
-    const title = this.escapeHtml(story.title || 'Untitled');
-    
-    // Topic tags (up to 4)
-    let topicsHTML = '';
-    if (story.topics && story.topics.length > 0) {
-      const topics = Array.isArray(story.topics) ? story.topics : [story.topics];
-      topicsHTML = '<div class="card-topics">';
-      topics.slice(0, 4).forEach(topic => {
-        topicsHTML += `<span class="topic-tag">${this.escapeHtml(topic)}</span>`;
-      });
-      topicsHTML += '</div>';
-    }
-    
-    // Date
-    const formattedDate = this.formatDate(story.date);
-    
-    // Mention type badge
-    const mentionType = story.mention_type || 'referenced';
-    const mentionBadge = `<span class="mention-type-badge mention-type-${mentionType}">${this.capitalize(mentionType)}</span>`;
-    
-    // Article URL
-    const articleUrl = this.escapeHtml(story.url || '#');
-
-    return `
-      <article class="${cardClass}" role="listitem" tabindex="0">
-        <div class="card-header">
-          <div class="card-source">
-            <span class="source-icon">${sourceInitial}</span>
-            <span>${sourceName}</span>
-          </div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">${title}</h3>
-          ${topicsHTML}
-        </div>
-        <div class="card-footer">
-          <span class="card-date">${formattedDate}</span>
-          ${mentionBadge}
-          <a href="${articleUrl}" target="_blank" rel="noopener noreferrer">Read Full Article →</a>
-        </div>
-      </article>
-    `;
+  /* dateOnly: the value is a calendar date stored as midnight UTC, so read it in
+     UTC -- otherwise U.S. visitors see the day before. */
+  static formatDate(value, dateOnly) {
+    const date = new Date(value);
+    if (isNaN(date)) return 'Date unknown';
+    const options = { month: 'short', day: 'numeric', year: 'numeric' };
+    if (dateOnly) options.timeZone = 'UTC';
+    return date.toLocaleDateString('en-US', options);
   }
 }
-
-// Initialize when DOM is ready
-document.addEventListener('DOMContentLoaded', function() {
-  // NewsFeed will be instantiated by inline script in media_index.md
-  console.log('NewsFeed script loaded and ready');
-});

@@ -467,3 +467,92 @@
 .pagination[hidden] {
   display: none !important;
 }
+
+/* OIS News / OIS Research: search row, linked titles, expandable details */
+.news-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.news-search,
+.news-select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border-color, #ccc);
+  border-radius: 4px;
+  background: white;
+  color: #1a1a1a;
+  font-size: 0.95rem;
+}
+
+.news-search {
+  flex: 1 1 240px;
+}
+
+.news-select {
+  flex: 0 1 280px;
+  min-width: 0;
+}
+
+.news-search-row ~ .news-stats {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  width: 100%;
+}
+
+.news-card .card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.news-card .card-title a:hover {
+  color: #2e7d32;
+  text-decoration: underline;
+}
+
+.card-authors {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text-muted, #666);
+}
+
+.card-more {
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.card-more summary {
+  cursor: pointer;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.card-more p {
+  margin: 0.5rem 0 0;
+  line-height: 1.5;
+}
+
+.card-more ul {
+  max-height: 240px;
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  overflow-y: auto;
+}
+
+.card-more li {
+  margin-bottom: 0.4rem;
+  line-height: 1.4;
+}
+
+.card-more li span {
+  color: var(--text-muted, #666);
+}
+
+.dark .card-more summary,
+.dark .news-card .card-title a:hover {
+  color: #81c784;
+}
