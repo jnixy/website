@@ -35,7 +35,7 @@ from datetime import datetime, timedelta, timezone
 from xml.dom import minidom
 
 from feed_llm import get_client, label_batch
-from generate_dog_shooting_tracker import _blocked, _non_us, fetch_google_news, resolve_url
+from generate_dog_shooting_tracker import _blocked, _domain, _non_us, fetch_google_news, resolve_url
 
 RSS_OUTPUT_FILE = 'static/data/police-shooting-news.xml'
 JSON_OUTPUT_FILE = 'static/data/police-shooting-news.json'
@@ -78,6 +78,9 @@ SEARCH_QUERIES = [
     '"Border Patrol" agent shoots OR shot',
 ]
 
+# Post captions, not articles (on top of the dog tracker's blocklist).
+SOCIAL_SITES = ('instagram.com', 'threads.net', 'threads.com', 'bsky.app')
+
 CATEGORIES = ['incident', 'investigation', 'accountability', 'legal', 'research']
 
 SCREEN_SYSTEM = """You screen news headlines for a public tracker of police shootings in the United States, run by a criminologist. You see only the outlet and headline.
@@ -118,7 +121,7 @@ GROUP_PROPS = {'event': {'type': 'string'}}
 
 MERGE_SYSTEM = """A tracker of U.S. police shootings files news stories under event ids. Sometimes one shooting ends up under two ids, for example one naming the city and another the county, or one naming the person shot and another the agency.
 
-For each numbered event, compare its headlines with the events on file. Return `same_as`: the id of a different event on file that is clearly the same shooting (same place and date, or the same person or officer), otherwise "". Different shootings in one city, or by one agency, are not the same event. When unsure, return ""."""
+For each numbered event, compare its headlines with the events on file. Return `same_as`: the id of a different event on file that is clearly the same shooting (same place and date, or the same person or officer), otherwise "". A shared theme or season is not enough: shootings in different cities or on different dates are different events, however alike the people or circumstances. Different shootings in one city, or by one agency, are not the same event. When unsure, return ""."""
 
 MERGE_PROPS = {'same_as': {'type': 'string'}}
 
@@ -150,6 +153,10 @@ def load_json(path, default):
         return default
     with open(path, 'r', encoding='utf-8') as f:
         return json.load(f)
+
+
+def unwanted(url):
+    return _blocked(url) or _non_us(url) or any(d in _domain(url) for d in SOCIAL_SITES)
 
 
 def discover(days):
@@ -356,7 +363,7 @@ def main():
     found = discover(args.days)
     known = {title_key(s['title']) for s in previous} | set(seen)
     fresh = [s for k, s in found.items()
-             if k not in known and (s['needs_decode'] or not (_blocked(s['url']) or _non_us(s['url'])))]
+             if k not in known and (s['needs_decode'] or not unwanted(s['url']))]
     print(f'{len(found)} unique headlines, {len(fresh)} new, {len(pending)} older ones to re-check')
 
     kept, rejected, unjudged = screen(client, fresh + pending)
@@ -372,7 +379,7 @@ def main():
     resolve_links([s for s in stories if s.get('needs_decode')])
     # Publisher domains are only known now, so foreign and blocked ones drop here.
     # (An unresolved link is a news.google.com one, which is fine to publish.)
-    stories = [s for s in stories if s.get('needs_decode') or not (_blocked(s['url']) or _non_us(s['url']))]
+    stories = [s for s in stories if s.get('needs_decode') or not unwanted(s['url'])]
     merged, urls = [], set()
     for s in sorted(stories, key=lambda s: s['date'], reverse=True):
         if s['url'] not in urls:

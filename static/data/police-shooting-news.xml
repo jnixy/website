@@ -5,15 +5,7 @@
     <link>https://jnix.netlify.app/police-shooting-news/</link>
     <description>News coverage of police shootings in the United States</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:59:23 +0000</lastBuildDate>
-    <item>
-      <title>TROUP COUNTY, Ga. - After a suspect was killed in a deputy-involved shooting in Troup County the Georgia Bureau of Investigation began its review process for the incident. Channel 2 Action News was at the scene as the investigation got underway. The Tro</title>
-      <link>https://www.instagram.com/p/DhgHNvmmpCD/</link>
-      <guid isPermaLink="false">https://www.instagram.com/p/DhgHNvmmpCD/</guid>
-      <description>Instagram (investigation)</description>
-      <pubDate>Mon, 28 Dec 2026 18:09:32 +0000</pubDate>
-      <category>investigation</category>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 19:00:42 +0000</lastBuildDate>
     <item>
       <title>JSO reporting officer-involved shooting in Jacksonville's Urban Core</title>
       <link>https://www.firstcoastnews.com/article/news/crime/evergreen-ave-shooting-jacksonville-jso-officer-police/77-9c775c23-bfe5-4901-b724-ae042d5cf0c0</link>
@@ -101,6 +93,14 @@
       <description>AZ Family (incident)</description>
       <pubDate>Mon, 28 Dec 2026 04:19:00 +0000</pubDate>
       <category>incident</category>
+    </item>
+    <item>
+      <title>Family releases Ring camera video of fatal Irving police shooting on Christmas Eve</title>
+      <link>https://www.cbsnews.com/texas/news/ring-camera-video-fatal-irving-police-shooting-christmas-eve-12-27-26/</link>
+      <guid isPermaLink="false">https://www.cbsnews.com/texas/news/ring-camera-video-fatal-irving-police-shooting-christmas-eve-12-27-26/</guid>
+      <description>CBS News (investigation)</description>
+      <pubDate>Mon, 28 Dec 2026 03:59:00 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
       <title>DHS Agents Failed to Aid Many People They Shot—and Left Some to Die</title>
@@ -295,14 +295,6 @@
       <category>incident</category>
     </item>
     <item>
-      <title>Federal Authorities Release Austin Man Shot by ICE Agent</title>
-      <link>https://beritajejaring.co.id/en/federal-release-austin-shooting-victim</link>
-      <guid isPermaLink="false">https://beritajejaring.co.id/en/federal-release-austin-shooting-victim</guid>
-      <description>BeritaJejaring.co.id (investigation)</description>
-      <pubDate>Thu, 24 Dec 2026 03:28:42 +0000</pubDate>
-      <category>investigation</category>
-    </item>
-    <item>
       <title>Police Kill IL Man After Home Invasion, Multiple Fires: Authorities</title>
       <link>https://patch.com/illinois/across-il/police-kill-il-man-after-home-invasion-multiple-fires-authorities</link>
       <guid isPermaLink="false">https://patch.com/illinois/across-il/police-kill-il-man-after-home-invasion-multiple-fires-authorities</guid>
@@ -405,6 +397,14 @@
       <description>WBFF (incident)</description>
       <pubDate>Wed, 23 Dec 2026 19:14:18 +0000</pubDate>
       <category>incident</category>
+    </item>
+    <item>
+      <title>Man killed after allegedly shooting CPD officers identified; COPA to release videos</title>
+      <link>https://www.chicagotribune.com/2026/12/23/man-killed-after-shooting-cpd-officers-identified/</link>
+      <guid isPermaLink="false">https://www.chicagotribune.com/2026/12/23/man-killed-after-shooting-cpd-officers-identified/</guid>
+      <description>Chicago Tribune (investigation)</description>
+      <pubDate>Wed, 23 Dec 2026 19:10:31 +0000</pubDate>
+      <category>investigation</category>
     </item>
   </channel>
 </rss>
