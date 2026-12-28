@@ -82,6 +82,11 @@ EXCLUDED_FILE = "datasets/dog-shootings-excluded.json"  # URLs a human has judge
 OFFICIAL_STAGING_CSV = "datasets/dog-shootings-official-staging.csv"  # hand-entered annual-report rows
 DASHBOARD_JSON = "static/data/dog-shooting-tracker.json"
 PUBLISHED_CSV = "static/data/dog-shootings.csv"
+# Highest id ever assigned. Ids are never reused: deleting a row (a duplicate
+# or false positive) must not hand its id to the next incident, or git history,
+# PR notes and links that cite "row 110" silently change meaning. Observed
+# 2026-12-25: after 108-110 were merged away, a new incident became 110.
+MAX_ID_FILE = "datasets/dog-shootings-max-id.txt"
 
 MODEL = "claude-haiku-4-5"
 # Bump when the classification prompt / schema changes materially, so rows can
@@ -961,6 +966,9 @@ def save_incidents(rows):
         w.writeheader()
         for r in rows:
             w.writerow({k: r.get(k, "") for k in CSV_FIELDS})
+    high = max(max((int(r["id"]) for r in rows), default=0), _stored_max_id())
+    with open(MAX_ID_FILE, "w", encoding="utf-8") as f:
+        f.write(f"{high}\n")
 
 
 def publish_csv_copy():
@@ -1033,8 +1041,16 @@ def add_excluded(urls):
     return added
 
 
+def _stored_max_id():
+    try:
+        with open(MAX_ID_FILE, encoding="utf-8") as f:
+            return int(f.read().strip() or 0)
+    except (OSError, ValueError):
+        return 0
+
+
 def next_id(rows):
-    return max((int(r["id"]) for r in rows), default=0) + 1
+    return max(max((int(r["id"]) for r in rows), default=0), _stored_max_id()) + 1
 
 
 def _freetext(value):
@@ -1661,6 +1677,14 @@ def main():
         st = (fields.get("state") or "").strip().upper()
         if not st:
             print(f"  skip (no state -- unplaceable)  {a['title'][:60]}")
+            continue
+        # A headline-only row that names neither an agency nor a place got its
+        # state from the outlet alone. Syndicated wire copy breaks that: MLive
+        # ran a Hampshire Police (Southampton, England) story as "Police shoot
+        # 'dangerously out of control' dog...", which became MI row 110 on
+        # 2026-12-25. Without body text there is nothing to place it.
+        if not text and not _freetext(fields.get("agency_name")) and not _freetext(fields.get("city")):
+            print(f"  skip (headline-only, no agency or place named)  {a['title'][:60]}")
             continue
         # The classifier is scoped to sworn U.S. officers, but the headline-only
         # path sets `state` from geography without re-checking the country, so a
