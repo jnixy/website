@@ -78,5 +78,13 @@
   {
     "url": "https://www.clickondetroit.com/news/national/2026/11/02/parents-of-1-year-old-fatally-shot-by-police-protest-at-mississippi-attorney-generals-office/",
     "note": "excluded by hand 2026-11-11"
+  },
+  {
+    "url": "https://www.mlive.com/news/2026/12/police-shoot-dangerously-out-of-control-dog-that-mauled-owners-face.html",
+    "note": "excluded by hand 2026-12-28: UK incident (Hampshire Police, Spring Road, Southampton, 2026-12-24) syndicated by MLive; headline-only classify placed it in MI as row 110"
+  },
+  {
+    "url": "https://www.yahoo.com/news/articles/police-shoot-dangerously-control-dog-190013785.html",
+    "note": "excluded by hand 2026-12-28: UK incident (Hampshire Police, Spring Road, Southampton, 2026-12-24) syndicated by MLive; headline-only classify placed it in MI as row 110"
   }
 ]
