@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T16:24:44Z",
+  "generated_at": "2026-12-28T17:21:29Z",
   "source": "Mapping Police Violence (mappingpoliceviolence.org)",
-  "source_last_incident_date": "2026-12-09",
+  "source_last_incident_date": "2026-12-15",
   "scope": "NOTE: Incidents involving a firearm (MPV 'Cause of death' contains Gunshot)",
   "stats": {
-    "total_incidents": 15147,
+    "total_incidents": 15172,
     "current_year": 2026,
     "prior_year": 2025,
-    "as_of_date": "2026-12-07",
+    "as_of_date": "2026-12-14",
     "lag_days": 14,
-    "current_year_to_date": 1047,
-    "prior_year_same_point": 1080
+    "current_year_to_date": 1075,
+    "prior_year_same_point": 1095
   },
   "yearly_counts": [
     {
@@ -47,7 +47,7 @@
     },
     {
       "year": 2021,
-      "count": 1104
+      "count": 1105
     },
     {
       "year": 2022,
@@ -67,7 +67,7 @@
     },
     {
       "year": 2026,
-      "count": 1053
+      "count": 1077
     }
   ],
   "cumulative_trajectory": {
@@ -94,13 +94,13 @@
           272,
           362,
           453,
-          570,
-          644,
-          745,
-          830,
-          930,
-          1010,
-          1104
+          571,
+          645,
+          746,
+          831,
+          931,
+          1011,
+          1105
         ]
       },
       {
@@ -183,9 +183,9 @@
           682,
           782,
           860,
-          946,
-          1033,
-          1053
+          945,
+          1031,
+          1077
         ]
       }
     ]
@@ -253,7 +253,7 @@
         4,
         6,
         4,
-        0,
+        3,
         0,
         0
       ],
@@ -308,7 +308,7 @@
         5,
         2,
         5,
-        0,
+        2,
         0,
         0
       ],
@@ -361,8 +361,8 @@
         4,
         4,
         2,
-        2,
         1,
+        8,
         0,
         0,
         0
@@ -413,11 +413,11 @@
         0,
         5,
         5,
-        3,
+        4,
         2,
         1,
         2,
-        0,
+        2,
         0,
         0,
         0
@@ -467,12 +467,12 @@
         1,
         6,
         4,
-        5,
-        2,
+        4,
+        1,
         2,
         1,
         3,
-        0,
+        6,
         0,
         0,
         0
@@ -520,14 +520,14 @@
         4,
         4,
         3,
-        1,
+        0,
         1,
         2,
         5,
         1,
         3,
         1,
-        0,
+        4,
         0,
         0,
         0
@@ -582,7 +582,7 @@
         1,
         2,
         0,
-        0,
+        3,
         0,
         0,
         0
@@ -642,23 +642,23 @@
   "encounter_breakdown": [
     {
       "label": "Part 1 Violent Crime",
-      "count": 4289
+      "count": 4295
     },
     {
       "label": "Person With A Weapon",
-      "count": 2833
+      "count": 2844
     },
     {
       "label": "Other Non-Violent Offense",
-      "count": 2196
+      "count": 2197
     },
     {
       "label": "Traffic Stop",
-      "count": 1613
+      "count": 1614
     },
     {
       "label": "Domestic Disturbance",
-      "count": 1253
+      "count": 1256
     },
     {
       "label": "Mental Health/Welfare Check",
@@ -666,7 +666,7 @@
     },
     {
       "label": "Not Reported",
-      "count": 978
+      "count": 981
     },
     {
       "label": "Other Crimes Against People",
@@ -680,27 +680,27 @@
   "weapon_breakdown": [
     {
       "label": "Gun",
-      "count": 7978
+      "count": 7986
     },
     {
       "label": "Edged Weapon",
-      "count": 2603
+      "count": 2613
     },
     {
       "label": "Unknown Weapon",
-      "count": 1453
+      "count": 1452
     },
     {
       "label": "Unarmed",
-      "count": 1343
+      "count": 1348
     },
     {
       "label": "Other",
-      "count": 772
+      "count": 774
     },
     {
       "label": "Vehicle",
-      "count": 770
+      "count": 772
     },
     {
       "label": "Replica",
@@ -708,7 +708,7 @@
     },
     {
       "label": "Gun,Vehicle",
-      "count": 42
+      "count": 41
     }
   ],
   "disparity_rates": [
@@ -717,7 +717,7 @@
       "count": 93,
       "population": 622018,
       "rate_per_100k": 14.95,
-      "disparity_vs_white": 4.06
+      "disparity_vs_white": 4.05
     },
     {
       "race": "Native American",
@@ -728,28 +728,28 @@
     },
     {
       "race": "Black",
-      "count": 3836,
+      "count": 3840,
       "population": 39940338,
-      "rate_per_100k": 9.6,
+      "rate_per_100k": 9.61,
       "disparity_vs_white": 2.61
     },
     {
       "race": "Hispanic",
-      "count": 2761,
+      "count": 2766,
       "population": 62080044,
-      "rate_per_100k": 4.45,
+      "rate_per_100k": 4.46,
       "disparity_vs_white": 1.21
     },
     {
       "race": "White",
-      "count": 7062,
+      "count": 7069,
       "population": 191697647,
-      "rate_per_100k": 3.68,
+      "rate_per_100k": 3.69,
       "disparity_vs_white": 1.0
     },
     {
       "race": "Asian",
-      "count": 243,
+      "count": 244,
       "population": 19618719,
       "rate_per_100k": 1.24,
       "disparity_vs_white": 0.34
@@ -1058,10 +1058,10 @@
           5,
           8,
           10,
-          11
+          12
         ],
-        "total": 95,
-        "rate_per_million": 129.54,
+        "total": 96,
+        "rate_per_million": 130.9,
         "trend_pct_per_year": 5.5,
         "ci_low": -1.1,
         "ci_high": 12.6,
@@ -1148,10 +1148,10 @@
           50,
           47,
           56,
-          46
+          45
         ],
-        "total": 670,
-        "rate_per_million": 93.69,
+        "total": 669,
+        "rate_per_million": 93.55,
         "trend_pct_per_year": 1.0,
         "ci_low": -1.8,
         "ci_high": 3.8,
@@ -1178,10 +1178,10 @@
           137,
           115,
           128,
-          105
+          109
         ],
-        "total": 2049,
-        "rate_per_million": 51.82,
+        "total": 2053,
+        "rate_per_million": 51.92,
         "trend_pct_per_year": -2.9,
         "ci_low": -4.5,
         "ci_high": -1.3,
@@ -1328,10 +1328,10 @@
           84,
           81,
           102,
-          80
+          81
         ],
-        "total": 1063,
-        "rate_per_million": 49.35,
+        "total": 1064,
+        "rate_per_million": 49.4,
         "trend_pct_per_year": 1.5,
         "ci_low": -1.7,
         "ci_high": 4.7,
@@ -1358,10 +1358,10 @@
           49,
           43,
           38,
-          45
+          46
         ],
-        "total": 567,
-        "rate_per_million": 52.93,
+        "total": 568,
+        "rate_per_million": 53.03,
         "trend_pct_per_year": 4.4,
         "ci_low": 0.9,
         "ci_high": 7.9,
@@ -1658,10 +1658,10 @@
           7,
           10,
           12,
-          14
+          15
         ],
-        "total": 204,
-        "rate_per_million": 33.02,
+        "total": 205,
+        "rate_per_million": 33.19,
         "trend_pct_per_year": -4.9,
         "ci_low": -8.9,
         "ci_high": -0.7,
@@ -1718,10 +1718,10 @@
           30,
           21,
           24,
-          20
+          21
         ],
-        "total": 276,
-        "rate_per_million": 27.39,
+        "total": 277,
+        "rate_per_million": 27.49,
         "trend_pct_per_year": 4.4,
         "ci_low": 0.6,
         "ci_high": 8.4,
@@ -1778,10 +1778,10 @@
           28,
           32,
           33,
-          21
+          23
         ],
-        "total": 392,
-        "rate_per_million": 63.69,
+        "total": 394,
+        "rate_per_million": 64.01,
         "trend_pct_per_year": 2.5,
         "ci_low": -0.6,
         "ci_high": 5.7,
@@ -2013,22 +2013,22 @@
           21,
           19,
           19,
-          27,
+          28,
           29,
           23,
           27,
           26,
-          27
+          30
         ],
-        "total": 315,
-        "rate_per_million": 148.76,
+        "total": 319,
+        "rate_per_million": 150.65,
         "trend_pct_per_year": 3.8,
         "ci_low": 0.2,
-        "ci_high": 7.4,
-        "p_value": 0.0401,
+        "ci_high": 7.5,
+        "p_value": 0.0382,
         "significant": true,
-        "beta0": -71.306227,
-        "beta1": 0.036847
+        "beta0": -72.053206,
+        "beta1": 0.037219
       },
       {
         "state": "NV",
@@ -2048,10 +2048,10 @@
           19,
           20,
           14,
-          14
+          15
         ],
-        "total": 243,
-        "rate_per_million": 78.27,
+        "total": 244,
+        "rate_per_million": 78.59,
         "trend_pct_per_year": 0.4,
         "ci_low": -4.2,
         "ci_high": 5.2,
@@ -2108,10 +2108,10 @@
           30,
           46,
           29,
-          28
+          29
         ],
-        "total": 425,
-        "rate_per_million": 36.02,
+        "total": 426,
+        "rate_per_million": 36.1,
         "trend_pct_per_year": 2.5,
         "ci_low": -0.7,
         "ci_high": 5.8,
@@ -2138,10 +2138,10 @@
           27,
           18,
           30,
-          27
+          29
         ],
-        "total": 377,
-        "rate_per_million": 95.22,
+        "total": 379,
+        "rate_per_million": 95.72,
         "trend_pct_per_year": -0.3,
         "ci_low": -3.8,
         "ci_high": 3.4,
@@ -2168,10 +2168,10 @@
           19,
           18,
           10,
-          12
+          13
         ],
-        "total": 220,
-        "rate_per_million": 51.92,
+        "total": 221,
+        "rate_per_million": 52.16,
         "trend_pct_per_year": 1.9,
         "ci_low": -2.1,
         "ci_high": 6.2,
@@ -2318,10 +2318,10 @@
           39,
           38,
           36,
-          36
+          35
         ],
-        "total": 418,
-        "rate_per_million": 60.48,
+        "total": 417,
+        "rate_per_million": 60.34,
         "trend_pct_per_year": 5.3,
         "ci_low": 2.2,
         "ci_high": 8.6,
@@ -2348,10 +2348,10 @@
           128,
           146,
           107,
-          106
+          111
         ],
-        "total": 1479,
-        "rate_per_million": 50.75,
+        "total": 1484,
+        "rate_per_million": 50.92,
         "trend_pct_per_year": 3.0,
         "ci_low": 0.8,
         "ci_high": 5.4,
@@ -2378,10 +2378,10 @@
           20,
           18,
           14,
-          14
+          15
         ],
-        "total": 185,
-        "rate_per_million": 56.55,
+        "total": 186,
+        "rate_per_million": 56.85,
         "trend_pct_per_year": 4.4,
         "ci_low": -1.6,
         "ci_high": 10.7,
@@ -2468,10 +2468,10 @@
           23,
           32,
           21,
-          26
+          27
         ],
-        "total": 392,
-        "rate_per_million": 50.87,
+        "total": 393,
+        "rate_per_million": 51.0,
         "trend_pct_per_year": -0.1,
         "ci_low": -5.1,
         "ci_high": 5.1,
@@ -2583,7 +2583,7 @@
     },
     {
       "label": "Los Angeles County Sheriff's Department",
-      "count": 173
+      "count": 174
     },
     {
       "label": "New York City Police Department",
@@ -2603,7 +2603,7 @@
     },
     {
       "label": "Las Vegas Metro Police Department",
-      "count": 106
+      "count": 107
     },
     {
       "label": "Chicago Police Department",
@@ -2627,11 +2627,11 @@
     },
     {
       "label": "California Highway Patrol",
-      "count": 75
+      "count": 76
     },
     {
       "label": "Riverside County Sheriff's Office",
-      "count": 72
+      "count": 73
     }
   ]
 }
