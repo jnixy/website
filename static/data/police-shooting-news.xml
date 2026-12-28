@@ -1,410 +1,410 @@
 <?xml version="1.0" ?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss version="2.0">
   <channel>
     <title>U.S. Police Shooting News Tracker</title>
     <link>https://jnix.netlify.app/police-shooting-news/</link>
-    <description>Automated news aggregation tracking police-involved shootings in the United States</description>
+    <description>News coverage of police shootings in the United States</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:15:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:00:42 +0000</lastBuildDate>
     <item>
-      <title>Man shot by ICE officer remains hospitalized as lawyers seek immigration file</title>
-      <link>https://komonews.com/news/nation-world/man-shot-by-ice-officer-remains-hospitalized-as-lawyers-seek-immigration-file</link>
-      <description/>
-      <pubDate>Tue, 22 Dec 2026 01:15:00 +0000</pubDate>
+      <title>JSO reporting officer-involved shooting in Jacksonville's Urban Core</title>
+      <link>https://www.firstcoastnews.com/article/news/crime/evergreen-ave-shooting-jacksonville-jso-officer-police/77-9c775c23-bfe5-4901-b724-ae042d5cf0c0</link>
+      <guid isPermaLink="false">https://www.firstcoastnews.com/article/news/crime/evergreen-ave-shooting-jacksonville-jso-officer-police/77-9c775c23-bfe5-4901-b724-ae042d5cf0c0</guid>
+      <description>firstcoastnews.com (incident)</description>
+      <pubDate>Mon, 28 Dec 2026 17:43:00 +0000</pubDate>
       <category>incident</category>
-      <source>komonews.com</source>
     </item>
     <item>
-      <title>Spokane City Council approves $5 million settlement in fatal police shooting</title>
-      <link>https://kxly920.com/2026/12/16/spokane-city-council-approves-5-million-settlement-in-fatal-police-shooting/</link>
-      <description/>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>kxly920.com</source>
+      <title>LIVE: JSO gives update on officer-involved shooting on Evergreen Avenue</title>
+      <link>https://www.news4jax.com/news/local/2026/12/28/jso-responding-to-officer-involved-shooting-on-evergreen-avenue/</link>
+      <guid isPermaLink="false">https://www.news4jax.com/news/local/2026/12/28/jso-responding-to-officer-involved-shooting-on-evergreen-avenue/</guid>
+      <description>News4JAX (investigation)</description>
+      <pubDate>Mon, 28 Dec 2026 17:41:17 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
-      <title>Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault</title>
-      <link>https://www.kten.com/venezuelan-delivery-driver-shot-by-ice-officer-in-texas-pleads-guilty-to-assault/article_87dede9f-9536-5c5d-a619-36435dc43ffe.html</link>
-      <description/>
-      <pubDate>Wed, 16 Dec 2026 21:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>kten.com</source>
+      <title>BWC: Man approaches stabbing victim with knife before fatal OIS</title>
+      <link>https://www.police1.com/body-camera/bwc-man-approaches-stabbing-victim-with-knife-before-fatal-ois</link>
+      <guid isPermaLink="false">https://www.police1.com/body-camera/bwc-man-approaches-stabbing-victim-with-knife-before-fatal-ois</guid>
+      <description>Police1 (investigation)</description>
+      <pubDate>Mon, 28 Dec 2026 16:44:15 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
-      <title>Burns police officer shoots , kills woman after confrontation</title>
-      <link>https://katu.com/news/local/burns-police-officer-shoots-kills-woman-after-confrontation</link>
-      <description/>
-      <pubDate>Wed, 16 Dec 2026 07:30:00 +0000</pubDate>
+      <title>Bullet-riddled car seen at site of Douglas deputy shooting</title>
+      <link>https://www.fox5atlanta.com/video/fmc-ee8ge4eimpoa67g5</link>
+      <guid isPermaLink="false">https://www.fox5atlanta.com/video/fmc-ee8ge4eimpoa67g5</guid>
+      <description>FOX 5 Atlanta (incident)</description>
+      <pubDate>Mon, 28 Dec 2026 16:31:40 +0000</pubDate>
       <category>incident</category>
-      <source>katu.com</source>
     </item>
     <item>
-      <title>Man shot by ICE officer in San Antonio in critical condition – NBC 5 Dallas - Fort Worth</title>
-      <link>https://www.nbcdfw.com/news/national-international/man-shot-by-ice-officer-critical-condition-san-antonio/4114738/</link>
-      <description/>
-      <pubDate>Sun, 06 Dec 2026 04:15:00 +0000</pubDate>
+      <title>Suspect killed in officer-involved shooting in Dallas after police chase from Irving</title>
+      <link>https://www.nbcdfw.com/news/local/suspect-killed-in-officer-involved-shooting-in-dallas-after-police-chase-from-irving/4122331/</link>
+      <guid isPermaLink="false">https://www.nbcdfw.com/news/local/suspect-killed-in-officer-involved-shooting-in-dallas-after-police-chase-from-irving/4122331/</guid>
+      <description>NBC 5 Dallas-Fort Worth (incident)</description>
+      <pubDate>Mon, 28 Dec 2026 15:05:50 +0000</pubDate>
       <category>incident</category>
-      <source>nbcdfw.com</source>
     </item>
     <item>
-      <title>Man shot by ICE in San Antonio in critical but stable condition , Hispanic civil rights group says</title>
-      <link>https://www.wmtw.com/article/san-antonio-ice-shooting-honduran-man-critical-condition/74620564</link>
-      <description/>
-      <pubDate>Sat, 05 Dec 2026 21:30:00 +0000</pubDate>
+      <title>Man shot by police on East Fox Street dies</title>
+      <link>https://wsbt.com/news/local/shooting-shots-fired-gunfire-gun-violence-crime-police-investigation-man-killed-charges-dismissed-attempted-murder-criminal-recklessness-east-fox-street-south-bend-mishawaka-st-joseph-county-indiana</link>
+      <guid isPermaLink="false">https://wsbt.com/news/local/shooting-shots-fired-gunfire-gun-violence-crime-police-investigation-man-killed-charges-dismissed-attempted-murder-criminal-recklessness-east-fox-street-south-bend-mishawaka-st-joseph-county-indiana</guid>
+      <description>WSBT (incident)</description>
+      <pubDate>Mon, 28 Dec 2026 14:49:18 +0000</pubDate>
       <category>incident</category>
-      <source>wmtw.com</source>
     </item>
     <item>
-      <title>LAPD Officer Shoots Himself in Leg During Unintentional Discharge at Rampart Patrol Division</title>
-      <link>https://www.officer.com/tactical/firearms/news/55422216/lapd-officer-shoots-himself-in-leg-during-unintentional-discharge-at-rampart-patrol-division</link>
-      <description/>
-      <pubDate>Tue, 01 Dec 2026 20:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>officer.com</source>
+      <title>LACo Seeks Dismissal of Police Shooting Wrongful Death Lawsuit</title>
+      <link>https://mynewsla.com/courts/2026/12/28/laco-seeks-dismissal-of-parents-wrongful-death-lawsuit/</link>
+      <guid isPermaLink="false">https://mynewsla.com/courts/2026/12/28/laco-seeks-dismissal-of-parents-wrongful-death-lawsuit/</guid>
+      <description>MyNewsLA.com (legal)</description>
+      <pubDate>Mon, 28 Dec 2026 14:27:00 +0000</pubDate>
+      <category>legal</category>
     </item>
     <item>
-      <title>Casa Grande Police Shooting Leaves Three Officers Hurt , Suspect Dead</title>
-      <link>https://www.lawofficer.com/casa-grande-police-shooting/</link>
-      <description/>
-      <pubDate>Tue, 01 Dec 2026 03:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>lawofficer.com</source>
+      <title>Property owner mourns fatal Burns Police shooting, denounces threats as state probe continues</title>
+      <link>https://elkhornmediagroup.com/property-owner-mourns-fatal-burns-police-shooting-denounces-threats-as-state-probe-continues/</link>
+      <guid isPermaLink="false">https://elkhornmediagroup.com/property-owner-mourns-fatal-burns-police-shooting-denounces-threats-as-state-probe-continues/</guid>
+      <description>Elkhorn Media Group (accountability)</description>
+      <pubDate>Mon, 28 Dec 2026 14:13:58 +0000</pubDate>
+      <category>accountability</category>
     </item>
     <item>
-      <title>LAPD officer shoots self in  unintentional discharge  inside commander office</title>
-      <link>https://www.latimes.com/california/story/2026-11-30/lapd-unintentional-shooting-self</link>
-      <description/>
-      <pubDate>Mon, 30 Nov 2026 21:45:00 +0000</pubDate>
-      <category>incident</category>
-      <source>latimes.com</source>
+      <title>ICE agents shot 3 people in Texas this year. Here’s where the cases stand.</title>
+      <link>https://www.houstonchronicle.com/news/houston-texas/immigration/article/ice-violence-shooting-detention-22569552.php</link>
+      <guid isPermaLink="false">https://www.houstonchronicle.com/news/houston-texas/immigration/article/ice-violence-shooting-detention-22569552.php</guid>
+      <description>Houston Chronicle (investigation)</description>
+      <pubDate>Mon, 28 Dec 2026 12:09:36 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
-      <title>Suspect dead , officer shot after pursuit in Antioch , California</title>
-      <link>https://bnonews.com/index.php/2026/11/suspect-dead-officer-shot-after-pursuit-in-antioch-california/</link>
-      <description/>
-      <pubDate>Mon, 30 Nov 2026 02:30:00 +0000</pubDate>
+      <title>Suspect shot, killed during officer involved shooting, no deputies wounded</title>
+      <link>https://www.wsbtv.com/news/local/suspect-shot-killed-during-officer-involved-shooting-no-deputies-wounded/CJK5XLSUD5GU5IATB666CCJP3Y/</link>
+      <guid isPermaLink="false">https://www.wsbtv.com/news/local/suspect-shot-killed-during-officer-involved-shooting-no-deputies-wounded/CJK5XLSUD5GU5IATB666CCJP3Y/</guid>
+      <description>WSB-TV (incident)</description>
+      <pubDate>Mon, 28 Dec 2026 04:37:00 +0000</pubDate>
       <category>incident</category>
-      <source>bnonews.com</source>
     </item>
     <item>
-      <title>Police officer shot at train station in Midtown Atlanta , MARTA says</title>
-      <link>https://www.ajc.com/news/2026/11/police-officer-shot-at-train-station-in-midtown-atlanta-marta-says/</link>
-      <description/>
-      <pubDate>Mon, 30 Nov 2026 01:30:00 +0000</pubDate>
+      <title>Armed woman shot by officers after family fight call in Glendale</title>
+      <link>https://www.azfamily.com/2026/12/28/suspect-custody-after-police-shooting-glendale/</link>
+      <guid isPermaLink="false">https://www.azfamily.com/2026/12/28/suspect-custody-after-police-shooting-glendale/</guid>
+      <description>AZ Family (incident)</description>
+      <pubDate>Mon, 28 Dec 2026 04:19:00 +0000</pubDate>
       <category>incident</category>
-      <source>ajc.com</source>
     </item>
     <item>
-      <title>CHP Officer Shot Multiple Times , Suspect Dead Following Stolen Vehicle Pursuit In Antioch</title>
-      <link>https://www.claycord.com/2026/11/29/chp-officer-shot-multiple-times-suspect-dead-following-stolen-vehicle-pursuit-in-antioch/</link>
-      <description/>
-      <pubDate>Sun, 29 Nov 2026 20:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>claycord.com</source>
+      <title>Family releases Ring camera video of fatal Irving police shooting on Christmas Eve</title>
+      <link>https://www.cbsnews.com/texas/news/ring-camera-video-fatal-irving-police-shooting-christmas-eve-12-27-26/</link>
+      <guid isPermaLink="false">https://www.cbsnews.com/texas/news/ring-camera-video-fatal-irving-police-shooting-christmas-eve-12-27-26/</guid>
+      <description>CBS News (investigation)</description>
+      <pubDate>Mon, 28 Dec 2026 03:59:00 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
-      <title>Georgia honor student Tyrie Howse to be laid to rest weeks after being fatally shot by police</title>
-      <link>https://thegrio.com/2026/11/28/tyrie-howse-funeral-details/</link>
-      <description/>
-      <pubDate>Sat, 28 Nov 2026 16:45:00 +0000</pubDate>
-      <category>incident</category>
-      <source>thegrio.com</source>
+      <title>DHS Agents Failed to Aid Many People They Shot—and Left Some to Die</title>
+      <link>https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b</link>
+      <guid isPermaLink="false">https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b</guid>
+      <description>WSJ (research)</description>
+      <pubDate>Mon, 28 Dec 2026 02:00:58 +0000</pubDate>
+      <category>research</category>
     </item>
     <item>
-      <title>Man armed with knife shot by police in Sterling Heights</title>
-      <link>https://www.clickondetroit.com/news/local/2026/11/26/man-injured-after-police-shooting-in-sterling-heights/</link>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 19:45:00 +0000</pubDate>
-      <category>incident</category>
-      <source>clickondetroit.com</source>
+      <title>DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database.</title>
+      <link>https://www.wsj.com/articles/immigration-killings-database-9b1a5e0f</link>
+      <guid isPermaLink="false">https://www.wsj.com/articles/immigration-killings-database-9b1a5e0f</guid>
+      <description>WSJ (research)</description>
+      <pubDate>Mon, 28 Dec 2026 01:45:00 +0000</pubDate>
+      <category>research</category>
     </item>
     <item>
-      <title>SFPD : Suspect in custody after police shooting</title>
-      <link>https://www.kob.com/new-mexico/sfpd-suspect-in-custody-after-police-shooting/</link>
-      <description/>
-      <pubDate>Wed, 25 Nov 2026 05:45:00 +0000</pubDate>
+      <title>Troup County deputies shoot, kill armed robbery suspect after chase, officials say</title>
+      <link>https://www.11alive.com/article/news/crime/troup-county-deputies-shoot-kill-armed-robbery-suspect-hamilton-road-lagrange/85-17307051-2ec9-4e39-ad34-0b87b75bbae7</link>
+      <guid isPermaLink="false">https://www.11alive.com/article/news/crime/troup-county-deputies-shoot-kill-armed-robbery-suspect-hamilton-road-lagrange/85-17307051-2ec9-4e39-ad34-0b87b75bbae7</guid>
+      <description>11Alive.com (incident)</description>
+      <pubDate>Sun, 27 Dec 2026 23:45:00 +0000</pubDate>
       <category>incident</category>
-      <source>kob.com</source>
     </item>
     <item>
-      <title>SHOCK : Raytown Police Officer Shot &amp; Killed Serving Warrant</title>
-      <link>https://www.tonyskansascity.com/2026/11/shock-raytown-police-officer-shot.html</link>
-      <description/>
-      <pubDate>Wed, 25 Nov 2026 03:30:00 +0000</pubDate>
+      <title>A woman was fatally shot in Oregon. Police say there is video evidence</title>
+      <link>https://www.usatoday.com/story/news/nation/2026/12/27/oregon-police-shooting-katherine-timmerman-video-evidence/93389329007/</link>
+      <guid isPermaLink="false">https://www.usatoday.com/story/news/nation/2026/12/27/oregon-police-shooting-katherine-timmerman-video-evidence/93389329007/</guid>
+      <description>USA Today (incident)</description>
+      <pubDate>Sun, 27 Dec 2026 23:12:00 +0000</pubDate>
       <category>incident</category>
-      <source>tonyskansascity.com</source>
     </item>
     <item>
-      <title>Police officer shot , killed in Kansas City suburb</title>
-      <link>https://greatbendpost.com/posts/aa6b78d4-ba49-4b01-be9b-8041bdf4e84f</link>
-      <description/>
-      <pubDate>Wed, 25 Nov 2026 02:45:00 +0000</pubDate>
+      <title>Fair Oaks Ranch police shoot man who allegedly pulled out pickaxe, city says</title>
+      <link>https://www.ksat.com/news/local/2026/12/27/fair-oaks-ranch-police-shoot-man-who-pulled-out-pickaxe-city-says/</link>
+      <guid isPermaLink="false">https://www.ksat.com/news/local/2026/12/27/fair-oaks-ranch-police-shoot-man-who-pulled-out-pickaxe-city-says/</guid>
+      <description>KSAT (incident)</description>
+      <pubDate>Sun, 27 Dec 2026 22:47:58 +0000</pubDate>
       <category>incident</category>
-      <source>greatbendpost.com</source>
     </item>
     <item>
-      <title>Tribal officer shoots suspect during fight in northwest North Dakota</title>
-      <link>https://www.inforum.com/news/north-dakota/tribal-officer-shoots-suspect-during-fight-in-northwest-north-dakota</link>
-      <description/>
-      <pubDate>Wed, 25 Nov 2026 02:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>inforum.com</source>
+      <title>Texas Bill Would Set Standard for Judging Police Use of Force</title>
+      <link>https://www.lawofficer.com/texas-use-of-force-bill/</link>
+      <guid isPermaLink="false">https://www.lawofficer.com/texas-use-of-force-bill/</guid>
+      <description>LawOfficer.com (accountability)</description>
+      <pubDate>Sun, 27 Dec 2026 20:27:02 +0000</pubDate>
+      <category>accountability</category>
     </item>
     <item>
-      <title>Hibbing police shooting detailed in BCA report</title>
-      <link>https://www.mprnews.org/story/2026/11/24/hibbing-police-shooting-detailed-in-bca-report</link>
-      <description/>
-      <pubDate>Wed, 25 Nov 2026 01:45:00 +0000</pubDate>
+      <title>An ICE agent shot him and put him behind bars with the bullet still lodged near his spine… it stayed there for 11 days.</title>
+      <link>https://www.ms.now/the-assignment/watch/an-ice-agent-shot-him-and-put-him-behind-bars-with-the-bullet-still-lodged-near-his-spine-it-stayed-there-for-11-days-2525182531737</link>
+      <guid isPermaLink="false">https://www.ms.now/the-assignment/watch/an-ice-agent-shot-him-and-put-him-behind-bars-with-the-bullet-still-lodged-near-his-spine-it-stayed-there-for-11-days-2525182531737</guid>
+      <description>MS NOW (incident)</description>
+      <pubDate>Sun, 27 Dec 2026 19:13:13 +0000</pubDate>
       <category>incident</category>
-      <source>mprnews.org</source>
     </item>
     <item>
-      <title>Man fatally shot by police following alleged road rage in Alamogordo</title>
-      <link>https://lufkindailynews.com/news_reuters/state/man-fatally-shot-by-police-following-alleged-road-rage-in-alamogordo/article_0b53de00-5240-56e4-9e07-892c2bebdae5.html</link>
-      <description/>
-      <pubDate>Wed, 25 Nov 2026 00:45:00 +0000</pubDate>
+      <title>Suspect shot by police after 2 people stabbed at Taylor gas station</title>
+      <link>https://www.wxyz.com/news/region/wayne-county/suspect-shot-by-police-after-multiple-people-stabbed-at-taylor-gas-station</link>
+      <guid isPermaLink="false">https://www.wxyz.com/news/region/wayne-county/suspect-shot-by-police-after-multiple-people-stabbed-at-taylor-gas-station</guid>
+      <description>WXYZ 7 News Detroit (incident)</description>
+      <pubDate>Sun, 27 Dec 2026 15:14:00 +0000</pubDate>
       <category>incident</category>
-      <source>lufkindailynews.com</source>
     </item>
     <item>
-      <title>Off - duty NYPD officer shoots at girlfriend , then himself in Bronx : sources</title>
-      <link>https://abc7ny.com/post/off-duty-nypd-officer-shoots-girlfriend-himself-bronx-sources/20067043/</link>
-      <description/>
-      <pubDate>Sun, 22 Nov 2026 20:30:00 +0000</pubDate>
+      <title>Family remembers Irving man fatally shot by police during mental health call</title>
+      <link>https://www.cbsnews.com/texas/news/irving-police-shooting-sterling-marks-christmas-eve-december-2026/</link>
+      <guid isPermaLink="false">https://www.cbsnews.com/texas/news/irving-police-shooting-sterling-marks-christmas-eve-december-2026/</guid>
+      <description>CBS News (incident)</description>
+      <pubDate>Sun, 27 Dec 2026 05:25:00 +0000</pubDate>
       <category>incident</category>
-      <source>abc7ny.com</source>
     </item>
     <item>
-      <title>Man killed in Lexington police shooting identified , KSP investigating</title>
-      <link>https://www.wkyt.com/2026/11/21/man-killed-lexington-police-shooting-identified-ksp-investigating/</link>
-      <description/>
-      <pubDate>Sat, 21 Nov 2026 16:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>wkyt.com</source>
+      <title>Mother honors son, Quintonio LeGrier, fatally shot by Chicago police officer in 2015</title>
+      <link>https://www.cbsnews.com/chicago/news/vigil-held-quintonio-legrier/</link>
+      <guid isPermaLink="false">https://www.cbsnews.com/chicago/news/vigil-held-quintonio-legrier/</guid>
+      <description>CBS News (accountability)</description>
+      <pubDate>Sun, 27 Dec 2026 04:41:00 +0000</pubDate>
+      <category>accountability</category>
     </item>
     <item>
-      <title>Madison police shooting : No charges for officers , officials react</title>
-      <link>https://www.fox6now.com/news/madison-police-shooting-no-charges-statements</link>
-      <description/>
-      <pubDate>Fri, 20 Nov 2026 01:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>fox6now.com</source>
+      <title>DC family demands answers about deadly police encounter</title>
+      <link>https://www.nbcwashington.com/news/local/dc-family-demands-answers-in-deadly-police-shooting/4200161/</link>
+      <guid isPermaLink="false">https://www.nbcwashington.com/news/local/dc-family-demands-answers-in-deadly-police-shooting/4200161/</guid>
+      <description>NBC4 Washington (investigation)</description>
+      <pubDate>Sun, 27 Dec 2026 00:13:33 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
-      <title>SIIR completes investigation into fatal 2024 Spokane police shooting</title>
-      <link>https://www.kxly.com/news/siir-completes-investigation-into-fatal-2024-spokane-police-shooting/article_3cf5bf1c-e657-47e4-b598-dc70bcfef9c5.html</link>
-      <description/>
-      <pubDate>Fri, 20 Nov 2026 01:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>kxly.com</source>
+      <title>DC family demands answers in deadly police shooting</title>
+      <link>https://www.nbcwashington.com/video/news/local/dc-family-demands-answers-in-deadly-police-shooting/4200146/</link>
+      <guid isPermaLink="false">https://www.nbcwashington.com/video/news/local/dc-family-demands-answers-in-deadly-police-shooting/4200146/</guid>
+      <description>NBC4 Washington (accountability)</description>
+      <pubDate>Sat, 26 Dec 2026 23:09:25 +0000</pubDate>
+      <category>accountability</category>
     </item>
     <item>
-      <title>Madison police shooting : No charges for officer in Corey Ruiz death</title>
-      <link>https://www.fox5atlanta.com/news/madison-police-shooting-no-charges-officer-corey-ruizs-death</link>
-      <description/>
-      <pubDate>Fri, 20 Nov 2026 00:45:00 +0000</pubDate>
-      <category>incident</category>
-      <source>fox5atlanta.com</source>
+      <title>Davidson community begins to heal after Christmas Eve officer-involved shooting</title>
+      <link>https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/davidson/davidson-community-begins-to-heal-after-christmas-eve-officer-involved-shooting/</link>
+      <guid isPermaLink="false">https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/davidson/davidson-community-begins-to-heal-after-christmas-eve-officer-involved-shooting/</guid>
+      <description>Queen City News (accountability)</description>
+      <pubDate>Sat, 26 Dec 2026 22:53:23 +0000</pubDate>
+      <category>accountability</category>
     </item>
     <item>
-      <title>Madison police shooting of Ruiz : No charges filed</title>
-      <link>https://www.wisn.com/article/wisconsin-madison-police-shooting-ruiz-no-charges/74477796</link>
-      <description/>
-      <pubDate>Fri, 20 Nov 2026 00:15:00 +0000</pubDate>
+      <title>Woman injured in Decatur officer-involved shooting</title>
+      <link>https://www.wcmessenger.com/articles/woman-injured-in-decatur-officer-involved-shooting/</link>
+      <guid isPermaLink="false">https://www.wcmessenger.com/articles/woman-injured-in-decatur-officer-involved-shooting/</guid>
+      <description>Wise County Messenger (incident)</description>
+      <pubDate>Sat, 26 Dec 2026 17:39:34 +0000</pubDate>
       <category>incident</category>
-      <source>wisn.com</source>
     </item>
     <item>
-      <title>Johnston police shooting : Officer who shot man during stop identified</title>
-      <link>https://www.kcci.com/article/johnston-iowa-police-shooting-sean-lewis-clements-officers-identified-ethan-meng/74476850</link>
-      <description/>
-      <pubDate>Thu, 19 Nov 2026 19:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>kcci.com</source>
+      <title>Dramatic bodycam captures California cop fatally shooting armed suspect after eight minute chase</title>
+      <link>https://nypost.com/2026/12/26/us-news/california-cop-fatally-shoots-armed-suspect-after-high-speed-chase-ends-in-dramatic-crash-caught-on-bodycam/</link>
+      <guid isPermaLink="false">https://nypost.com/2026/12/26/us-news/california-cop-fatally-shoots-armed-suspect-after-high-speed-chase-ends-in-dramatic-crash-caught-on-bodycam/</guid>
+      <description>New York Post (investigation)</description>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
-      <title>Man suspected of killing wife dies after police shooting ; records show pending sexual - assault case</title>
-      <link>https://www.ksat.com/news/local/2026/11/17/man-suspected-of-killing-wife-dies-after-police-shooting-records-show-pending-sexual-assault-case/</link>
-      <description/>
-      <pubDate>Wed, 18 Nov 2026 01:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>ksat.com</source>
+      <title>Minnesota prosecutors have charged 3 immigration agents with crimes. What happens now?</title>
+      <link>https://news.lee.net/news/nation-world/minnesota-prosecutors-have-charged-3-immigration-agents-with-crimes-what-happens-now/article_ab8a20d7-9e22-4548-97b5-e0ed60f79e77.html</link>
+      <guid isPermaLink="false">https://news.lee.net/news/nation-world/minnesota-prosecutors-have-charged-3-immigration-agents-with-crimes-what-happens-now/article_ab8a20d7-9e22-4548-97b5-e0ed60f79e77.html</guid>
+      <description>Lee News Central (legal)</description>
+      <pubDate>Sat, 26 Dec 2026 12:30:00 +0000</pubDate>
+      <category>legal</category>
     </item>
     <item>
-      <title>  COP crew films New Mexico jaywalking stop that ends in fatal police shooting</title>
-      <link>https://www.fox26houston.com/news/new-mexico-cops-shooting-police</link>
-      <description/>
-      <pubDate>Fri, 13 Nov 2026 18:00:00 +0000</pubDate>
+      <title>Family says mental health struggles preceded fatal officer-involved shooting</title>
+      <link>https://www.ironmountaindailynews.com/news/local-news/2026/12/family-says-mental-health-struggles-preceded-fatal-officer-involved-shooting/</link>
+      <guid isPermaLink="false">https://www.ironmountaindailynews.com/news/local-news/2026/12/family-says-mental-health-struggles-preceded-fatal-officer-involved-shooting/</guid>
+      <description>Iron Mountain Daily News (incident)</description>
+      <pubDate>Sat, 26 Dec 2026 06:56:19 +0000</pubDate>
       <category>incident</category>
-      <source>fox26houston.com</source>
     </item>
     <item>
-      <title>No criminal charges in Mount Shasta police shooting that killed Sonoma County man , California attorney general rules</title>
-      <link>https://www.pressdemocrat.com/2026/11/09/no-charges-in-shasta-amtrak-shooting/</link>
-      <description/>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>pressdemocrat.com</source>
+      <title>Judge orders 2nd evaluation for veteran shot by Toledo police</title>
+      <link>https://www.toledoblade.com/local/courts/2026/12/25/judge-orders-2nd-evaluation-veteran-shot-by-police/stories/20261224111</link>
+      <guid isPermaLink="false">https://www.toledoblade.com/local/courts/2026/12/25/judge-orders-2nd-evaluation-veteran-shot-by-police/stories/20261224111</guid>
+      <description>Toledo Blade (legal)</description>
+      <pubDate>Fri, 25 Dec 2026 17:06:10 +0000</pubDate>
+      <category>legal</category>
     </item>
     <item>
-      <title>Several Casulaties Reported After Shooting In Poland . The Suspect Was Shot By Police . </title>
-      <link>https://www.ibtimes.com/five-killed-krakow-main-market-square-shooting-3809531</link>
-      <description/>
-      <pubDate>Sat, 07 Nov 2026 19:00:00 +0000</pubDate>
+      <title>Laramie County Deputies Shoot Man After Car Chase Ends ‘With Sparks Flying’</title>
+      <link>https://cowboystatedaily.com/2026/12/25/laramie-county-deputies-shoot-man-after-car-chase-ends-with-sparks-flying/</link>
+      <guid isPermaLink="false">https://cowboystatedaily.com/2026/12/25/laramie-county-deputies-shoot-man-after-car-chase-ends-with-sparks-flying/</guid>
+      <description>Cowboy State Daily (incident)</description>
+      <pubDate>Fri, 25 Dec 2026 13:03:00 +0000</pubDate>
       <category>incident</category>
-      <source>ibtimes.com</source>
     </item>
     <item>
-      <title>Spokane County Sheriff Office identifies deputies killed , critically injured in Spangle shooting</title>
-      <link>https://www.khq.com/news/spokane-county-sheriffs-office-identifies-deputies-killed-critically-injured-in-spangle-shooting/article_796eba53-b46a-4bca-88ad-cbc576918b26.html</link>
-      <description/>
-      <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>khq.com</source>
+      <title>Father speaks out after Irving police fatally shoot son during Christmas Eve mental health call</title>
+      <link>https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call</link>
+      <guid isPermaLink="false">https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call</guid>
+      <description>FOX 4 News Dallas-Fort Worth (accountability)</description>
+      <pubDate>Fri, 25 Dec 2026 01:52:03 +0000</pubDate>
+      <category>accountability</category>
     </item>
     <item>
-      <title>Police identify fallen Colorado officer killed in shootout that left suspect dead , 4 injured</title>
-      <link>https://www.fox5atlanta.com/news/police-identify-fallen-colorado-officer-killed-shootout-left-suspect-dead-4-injured</link>
-      <description/>
-      <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
+      <title>A Look Back in Time: Chehalis man arrested after beer found in home; Olympia police shoot ‘parole violator’; Centralia city staff get thank you letters in lieu of reimbursement after presidential visit</title>
+      <link>https://www.chronline.com/stories/a-look-back-in-time-chehalis-man-arrested-after-beer-found-in-home-olympia-police-shoot-parole,413981</link>
+      <guid isPermaLink="false">https://www.chronline.com/stories/a-look-back-in-time-chehalis-man-arrested-after-beer-found-in-home-olympia-police-shoot-parole,413981</guid>
+      <description>The Daily Chronicle (incident)</description>
+      <pubDate>Thu, 24 Dec 2026 22:17:00 +0000</pubDate>
       <category>incident</category>
-      <source>fox5atlanta.com</source>
     </item>
     <item>
-      <title>Osage County deputies shot in November incident honored with prestigious award</title>
-      <link>https://www.wibw.com/2026/11/06/osage-county-deputies-shot-november-incident-honored-with-prestigious-award/</link>
-      <description/>
-      <pubDate>Sat, 07 Nov 2026 01:00:00 +0000</pubDate>
+      <title>State identifies officers who fatally shot gunman who killed 4, one an officer</title>
+      <link>https://www.nj.com/ocean/2026/12/state-identifies-nj-officers-who-fatally-shot-gunman-who-killed-4-one-a-police-officer.html</link>
+      <guid isPermaLink="false">https://www.nj.com/ocean/2026/12/state-identifies-nj-officers-who-fatally-shot-gunman-who-killed-4-one-a-police-officer.html</guid>
+      <description>NJ.com (incident)</description>
+      <pubDate>Thu, 24 Dec 2026 21:20:00 +0000</pubDate>
       <category>incident</category>
-      <source>wibw.com</source>
     </item>
     <item>
-      <title>Officer Killed , 3 Officers And Bystander Wounded In Denver - Area Bus Shootout – 710am KURV</title>
-      <link>https://www.kurv.com/officer-killed-3-officers-and-bystander-wounded-in-denver-area-bus-shootout/</link>
-      <description/>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Florida double homicide: Officer shoots suspect, 1 at large, police say</title>
+      <link>https://www.fox13news.com/news/florida-double-homicide-officer-shooting-suspect-fort-walton-beach-police</link>
+      <guid isPermaLink="false">https://www.fox13news.com/news/florida-double-homicide-officer-shooting-suspect-fort-walton-beach-police</guid>
+      <description>FOX 13 Tampa Bay (incident)</description>
+      <pubDate>Thu, 24 Dec 2026 16:48:44 +0000</pubDate>
       <category>incident</category>
-      <source>kurv.com</source>
     </item>
     <item>
-      <title>Officer killed , 3 officers and bystander wounded in Denver - area bus shootout</title>
-      <link>https://www.yumasun.com/news/national_news/officer-killed-3-officers-and-bystander-wounded-in-denver-area-bus-shootout/article_7f04f7e7-3157-5100-a04f-8d22d6329c63.html</link>
-      <description/>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Suspect injured in officer-involved shooting after Scott County chase</title>
+      <link>https://www.wjtv.com/news/local-news/suspect-injured-in-officer-involved-shooting-after-scott-county-chase/</link>
+      <guid isPermaLink="false">https://www.wjtv.com/news/local-news/suspect-injured-in-officer-involved-shooting-after-scott-county-chase/</guid>
+      <description>WJTV (incident)</description>
+      <pubDate>Thu, 24 Dec 2026 04:01:15 +0000</pubDate>
       <category>incident</category>
-      <source>yumasun.com</source>
     </item>
     <item>
-      <title>1 officer killed and 3 wounded in a firefight with a suspect in Lakewood , Colorado</title>
-      <link>https://www.bakersfield.com/ap/national/1-officer-killed-and-3-wounded-in-a-firefight-with-a-suspect-in-lakewood-colorado/article_b2930347-c9e1-5e4a-a372-f5c94de64d7f.html</link>
-      <description/>
-      <pubDate>Fri, 06 Nov 2026 08:30:00 +0000</pubDate>
+      <title>Police Kill IL Man After Home Invasion, Multiple Fires: Authorities</title>
+      <link>https://patch.com/illinois/across-il/police-kill-il-man-after-home-invasion-multiple-fires-authorities</link>
+      <guid isPermaLink="false">https://patch.com/illinois/across-il/police-kill-il-man-after-home-invasion-multiple-fires-authorities</guid>
+      <description>Patch (incident)</description>
+      <pubDate>Thu, 24 Dec 2026 02:39:00 +0000</pubDate>
       <category>incident</category>
-      <source>bakersfield.com</source>
     </item>
     <item>
-      <title>Suspect killed in police shooting in Deming</title>
-      <link>https://www.koat.com/article/suspect-killed-in-police-shooting-in-deming/74351669</link>
-      <description/>
-      <pubDate>Fri, 06 Nov 2026 04:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>koat.com</source>
+      <title>Lansing man charged in Leavenworth homicide, officer-involved shooting</title>
+      <link>https://fox4kc.com/news/lansing-man-charged-in-leavenworth-homicide-officer-involved-shooting/</link>
+      <guid isPermaLink="false">https://fox4kc.com/news/lansing-man-charged-in-leavenworth-homicide-officer-involved-shooting/</guid>
+      <description>FOX4KC.com (legal)</description>
+      <pubDate>Thu, 24 Dec 2026 00:26:41 +0000</pubDate>
+      <category>legal</category>
     </item>
     <item>
-      <title>Lakewood police shooting reported near West Colfax , Wadsworth</title>
-      <link>https://www.denverpost.com/2026/11/05/lakewood-police-shooting-colfax-wadsworth/</link>
-      <description/>
-      <pubDate>Fri, 06 Nov 2026 04:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>denverpost.com</source>
+      <title>Man shot by ICE agent in Austin released after pleading guilty</title>
+      <link>https://www.cbs19.tv/video/news/state/man-shot-by-ice-agent/501-1bc00d93-c897-43d8-886b-11eac47e2f30</link>
+      <guid isPermaLink="false">https://www.cbs19.tv/video/news/state/man-shot-by-ice-agent/501-1bc00d93-c897-43d8-886b-11eac47e2f30</guid>
+      <description>cbs19.tv (legal)</description>
+      <pubDate>Thu, 24 Dec 2026 00:15:47 +0000</pubDate>
+      <category>legal</category>
     </item>
     <item>
-      <title>Kenosha standoff , police shooting ; use of force justified , DA rules</title>
-      <link>https://www.fox6now.com/news/kenosha-standoff-police-shooting-justified</link>
-      <description/>
-      <pubDate>Fri, 06 Nov 2026 02:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>fox6now.com</source>
+      <title>Portland officer-involved shooting suspect indicted on attempted murder charges after release from hospital</title>
+      <link>https://www.koin.com/news/portland/portland-officer-involved-shooting-suspect-indicted-on-attempted-murder-charges-after-release-from-hospital/</link>
+      <guid isPermaLink="false">https://www.koin.com/news/portland/portland-officer-involved-shooting-suspect-indicted-on-attempted-murder-charges-after-release-from-hospital/</guid>
+      <description>KOIN.com (legal)</description>
+      <pubDate>Wed, 23 Dec 2026 22:35:04 +0000</pubDate>
+      <category>legal</category>
     </item>
     <item>
-      <title>Experts question tactics , lack of mental health response in Columbia Pike police shooting</title>
-      <link>https://www.arlnow.com/2026/11/05/experts-question-tactics-lack-of-mental-health-response-in-columbia-pike-police-shooting/</link>
-      <description/>
-      <pubDate>Fri, 06 Nov 2026 00:30:00 +0000</pubDate>
+      <title>Suspect fatally shot, officer injured after fight during Ontario traffic stop</title>
+      <link>https://ktla.com/news/inland-empire/ontario-officer-involved-shooting/</link>
+      <guid isPermaLink="false">https://ktla.com/news/inland-empire/ontario-officer-involved-shooting/</guid>
+      <description>KTLA (incident)</description>
+      <pubDate>Wed, 23 Dec 2026 21:52:31 +0000</pubDate>
       <category>incident</category>
-      <source>arlnow.com</source>
     </item>
     <item>
-      <title>Terrebonne Parish deputy shoots , kills man after pursuit in Houma , state police say</title>
-      <link>https://www.fox8live.com/2026/11/05/terrebonne-parish-deputy-shoots-kills-1-after-pursuit-houma-state-police-say/</link>
-      <description/>
-      <pubDate>Thu, 05 Nov 2026 22:00:00 +0000</pubDate>
+      <title>Police investigate officer-involved shooting in East Baltimore</title>
+      <link>https://www.wbaltv.com/article/baltimore-police-search-driver-suspended-tags/74784923</link>
+      <guid isPermaLink="false">https://www.wbaltv.com/article/baltimore-police-search-driver-suspended-tags/74784923</guid>
+      <description>WBAL-TV (incident)</description>
+      <pubDate>Wed, 23 Dec 2026 21:18:00 +0000</pubDate>
       <category>incident</category>
-      <source>fox8live.com</source>
     </item>
     <item>
-      <title>Parents of 1 - year - old fatally shot by police protest at Mississippi Attorney General Office</title>
-      <link>https://www.sandiegouniontribune.com/2026/11/02/mississippi-child-shot-protest/</link>
-      <description/>
-      <pubDate>Tue, 03 Nov 2026 02:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>sandiegouniontribune.com</source>
+      <title>San Jose police lawfully shot and killed Davis carjacking suspect who shot officer, DA report says</title>
+      <link>https://www.cbsnews.com/sanfrancisco/news/san-jose-fatal-police-shooting-da-report-davis-sacramento-hollister-crime-spree/</link>
+      <guid isPermaLink="false">https://www.cbsnews.com/sanfrancisco/news/san-jose-fatal-police-shooting-da-report-davis-sacramento-hollister-crime-spree/</guid>
+      <description>CBS News (legal)</description>
+      <pubDate>Wed, 23 Dec 2026 21:16:00 +0000</pubDate>
+      <category>legal</category>
     </item>
     <item>
-      <title>SLED investigating Irmo police shooting during domestic call</title>
-      <link>https://www.postandcourier.com/columbia/news/irmo-police-shooting-sled-investigation-columbia/article_57d034a8-c416-4a33-ac95-4e1daf8d80f3.html</link>
-      <description/>
-      <pubDate>Tue, 03 Nov 2026 02:15:00 +0000</pubDate>
+      <title>Suspect Fatally Shot After Illinois Police Officer Attacked Inside Patrol Vehicle</title>
+      <link>https://www.officer.com/on-the-street/news/55427081/suspect-fatally-shot-after-illinois-police-officer-attacked-inside-patrol-vehicle</link>
+      <guid isPermaLink="false">https://www.officer.com/on-the-street/news/55427081/suspect-fatally-shot-after-illinois-police-officer-attacked-inside-patrol-vehicle</guid>
+      <description>Officer (incident)</description>
+      <pubDate>Wed, 23 Dec 2026 20:04:36 +0000</pubDate>
       <category>incident</category>
-      <source>postandcourier.com</source>
     </item>
     <item>
-      <title>NYPD officer shoots armed woman inside Queens home during response to stabbing , home invasion</title>
-      <link>https://www.fox5ny.com/news/nypd-officer-shoots-armed-woman-inside-queens-home-during-response-stabbing-home-invasion</link>
-      <description/>
-      <pubDate>Sat, 24 Oct 2026 13:15:00 +0000</pubDate>
-      <category>incident</category>
-      <source>fox5ny.com</source>
+      <title>Man shot by police in Calumet City; charged with attempted murder</title>
+      <link>https://wgntv.com/news/south-suburbs/man-shot-by-police-in-calumet-city-charged-with-attempted-murder/</link>
+      <guid isPermaLink="false">https://wgntv.com/news/south-suburbs/man-shot-by-police-in-calumet-city-charged-with-attempted-murder/</guid>
+      <description>WGN-TV (legal)</description>
+      <pubDate>Wed, 23 Dec 2026 20:03:06 +0000</pubDate>
+      <category>legal</category>
     </item>
     <item>
-      <title>Ohio father who ran over deputy one day after son was killed in a police shooting convicted of murder</title>
-      <link>https://thegrio.com/2026/10/23/rodney-hinton-guilty-murder-trial/</link>
-      <description/>
-      <pubDate>Sat, 24 Oct 2026 05:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>thegrio.com</source>
+      <title>More detail released in fatal officer-involved shooting</title>
+      <link>https://www.ipm.org/news/2026-12-23/more-detail-released-in-fatal-officer-involved-shooting</link>
+      <guid isPermaLink="false">https://www.ipm.org/news/2026-12-23/more-detail-released-in-fatal-officer-involved-shooting</guid>
+      <description>Indiana Public Media (investigation)</description>
+      <pubDate>Wed, 23 Dec 2026 19:58:00 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
-      <title>JUST IN : ACPD releases footage of fatal police shooting on Columbia Pike</title>
-      <link>https://www.arlnow.com/2026/10/23/just-in-acpd-releases-footage-of-fatal-police-shooting-on-columbia-pike/</link>
-      <description/>
-      <pubDate>Fri, 23 Oct 2026 23:00:00 +0000</pubDate>
+      <title>One dead after officer-involved shooting in Glynn County</title>
+      <link>https://www.wtoc.com/2026/12/23/one-dead-after-officer-involved-shooting-glynn-county/</link>
+      <guid isPermaLink="false">https://www.wtoc.com/2026/12/23/one-dead-after-officer-involved-shooting-glynn-county/</guid>
+      <description>WTOC (incident)</description>
+      <pubDate>Wed, 23 Dec 2026 19:55:00 +0000</pubDate>
       <category>incident</category>
-      <source>arlnow.com</source>
     </item>
     <item>
-      <title>Body - camera footage released in police shooting of Miss . 1 - year - old Kohen Wiley as family speaks out</title>
-      <link>https://abc30.com/story/body-camera-footage-released-police-shooting-miss-1-year-old-kohen-wiley-family-speaks/19971972/</link>
-      <description/>
-      <pubDate>Fri, 23 Oct 2026 12:30:00 +0000</pubDate>
-      <category>incident</category>
-      <source>abc30.com</source>
+      <title>GBI investigating after deadly officer-involved shooting in Coastal Georgia</title>
+      <link>https://www.wjcl.com/article/glynn-county-officer-involved-shooting-investigation/74784351</link>
+      <guid isPermaLink="false">https://www.wjcl.com/article/glynn-county-officer-involved-shooting-investigation/74784351</guid>
+      <description>WJCL (investigation)</description>
+      <pubDate>Wed, 23 Dec 2026 19:42:00 +0000</pubDate>
+      <category>investigation</category>
     </item>
     <item>
-      <title>Takeaways from AP investigation into police shootings of alleged cow smugglers in India</title>
-      <link>http://www.thegazette.com/news/world/takeaways-from-ap-investigation-into-police-shootings-of-alleged-cow-smugglers-in-india/article_4317dfc5-961b-598a-b88b-585e10593eeb.html</link>
-      <description/>
-      <pubDate>Fri, 23 Oct 2026 04:00:00 +0000</pubDate>
+      <title>Baltimore officer fires at vehicle after driver nearly hits officer, police say</title>
+      <link>https://foxbaltimore.com/news/local/police-involved-shooting-under-investigation-sinclair-lane</link>
+      <guid isPermaLink="false">https://foxbaltimore.com/news/local/police-involved-shooting-under-investigation-sinclair-lane</guid>
+      <description>WBFF (incident)</description>
+      <pubDate>Wed, 23 Dec 2026 19:14:18 +0000</pubDate>
       <category>incident</category>
-      <source>thegazette.com</source>
     </item>
     <item>
-      <title>In India , police shootings of alleged cow smugglers raise alarm about impunity and bias</title>
-      <link>http://www.thegazette.com/news/world/in-india-police-shootings-of-alleged-cow-smugglers-raise-alarm-about-impunity-and-bias/article_341c15ee-9232-5c4e-8ce0-2843fa0d0159.html</link>
-      <description/>
-      <pubDate>Fri, 23 Oct 2026 04:00:00 +0000</pubDate>
-      <category>incident</category>
-      <source>thegazette.com</source>
+      <title>Man killed after allegedly shooting CPD officers identified; COPA to release videos</title>
+      <link>https://www.chicagotribune.com/2026/12/23/man-killed-after-shooting-cpd-officers-identified/</link>
+      <guid isPermaLink="false">https://www.chicagotribune.com/2026/12/23/man-killed-after-shooting-cpd-officers-identified/</guid>
+      <description>Chicago Tribune (investigation)</description>
+      <pubDate>Wed, 23 Dec 2026 19:10:31 +0000</pubDate>
+      <category>investigation</category>
     </item>
   </channel>
 </rss>
