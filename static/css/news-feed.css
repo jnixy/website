@@ -556,3 +556,8 @@
 .dark .news-card .card-title a:hover {
   color: #81c784;
 }
+
+/* Linked titles are the only way into the article, so never cut them off */
+.news-card .card-title:has(a) {
+  display: block;
+}
