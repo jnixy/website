@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T17:54:57Z",
-  "total_incidents": 97,
+  "generated_at": "2026-12-29T15:25:08Z",
+  "total_incidents": 98,
   "reviewed_count": 97,
-  "total_sources": 296,
+  "total_sources": 299,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-24"
@@ -10,20 +10,20 @@
   "stats": {
     "current_year": 2026,
     "prior_year": 2025,
-    "current_year_to_date": 97,
+    "current_year_to_date": 98,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 362
+    "as_of_day_of_year": 363
   },
   "yearly_counts": [
     {
       "year": 2026,
-      "count": 97
+      "count": 98
     }
   ],
   "outcome_breakdown": [
     {
       "label": "killed",
-      "count": 63
+      "count": 64
     },
     {
       "label": "injured-survived",
@@ -45,7 +45,7 @@
   "circumstance_breakdown": [
     {
       "label": "dog attack/bite call",
-      "count": 48
+      "count": 49
     },
     {
       "label": "unrelated call response",
@@ -87,7 +87,7 @@
   "agency_type_breakdown": [
     {
       "label": "municipal PD",
-      "count": 67
+      "count": 68
     },
     {
       "label": "county SO",
@@ -154,6 +154,11 @@
       "count": 3
     },
     {
+      "state": "AR",
+      "name": "Arkansas",
+      "count": 3
+    },
+    {
       "state": "VA",
       "name": "Virginia",
       "count": 3
@@ -176,11 +181,6 @@
     {
       "state": "WI",
       "name": "Wisconsin",
-      "count": 2
-    },
-    {
-      "state": "AR",
-      "name": "Arkansas",
       "count": 2
     },
     {
@@ -251,7 +251,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 86,
+    "media": 87,
     "official": 5,
     "both": 6
   },
@@ -352,6 +352,25 @@
       "official_url": "",
       "confidence": "high",
       "reviewed": true
+    },
+    {
+      "incident_date": "2026-12-19",
+      "date_precision": "day",
+      "city": "Little Rock",
+      "state": "AR",
+      "agency_name": "Little Rock Police Department",
+      "circumstance": "dog attack/bite call",
+      "dog_outcome": "killed",
+      "dog_targeted": "yes",
+      "human_injured_by_fire": "no",
+      "summary": "Officers responded to a vicious-animal call on Daley Circle in Little Rock and found a 63-year-old man suffering serious injuries from a dog attack. Police shot and killed the dog at the scene; the victim died two days later on December 19, 2026.",
+      "source_url": "https://hoodline.com/2026/12/little-rock-man-54-booked-after-dog-mauls-man-doing-yard-work/",
+      "source_name": "Hoodline",
+      "additional_sources": [],
+      "discovery": "media",
+      "official_url": "",
+      "confidence": "high",
+      "reviewed": false
     },
     {
       "incident_date": "2026-12-13",
@@ -587,7 +606,9 @@
         "https://wisevoter.com/world/us/ny/binghamton/2026/12/01/binghamton-council-seeks-answers-police-dog-shooting",
         "https://www.bupipedream.com/news/binghamton-police-shoot-and-kill-dog-at-unhoused-encampment/200328/",
         "https://www.pressconnects.com/story/news/public-safety/2026/12/23/why-binghamton-police-say-officer-was-justified-in-shooting-pet-pit-bull/93363077007/",
-        "https://www.yahoo.com/news/articles/binghamton-police-clear-officer-fatal-143508167.html"
+        "https://www.yahoo.com/news/articles/binghamton-police-clear-officer-fatal-143508167.html",
+        "https://www.aol.com/articles/binghamton-police-clear-officer-fatal-143508000.html",
+        "https://www.binghamtonhomepage.com/top-news/binghamton-police-clear-officer-in-fatal-dog-shooting/"
       ],
       "discovery": "media",
       "official_url": "",
@@ -925,33 +946,6 @@
       "discovery": "media",
       "official_url": "",
       "confidence": "low",
-      "reviewed": true
-    },
-    {
-      "incident_date": "2026-10-01",
-      "date_precision": "day",
-      "city": "South Brunswick",
-      "state": "NJ",
-      "agency_name": "South Brunswick Police Department",
-      "circumstance": "unrelated call response",
-      "dog_outcome": "killed",
-      "dog_targeted": "yes",
-      "human_injured_by_fire": "no",
-      "summary": "A South Brunswick police officer responding to a report of escaped livestock near a roadway walked up a property's driveway to contact the homeowner; a dog on the property attacked him and he shot and killed it. The officer was treated at Penn Medicine Princeton Medical Center and released.",
-      "source_url": "https://www.mycentraljersey.com/story/news/local/middlesex-county/2026/10/02/south-brunswick-officer-shoots-dog-after-attack/92062673007/",
-      "source_name": "Central New Jersey News",
-      "additional_sources": [
-        "https://www.nj.com/middlesex/2026/10/investigation-underway-after-nj-cop-fatally-shoots-dog-that-attacked-him-during-call.html",
-        "https://patch.com/new-jersey/southbrunswick/south-brunswick-cop-shoots-dog-attacked-him-prosecutor-says",
-        "https://dailyvoice.com/article/nj-officer-shoots-kills-dog-during-attack-prosecutor/",
-        "https://newjersey.news12.com/south-brunswick-officer-fatally-shoots-dog-after-attack-during-call",
-        "https://www.tapinto.net/towns/woodbridge-slash-carteret/sections/middlesex-county-news/articles/south-brunswick-police-officer-fatally-shoots-a-dog-to-end-an-attack",
-        "https://www.shorenewsnetwork.com/south-brunswick-officer-shoots-kills-dog-after-being-attacked-while-responding-to-loose-livestock-call/",
-        "https://newjersey.news12.com/2026/10/03/south-brunswick-officer-fatally-shoots-dog-after-attack-during-call/yH8tT4nmNXRhmP0QBsaQq"
-      ],
-      "discovery": "media",
-      "official_url": "",
-      "confidence": "high",
       "reviewed": true
     }
   ]
