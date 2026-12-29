@@ -81,6 +81,11 @@ SEARCH_QUERIES = [
 # Post captions, not articles (on top of the dog tracker's blocklist).
 SOCIAL_SITES = ('instagram.com', 'threads.net', 'threads.com', 'bsky.app')
 
+# Foreign outlets on top of the dog tracker's list. The BBC is here because its
+# UK stories often name no country in the headline, so screening can't tell.
+FOREIGN_SITES = ('newswav.com', 'bbc.com')
+FOREIGN_TLDS = ('.id', '.my')
+
 CATEGORIES = ['incident', 'investigation', 'accountability', 'legal', 'research']
 
 SCREEN_SYSTEM = """You screen news headlines for a public tracker of police shootings in the United States, run by a criminologist. You see only the outlet and headline.
@@ -156,7 +161,9 @@ def load_json(path, default):
 
 
 def unwanted(url):
-    return _blocked(url) or _non_us(url) or any(d in _domain(url) for d in SOCIAL_SITES)
+    host = _domain(url)
+    return (_blocked(url) or _non_us(url) or host.endswith(FOREIGN_TLDS)
+            or any(host == d or host.endswith('.' + d) for d in SOCIAL_SITES + FOREIGN_SITES))
 
 
 def discover(days):
@@ -350,7 +357,10 @@ def main():
     if client is None:
         sys.exit(1)
 
-    previous = load_json(JSON_OUTPUT_FILE, {}).get('stories', [])
+    # The block lists also apply to stories already on the page. (An unresolved
+    # Google link has no publisher domain to check.)
+    previous = [s for s in load_json(JSON_OUTPUT_FILE, {}).get('stories', [])
+                if 'news.google.com' in s['url'] or not unwanted(s['url'])]
     for s in previous:
         s['title'] = clean_title(s['title'])
     done = [s for s in previous if 'event' in s]
