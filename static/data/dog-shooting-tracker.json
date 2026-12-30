@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:25:08Z",
+  "generated_at": "2026-12-30T14:42:15Z",
   "total_incidents": 98,
   "reviewed_count": 97,
   "total_sources": 299,
@@ -12,7 +12,7 @@
     "prior_year": 2025,
     "current_year_to_date": 98,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 363
+    "as_of_day_of_year": 364
   },
   "yearly_counts": [
     {
