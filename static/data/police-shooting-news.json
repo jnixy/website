@@ -1,53 +1,509 @@
 {
- "generated_at": "2026-12-30T14:03:09Z",
+ "generated_at": "2026-12-31T14:17:46Z",
  "stories": [
   {
-   "title": "Marin police fatally shoot hit-and-run suspect",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHNUVG0wM1locHN5Z0dPVWRwd3F1TU8zaFRXMGNFX052M3QxYjZiRWxXOEVEcl9ONW1PcV9UTmZoZF9CcHZPdWhoaGtkWTFVVlpQYzRwckZNcEhETzk4NXZMNFFDYk5leG1HMFJCaHdQRjd6QUNsZnBiMnQ1YlZVX2daUWhQdFZEckhZQ1dFVUdibkdiZmIzZ3R4c3RpQQ?oc=5",
-   "date": "2026-12-30T13:55:20Z",
-   "source": "East Bay Times",
+   "title": "MBI investigating officer-involved shooting in Forest",
+   "url": "https://www.sctonline.net/mbi-investigating-officer-involved-shooting-forest",
+   "date": "2026-12-31T14:11:30Z",
+   "source": "Scott County Times",
+   "category": "investigation",
+   "event": "forest-ms-scott-county-officer-involved-shooting"
+  },
+  {
+   "title": "Immigration Officers Have Killed 11 People Under Trump. Here’s Where Their Cases Stand",
+   "url": "https://www.rollingstone.com/politics/politics-features/ice-border-patrol-killings-cases-charges-list-1235683112/",
+   "date": "2026-12-31T14:00:00Z",
+   "source": "Rolling Stone",
+   "category": "research",
+   "event": ""
+  },
+  {
+   "title": "Baltimore Police detective won’t face charges in shooting that critically injured man, AG says",
+   "url": "https://www.thebanner.com/community/criminal-justice/anthony-brown-baltimore-police-department-UVI7BIVDKZA3LJ752Z6LGMA34U/",
+   "date": "2026-12-31T14:00:00Z",
+   "source": "The Baltimore Banner",
+   "category": "legal",
+   "event": "baltimore-md-october-detective-shooting-no-charges"
+  },
+  {
+   "title": "Man shot and killed by police after reported hatchet attack in Davenport",
+   "url": "https://cbs2iowa.com/news/local/man-shot-and-killed-by-police-after-reported-hatchet-attack-in-davenport",
+   "date": "2026-12-31T13:14:38Z",
+   "source": "KGAN",
    "category": "incident",
-   "event": "corte-madera-ca-hit-and-run-police-shooting"
+   "event": "davenport-ia-hatchet-police-shooting"
   },
   {
-   "title": "Calls Grow for Katie Timmerman Bodycam Footage To Be Released",
-   "url": "https://www.newsweek.com/calls-grow-katie-timmerman-bodycam-footage-be-released-12894534",
-   "date": "2026-12-30T13:41:00Z",
-   "source": "Newsweek",
+   "title": "Davenport police officer shoots hatchet-wielding man",
+   "url": "https://www.kimt.com/news/davenport-police-officer-shoots-hatchet-wielding-man/article_f611cb33-ee7c-4790-9359-980fbb89d4b4.html",
+   "date": "2026-12-31T12:37:00Z",
+   "source": "KIMT",
+   "category": "incident",
+   "event": "davenport-ia-hatchet-police-shooting"
+  },
+  {
+   "title": "Man dead after officer-involved shooting at Nashville Strobel House Apartments",
+   "url": "https://www.newschannel5.com/news/man-dead-after-officer-involved-shooting-at-nashville-strobel-house-apartments",
+   "date": "2026-12-31T12:06:08Z",
+   "source": "News Channel 5 Nashville",
+   "category": "incident",
+   "event": "nashville-tn-strobel-house-apartments-shooting"
+  },
+  {
+   "title": "Richfield officers cleared in April shooting that killed man, injured officer",
+   "url": "https://kstp.com/kstp-news/top-news/richfield-officers-cleared-in-april-shooting-that-killed-man-injured-officer/",
+   "date": "2026-12-31T12:01:31Z",
+   "source": "5 EYEWITNESS NEWS",
+   "category": "legal",
+   "event": "richfield-mn-desaver-hollis-police-shooting"
+  },
+  {
+   "title": "Bodycam video released after officer-involved shooting at Nashville, TN apartments",
+   "url": "https://www.wkrn.com/video/bodycam-video-released-after-officer-involved-shooting-at-nashville-tn-apartments/12506101/",
+   "date": "2026-12-31T11:53:16Z",
+   "source": "WKRN News 2",
    "category": "investigation",
+   "event": "nashville-tn-strobel-house-apartments-shooting"
+  },
+  {
+   "title": "Man dead after officer-involved shooting at Strobel House Apartments",
+   "url": "https://www.wkrn.com/video/man-dead-after-officer-involved-shooting-at-strobel-house-apartments/12506060/",
+   "date": "2026-12-31T11:19:36Z",
+   "source": "WKRN News 2",
+   "category": "incident",
+   "event": "nashville-tn-strobel-house-apartments-shooting"
+  },
+  {
+   "title": "Body camera footage of Strobel House officer-involved shooting in Nashville",
+   "url": "https://www.wsmv.com/video/2026/12/31/body-camera-footage-strobel-house-officer-involved-shooting-nashville/",
+   "date": "2026-12-31T11:08:00Z",
+   "source": "WSMV",
+   "category": "investigation",
+   "event": "nashville-tn-strobel-house-apartments-shooting"
+  },
+  {
+   "title": "New surveillance footage shows ICE confrontation in NYC street before shooting",
+   "url": "https://abcnews.com/US/person-shot-interaction-federal-agents-new-york-city/story?id=137112056",
+   "date": "2026-12-31T10:52:24Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "category": "investigation",
+   "event": "nyc-ice-shooting-neck-bullet"
+  },
+  {
+   "title": "Man shot by ICE in Austin to appear at Sept. 30 hearing, judge orders",
+   "url": "https://abcnews.com/US/man-shot-ice-austin-released-hospital-back-detention/story?id=136657040",
+   "date": "2026-12-31T10:44:55Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "category": "legal",
+   "event": "austin-tx-ice-agent-shooting-north-austin"
+  },
+  {
+   "title": "Man dead following officer-involved shooting in downtown Nashville",
+   "url": "https://www.wkrn.com/news/local-news/nashville/nashville-strobel-house-officer-involved-shooting/",
+   "date": "2026-12-31T10:30:22Z",
+   "source": "WKRN News 2",
+   "category": "incident",
+   "event": "nashville-tn-strobel-house-apartments-shooting"
+  },
+  {
+   "title": "Man dead after officer-involved shooting in downtown Nashville",
+   "url": "https://www.yahoo.com/news/us/articles/man-dead-officer-involved-shooting-103022308.html",
+   "date": "2026-12-31T10:30:22Z",
+   "source": "Yahoo",
+   "category": "incident",
+   "event": "nashville-tn-strobel-house-apartments-shooting"
+  },
+  {
+   "title": "Suspect dies after officer-involved shooting in downtown Nashville",
+   "url": "https://www.wkrn.com/video/suspect-dies-after-officer-involved-shooting-in-downtown-nashville/12506010/",
+   "date": "2026-12-31T10:28:43Z",
+   "source": "WKRN News 2",
+   "category": "incident",
+   "event": "nashville-tn-strobel-house-apartments-shooting"
+  },
+  {
+   "title": "MNPD: One person dead after officer-involved shooting at Strobel House Apartments",
+   "url": "https://fox17.com/news/local/mnpd-one-person-dead-after-officer-involved-shooting-at-strobel-house-apartments",
+   "date": "2026-12-31T10:08:24Z",
+   "source": "WZTV",
+   "category": "incident",
+   "event": "nashville-tn-strobel-house-apartments-shooting"
+  },
+  {
+   "title": "Family remembers Daniel Weaver, killed in Ellettsville police shooting",
+   "url": "https://www.heraldtimesonline.com/story/news/local/2026/12/31/brother-recalls-life-of-indiana-man-fatally-shot-by-police-in-laundromat/93425048007/",
+   "date": "2026-12-31T10:05:00Z",
+   "source": "The Herald-Times",
+   "category": "incident",
+   "event": "monroe-county-in-burglary-police-shooting"
+  },
+  {
+   "title": "Man shot by ICE speaks out, says bullet is still in him",
+   "url": "https://abcnews.com/US/man-hospitalized-after-ice-involved-shooting-austin-officials/story?id=136604992",
+   "date": "2026-12-31T10:00:17Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "category": "incident",
+   "event": "ice-shooting-bullet-still-in-body-speaks-out"
+  },
+  {
+   "title": "MINNEAPOLIMEDIA NEWS | Hennepin County Attorney Declines Criminal Charges Against Richfield Police Officers Following Review of Fatal Shooting of Desaver Hollis",
+   "url": "https://minneapolimedia.town.news/g/coon-rapids-mn/n/402221/minneapolimedia-news-hennepin-county-attorney-declines-criminal-charges",
+   "date": "2026-12-31T07:47:06Z",
+   "source": "MinneapoliMedia",
+   "category": "legal",
+   "event": "richfield-mn-desaver-hollis-police-shooting"
+  },
+  {
+   "title": "Police officer won’t be charged for shooting near Erdman Shopping Center",
+   "url": "https://www.wbal.com/baltimore-police-officer-wont-be-charged-for-shooting-near-erdman-shopping-center",
+   "date": "2026-12-31T05:45:00Z",
+   "source": "WBAL News Radio",
+   "category": "legal",
+   "event": "baltimore-md-erdman-shopping-center-shooting"
+  },
+  {
+   "title": "Fatal Police Shooting Sent to Prosecutor for Review",
+   "url": "https://www.kxly.com/video/fatal-police-shooting-sent-to-prosecutor-for-review/video_42f23f92-bf57-5a5a-aaad-1caa217ede87.html",
+   "date": "2026-12-31T05:41:46Z",
+   "source": "KXLY.com",
+   "category": "investigation",
+   "event": "spokane-wa-2024-police-shooting"
+  },
+  {
+   "title": "Weapon in fatal police shooting on Capitol Hill was replica BB gun, investigators say",
+   "url": "https://www.capitolhillseattle.com/2026/12/weapon-in-fatal-police-shooting-on-capitol-hill-was-replica-bb-gun-investigators-say/",
+   "date": "2026-12-31T03:06:14Z",
+   "source": "CHS Capitol Hill Seattle News",
+   "category": "investigation",
+   "event": "seattle-wa-capitol-hill-police-shooting"
+  },
+  {
+   "title": "Girlfriend of man fatally shot by NYPD on Belt Parkway speaks out, questions police response",
+   "url": "https://brooklyn.news12.com/2026/12/30/girlfriend-of-man-fatally-shot-by-nypd-on-belt-parkway-speaks-out-questions-police-response/51bRK7WB7WOiAx05mv3Wlh",
+   "date": "2026-12-31T02:33:43Z",
+   "source": "News12 | Brooklyn",
+   "category": "accountability",
+   "event": "brooklyn-ny-belt-parkway-neverson-police-shooting"
+  },
+  {
+   "title": "Friend of man shot by Davenport police while armed with hatchet says incident was out of character",
+   "url": "https://www.wqad.com/article/news/local/public-safety/friends-man-shot-davenport-policehatchet-wielding-say-incident-out-of-character/526-6bd235d7-7814-446e-999c-d060f9599583",
+   "date": "2026-12-31T02:33:10Z",
+   "source": "WQAD",
+   "category": "incident",
+   "event": "davenport-ia-hatchet-police-shooting"
+  },
+  {
+   "title": "Spokane police shooting review sent to prosecutor",
+   "url": "https://www.khq.com/news/spokane-police-shooting-review-sent-to-prosecutor/article_3e4963fd-14e8-4862-a5b1-809f4701ba1b.html",
+   "date": "2026-12-31T02:20:00Z",
+   "source": "NonStop Local KHQ",
+   "category": "investigation",
+   "event": "spokane-wa-2024-police-shooting"
+  },
+  {
+   "title": "Officials identify man fatally shot by Davenport police on Tuesday",
+   "url": "https://www.wqad.com/article/news/crime/davenport-police-shooting-tuesday-afternoon-man-killed-identified/526-7cf2fb7d-b7f0-4792-a48a-c2b8e0aaaaea",
+   "date": "2026-12-31T01:44:32Z",
+   "source": "WQAD",
+   "category": "incident",
+   "event": "davenport-ia-hatchet-police-shooting"
+  },
+  {
+   "title": "Family speaks out after fatal police shooting in Oregon parking lot",
+   "url": "https://www.centraloregondaily.com/news/nation-world/family-speaks-out-after-fatal-police-shooting-in-oregon-parking-lot/video_ce155ec3-2574-5d74-a242-9aba72f7915f.html",
+   "date": "2026-12-31T01:29:26Z",
+   "source": "Central Oregon Daily",
+   "category": "accountability",
    "event": "burns-or-katie-timmerman-police-shooting"
   },
   {
-   "title": "Woman killed by Oregon police on Christmas trip was unarmed, investigators say",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZVJMN3ZoVTBiRFVfQmR2SUtnLUtRMmQ2aE5uUDlWeENxR3hqdGUwLTFUY2NVZ01NblJsV1VnMHJwdjNDUHloN0JKVEw3b1ZoSHJKRmpyRXpFcHJ0UGJMU1BUN0xrREJ1bmRzWkF0V1BNYnFJWVJLeEllWDl4Mks0cFk3TUxaVC16aml2SnBnN3hsc21uSUNBM0hRdFVUTWMzeUY1SnJ5eFZTcDdtRXdhdlo1N01HdmlsNVBMY3Z30gHSAUFVX3lxTE9GazJEbDlOOTJUUDlRZHI2UmlCVHJLb29IeXRmWU5NeVE3SWY0Qll5ZFk5Z2pXd2tQcmZpR3d0emJPTXc2bkFqYUFBcHZYcHI1d0F1cVZQYVFiZTgzWDhuLW9jcDRqdGNXQzM4ODVJaHEyUksxLVZ5M05NZ1NsRHZ3TDl6SkhEeVdDYnZBempyWnBrY0JuX0I2bTdTQi1tLUxjUFZBci1vdlFlMUp3Y244MkFzUUQzZXJDTmZDRVhUUGlfUnhUdEN4Ui10aHVCVlI3UQ?oc=5",
-   "date": "2026-12-30T13:30:00Z",
-   "source": "Cleveland.com",
-   "category": "investigation",
+   "title": "LI Sergeant, Who Shot Suspect Dead In Confrontation Outside Deli In 2025, Not To Face Charges: NY AG Rules",
+   "url": "https://patch.com/new-york/sachem/li-officer-who-shot-suspect-dead-confrontation-outside-deli-2025-not-face-charges-ny",
+   "date": "2026-12-31T01:13:00Z",
+   "source": "Patch",
+   "category": "legal",
+   "event": "centereach-ny-suffolk-sergeant-deli-shooting"
+  },
+  {
+   "title": "Man shot by officer after hatchet attack on Main Street dies, police say",
+   "url": "https://www.kwqc.com/video/2026/12/31/man-shot-by-officer-after-hatchet-attack-main-street-dies-police-say/",
+   "date": "2026-12-31T00:49:00Z",
+   "source": "KWQC",
+   "category": "incident",
+   "event": "davenport-ia-hatchet-police-shooting"
+  },
+  {
+   "title": "Sister of woman killed by Burns officer calls for accountability",
+   "url": "https://www.statesmanjournal.com/story/news/state/2026/12/30/family-of-katie-timmerman-speaks-with-good-morning-america/93427773007/",
+   "date": "2026-12-31T00:42:00Z",
+   "source": "Statesman Journal",
+   "category": "accountability",
    "event": "burns-or-katie-timmerman-police-shooting"
   },
   {
-   "title": "Former Valedictorian Killed by Oregon Police Officer on Christmas Trip Was Unarmed, Investigators Say",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRThydmtBamdjaF9vdkNhdFpKNzZTaHd2YmlGR09LenloekhVaDZwc1RvRkpOVlNhLWdQdFBwaGxFR2pOX2hBZnhxcXQ5Wm9CUTM1OWRnYzFMX2pUeVcxbGxTRjk3ZDg2cmN4ZmZ0S0Fob0dGeDF5dktkbXBJQlZYMVdfbGRya3lyWktkcDMxbXJfNmYzS3VQNjBpUjR5UzJNSVdrSDVBbUJmb01xSktqdEYyakZtUU5JWGl3WXRfNjdhM1AweENJMERoUEI3QQ?oc=5",
-   "date": "2026-12-30T13:28:44Z",
-   "source": "Wide Open Country",
-   "category": "investigation",
+   "title": "Former detective responds to deadly police shooting of Katie Timmerman: 'She had no weapon'",
+   "url": "https://www.kgw.com/video/news/local/eastern-oregon/former-detective-responds-to-deadly-police-shooting-of-katie-timmerman-she-had-no-weapon/283-e547e02d-c981-419d-b5df-a520e6b1f638",
+   "date": "2026-12-30T23:40:00Z",
+   "source": "KGW",
+   "category": "accountability",
    "event": "burns-or-katie-timmerman-police-shooting"
   },
   {
-   "title": "Man shot by ICE agent in Texas suffers stroke in hospital, lawyer says",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NX0hZeFJJN0F1T2MxSTJEX09kdDNkYzNza2lFTE9TQWdYQ3ZVbi1HcDVyaU9GTHRMYlBsSnQ0RmJqSmI3Q0l0bGE4bDNuSlVhNXZOTXBEOHcwWFVWMXJ0U2R2Y19vamswQ3JBY0FRdUNWTGJWN3hv?oc=5",
-   "date": "2026-12-30T13:26:48Z",
+   "title": "Douglas County officer involved shooting",
+   "url": "https://www.wsbtv.com/video/local-video/douglas-county-officer-involved-shooting/bbd3d38e-22c1-4873-8600-0201ec6daec5/",
+   "date": "2026-12-30T23:08:05Z",
+   "source": "WSB-TV",
+   "category": "incident",
+   "event": "douglas-county-ga-wsb-officer-involved-shooting"
+  },
+  {
+   "title": "Investigation underway after Jones County deputy shoots man during pursuit",
+   "url": "https://www.41nbc.com/jones-county-officer-involved-shooting-december-29/",
+   "date": "2026-12-30T23:01:31Z",
+   "source": "41NBC News",
+   "category": "incident",
+   "event": "jones-county-deputy-pursuit-shooting"
+  },
+  {
+   "title": "Man dies after being shot by Davenport police amid hatchet attack, officials say",
+   "url": "https://qconline.com/news/local/crime-courts/article_21fa8f65-fbc2-5f5c-b712-06ee1962d936.html",
+   "date": "2026-12-30T22:10:00Z",
+   "source": "Dispatch Argus",
+   "category": "incident",
+   "event": "davenport-ia-hatchet-police-shooting"
+  },
+  {
+   "title": "No charges against Suffolk police sergeant who fatally shot knife-wielding man in Centereach",
+   "url": "https://www.newsbreak.com/news-12-1587832/5099704787555-no-charges-against-suffolk-police-sergeant-who-fatally-shot-knife-wielding-man-in-centereach",
+   "date": "2026-12-30T22:09:52Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "legal",
+   "event": "centereach-ny-suffolk-sergeant-deli-shooting"
+  },
+  {
+   "title": "Fatal police shooting of man in Richfield determined to be justified",
+   "url": "https://www.mprnews.org/story/2026/12/30/fatal-police-shooting-of-man-in-richfield-determined-to-be-justified",
+   "date": "2026-12-30T22:06:00Z",
+   "source": "MPR News",
+   "category": "investigation",
+   "event": "richfield-mn-desaver-hollis-police-shooting"
+  },
+  {
+   "title": "Man dies after being shot by Davenport police officer",
+   "url": "https://www.desmoinesregister.com/story/news/crime-and-courts/2026/12/30/davenport-police-shooting-investigation-douglas-erdmann/93428436007/",
+   "date": "2026-12-30T21:59:00Z",
+   "source": "The Des Moines Register",
+   "category": "incident",
+   "event": "davenport-ia-hatchet-police-shooting"
+  },
+  {
+   "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+   "url": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+   "date": "2026-12-30T21:49:06Z",
+   "source": "The New York Times",
+   "category": "accountability",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "Suspect identified in Davenport officer-involved shooting",
+   "url": "https://www.kcrg.com/2026/12/30/victim-identified-davenport-officer-involved-shooting/",
+   "date": "2026-12-30T21:44:00Z",
+   "source": "KCRG",
+   "category": "incident",
+   "event": "davenport-ia-hatchet-police-shooting"
+  },
+  {
+   "title": "No charges to be filed in Baltimore police shooting near Erdman Shopping Center",
+   "url": "https://www.cbsnews.com/baltimore/news/no-charges-baltimore-police-shooting-erdman-shopping-center/",
+   "date": "2026-12-30T21:41:00Z",
+   "source": "CBS News",
+   "category": "legal",
+   "event": "baltimore-md-erdman-shopping-center-shooting"
+  },
+  {
+   "title": "Man shot by Davenport police after reported hatchet attack dies",
+   "url": "https://www.kwqc.com/2026/12/30/man-shot-by-davenport-police-after-reported-hatchet-attack-dies/",
+   "date": "2026-12-30T21:36:00Z",
+   "source": "KWQC",
+   "category": "incident",
+   "event": "davenport-ia-hatchet-police-shooting"
+  },
+  {
+   "title": "Top News 2026 #5 – Suspect shot-down in officer-involved shooting following vehicle rollover",
+   "url": "https://www.tooeleonline.com/articles/news/top-news-2026-5-suspect-shot-down-in-officer-involved-shooting-following-vehicle-rollover/",
+   "date": "2026-12-30T21:25:58Z",
+   "source": "Tooele Transcript Bulletin",
+   "category": "incident",
+   "event": "tooele-ut-vehicle-rollover-officer-shooting"
+  },
+  {
+   "title": "Indiana woman dead after officer-involved shooting",
+   "url": "https://wsbt.com/news/local/indiana-woman-dead-after-officer-involved-shooting-gun-weapon-gun-violence-traffic-stop-police-pursuit-gunfire-vehicle-handgun-crash-deputy-dead-investigation-michigan-state-police-branch-county-michigan",
+   "date": "2026-12-30T21:03:55Z",
+   "source": "WSBT",
+   "category": "incident",
+   "event": "branch-county-mi-pursuit-standoff-police-shooting"
+  },
+  {
+   "title": "Migrant Shot By ICE Agent In San Antonio Has Suffered Stroke While In Recovery, Lawyer Says",
+   "url": "https://newsone.com/6879092/migrant-shot-by-ice-agent-in-san-antonio-has-suffered-stroke-while-in-recovery/",
+   "date": "2026-12-30T21:00:31Z",
+   "source": "NewsOne",
+   "category": "incident",
+   "event": "san-antonio-tx-ice-shooting"
+  },
+  {
+   "title": "Christopher Lake officer-involved shooting",
+   "url": "https://ca.news.yahoo.com/christopher-lake-officer-involved-shooting-195403379.html",
+   "date": "2026-12-30T19:54:03Z",
+   "source": "Yahoo News Canada",
+   "category": "incident",
+   "event": "christopher-lake-mn-officer-involved-shooting"
+  },
+  {
+   "title": "Maryland AG: No charges filed in police-involved shooting near Erdman Shopping Center",
+   "url": "https://foxbaltimore.com/news/local/maryland-ag-no-charges-filed-in-police-involved-shooting-near-erdman-shopping-center",
+   "date": "2026-12-30T19:51:06Z",
+   "source": "WBFF",
+   "category": "legal",
+   "event": "baltimore-md-erdman-shopping-center-shooting"
+  },
+  {
+   "title": "After Katie Timmerman Was Killed, Sister Says Family Was Told Hours Later",
+   "url": "https://people.com/katie-timmerman-sister-says-officials-waited-hours-before-telling-family-she-was-dead-12431282",
+   "date": "2026-12-30T19:50:56Z",
+   "source": "People.com",
+   "category": "incident",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "'She would never hurt anybody': Sister of woman killed by cop speaks out",
+   "url": "https://abcnews.com/US/hurt-sister-woman-killed-cop-speaks/story?id=139260533",
+   "date": "2026-12-30T19:35:22Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "category": "accountability",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "José Marcos Izaguirre, 44, Who Was Shot by ICE Agents in Controversial San Antonio Operation, Suffers Stroke in Hospital, His Lawyers Say",
+   "url": "https://www.aol.com/articles/jos-marcos-izaguirre-44-shot-192156000.html",
+   "date": "2026-12-30T19:25:51Z",
    "source": "AOL.com",
    "category": "incident",
    "event": "san-antonio-tx-ice-shooting"
   },
   {
-   "title": "Man shot by ICE agent in San Antonio suffers stroke in hospital, lawyer says",
-   "url": "https://www.cbsnews.com/news/man-shot-ice-agent-san-antonio-suffers-stroke-hospital-laywers/",
-   "date": "2026-12-30T13:26:48Z",
+   "title": "Monroe County deputies shoot, kill 35-year-old man armed with 2 swords, GBI says",
+   "url": "https://www.cbsnews.com/atlanta/news/monroe-county-deputies-shoot-kill-35-year-old-man-armed-with-2-swords-gbi-says/",
+   "date": "2026-12-30T19:22:10Z",
    "source": "CBS News",
-   "category": "investigation",
+   "category": "incident",
+   "event": "monroe-county-ga-deputy-involved-shooting-dec-29"
+  },
+  {
+   "title": "Honduran Man Shot By ICE Suffers Stroke In Hospital",
+   "url": "https://okmagazine.com/p/jose-marcos-izaguirre-ice-victim-suffers-stroke-hospital/",
+   "date": "2026-12-30T19:21:56Z",
+   "source": "OK! Magazine USA",
+   "category": "incident",
    "event": "san-antonio-tx-ice-shooting"
+  },
+  {
+   "title": "Man shot by ICE in Texas had stroke in custody, attorney says",
+   "url": "https://www.upi.com/Top_News/US/2026/12/30/man-shot-by-ice-suffers-stroke/7301798656669/",
+   "date": "2026-12-30T19:08:04Z",
+   "source": "upi",
+   "category": "incident",
+   "event": "san-antonio-tx-ice-shooting"
+  },
+  {
+   "title": "Katie Timmerman shooting bodycam video should be released, public demands",
+   "url": "https://www.aol.com/articles/katie-timmerman-shooting-bodycam-video-173049000.html",
+   "date": "2026-12-30T18:49:29Z",
+   "source": "AOL.com",
+   "category": "accountability",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "Maryland AG won’t charge Baltimore Police officer in October shooting",
+   "url": "https://www.baltimoresun.com/2026/12/30/baltimore-police-polanco-shooting-charges/",
+   "date": "2026-12-30T18:40:51Z",
+   "source": "Baltimore Sun",
+   "category": "legal",
+   "event": "baltimore-md-october-detective-shooting-no-charges"
+  },
+  {
+   "title": "Who Is Dustin Beers? What Records Reveal About the Officer Who Shot Katie Timmerman",
+   "url": "https://www.lawcommentary.com/articles/dustin-beers-burns-police-training-katie-timmerman",
+   "date": "2026-12-30T18:29:00Z",
+   "source": "Law Commentary",
+   "category": "investigation",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "Belle Isle police identify driver involved in officer-involved shooting on McCoy Road",
+   "url": "https://www.wftv.com/news/local/belle-isle-police-identify-driver-involved-officer-involved-shooting-mccoy-road/SXTBTVD7VFFEFNESJSGXQX2DIM/",
+   "date": "2026-12-30T17:48:06Z",
+   "source": "WFTV",
+   "category": "incident",
+   "event": "belle-isle-fl-mccoy-road-officer-shooting"
+  },
+  {
+   "title": "Honduran man shot by ICE agent in San Antonio suffers stroke while hospitalized, attorney says",
+   "url": "https://news.ssbcrack.com/honduran-man-shot-by-ice-agent-in-san-antonio-suffers-stroke-while-hospitalized-attorney-says/",
+   "date": "2026-12-30T17:15:14Z",
+   "source": "SSBCrack",
+   "category": "incident",
+   "event": "san-antonio-tx-ice-shooting"
+  },
+  {
+   "title": "Man shot by ICE agent in San Antonio suffers stroke while in custody, attorney says",
+   "url": "https://www.click2houston.com/news/local/2026/12/30/man-shot-by-ice-agent-in-san-antonio-suffers-stroke-while-in-custody-attorney-says/",
+   "date": "2026-12-30T16:29:01Z",
+   "source": "Click2Houston",
+   "category": "incident",
+   "event": "san-antonio-tx-ice-shooting"
+  },
+  {
+   "title": "Family of Montique Gaston files multimillion-dollar lawsuit in Staunton Police shooting",
+   "url": "https://augustafreepress.com/news/family-of-montique-gaston-files-multimillion-dollar-lawsuit-in-staunton-police-shooting/",
+   "date": "2026-12-30T16:20:59Z",
+   "source": "Augusta Free Press",
+   "category": "legal",
+   "event": "staunton-va-police-shooting-widow-lawsuit"
+  },
+  {
+   "title": "San Antonio ICE Shooting: Izaguirre Stroke Delays Court Testimony",
+   "url": "https://immigration-analytics.com/2026/12/30/san-antonio-ice-shooting-izaguirre-stroke/",
+   "date": "2026-12-30T15:47:20Z",
+   "source": "immigration-analytics.com",
+   "category": "legal",
+   "event": "san-antonio-tx-ice-shooting"
+  },
+  {
+   "title": "Honduran man shot by ICE officer in San Antonio suffers stroke in hospital",
+   "url": "https://news.ssbcrack.com/honduran-man-shot-by-ice-officer-in-san-antonio-suffers-stroke-in-hospital/",
+   "date": "2026-12-30T15:45:15Z",
+   "source": "SSBCrack",
+   "category": "incident",
+   "event": "san-antonio-tx-ice-shooting"
+  },
+  {
+   "title": "Body cam footage shows officer shoot armed suspect holding a woman hostage",
+   "url": "https://www.newsnationnow.com/crime/san-francisco-suspect-hostage-burning-building-bodycam/?ipid=promo-link-block2",
+   "date": "2026-12-30T15:19:24Z",
+   "source": "NewsNation",
+   "category": "investigation",
+   "event": "greensboro-nc-burning-apartment-hostage-police-shooting"
+  },
+  {
+   "title": "No charges filed against Baltimore detective in October police shooting",
+   "url": "https://www.wmar2news.com/news/region/baltimore-city/no-charges-filed-against-baltimore-detective-in-october-police-shooting",
+   "date": "2026-12-30T14:51:00Z",
+   "source": "WMAR 2 News Baltimore",
+   "category": "legal",
+   "event": "baltimore-md-october-detective-shooting-no-charges"
   },
   {
    "title": "Indiana woman killed in Michigan police shooting after pursuit, shootout",
@@ -82,14 +538,6 @@
    "event": ""
   },
   {
-   "title": "VIDEO: Officer shoots suspect holding a woman hostage at knifepoint in burning apartment",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUWNRb2lXSWluQ2JWcmk3c0NLQ0R0R01sR2ZHZ3BXbV8zdGZiczdmeEVvak1RM0FGSGlIc09LcFUxYTVuT2ZOenAxd05rdDNLY1RkZGdwa01VZ29MSjA5WDQ3WjVfQ2xwY21LSmRBYkxSRDVHV1VRdFVyOXhHWUhGNkhFMnkxQkVXSXZjOGhEaUhsOHdhWWlSd2N1bnA3a2xlMkFCX242anRsU0NCZDl2SldR0gG3AUFVX3lxTE03OWRfVlZfeElkUTA3dmVlakJpdmJzdmp2clR2OFJwS1lpTW5Zd3BjSHhIMFpPYVBmUlVQTVNpYlJSdDd3UXlORldrNm04cWh5VWVjVlFKVnJxS1pqV0NiTUFwRVh1RXY4ZXU4a3FTeWRqeGdPamRzZlRUU2F1dG10eWdSRi0xaFBuRFRwNzhPWkRxTjAxSmluVnlHSjhXX1U2VkpMYXIxQW9PRWZ4R3RMNEFtYy1XZw?oc=5",
-   "date": "2026-12-30T12:21:59Z",
-   "source": "FOX8 WGHP",
-   "category": "incident",
-   "event": "greensboro-nc-burning-apartment-hostage-police-shooting"
-  },
-  {
    "title": "Indiana woman killed in Branch County officer-involved shooting",
    "url": "https://wtvbam.com/2026/12/30/1002871/",
    "date": "2026-12-30T12:04:57Z",
@@ -106,12 +554,12 @@
    "event": "fair-oaks-ranch-tx-pickaxe-police-shooting"
   },
   {
-   "title": "Police shoot man in Davenport after reports of hatchet attack",
-   "url": "https://cbs2iowa.com/news/local/police-shoot-man-in-davenport-after-reports-of-hatchet-attack",
-   "date": "2026-12-30T11:38:13Z",
-   "source": "KGAN",
-   "category": "incident",
-   "event": "davenport-ia-hatchet-police-shooting"
+   "title": "Federal agent still sought 2 weeks after being charged in Alex Pretti’s killing",
+   "url": "https://www.komu.com/news/nationworld/federal-agent-still-sought-2-weeks-after-being-charged-in-alex-pretti-s-killing/article_a0736cf4-b5f0-5d79-8d25-e9dfe421940e.html",
+   "date": "2026-12-30T11:46:00Z",
+   "source": "KOMU 8",
+   "category": "legal",
+   "event": "minneapolis-mn-alex-pretti-federal-agents-shooting"
   },
   {
    "title": "Venezuelan Man Shot in Back by ICE Officer Released as Texas Prosecutors Investigate Shooting",
@@ -130,44 +578,12 @@
    "event": "sf-ca-outer-sunset-road-rage-off-duty-border-officer"
   },
   {
-   "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
-   "url": "https://www.newsnationnow.com/us-news/west/woman-shot-oregon-police-asked-officer-gun/",
-   "date": "2026-12-30T10:43:15Z",
-   "source": "NewsNation",
-   "category": "incident",
-   "event": "burns-or-katie-timmerman-police-shooting"
-  },
-  {
    "title": "\"ICE officers receive basic medical and life-safety training\" - DHS slams WSJ's report of ICE agents leaving some of the people they shot to die",
    "url": "https://www.primetimer.com/news/ice-officers-receive-basic-medical-and-life-safety-training-dhs-slams-wsjs-report-of-ice-agents-leaving-some-of-the-people-they-shot-to-die",
    "date": "2026-12-30T10:43:00Z",
    "source": "primetimer.com",
    "category": "investigation",
    "event": ""
-  },
-  {
-   "title": "Katie Timmerman Shooting: State Police Expect to Finish Inquiry Within a Week",
-   "url": "https://aroundprague.cz/en/news/us/katie-timmerman-shooting-state-police-expect-to-finish-inquiry-within-a-week",
-   "date": "2026-12-30T10:20:13Z",
-   "source": "Around Prague",
-   "category": "investigation",
-   "event": "burns-or-katie-timmerman-police-shooting"
-  },
-  {
-   "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings, by the numbers",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbHdFa0RXZzhacU1DVTd5MjNXYmNob1pUUV92SjBpMWJKekRqWk92dXFZWmkybmlxc3J4aEN5WWhGU2VOd2NINHEtV09mUDltZ0xYSVl4U0dPUEJxTnExQjJYLXNIMkJzOXg4NDJiTlFQOEpLaXM2YWlVMVN2RVozZzdWVVV3OVRVRXAweUNoMlVjazRkXzhJTUozN2w?oc=5",
-   "date": "2026-12-30T10:15:00Z",
-   "source": "NBC News",
-   "category": "research",
-   "event": ""
-  },
-  {
-   "title": "Man Attacking People With Axe Shot By Police In Iowa",
-   "url": "https://www.newsweek.com/man-attacking-axe-shot-iowa-12893965",
-   "date": "2026-12-30T10:15:00Z",
-   "source": "Newsweek",
-   "category": "incident",
-   "event": "davenport-ia-hatchet-police-shooting"
   },
   {
    "title": "28-year-old Indiana woman killed in officer-involved shooting following police chase in Branch County",
@@ -194,38 +610,6 @@
    "event": "ogden-ut-officer-involved-shooting"
   },
   {
-   "title": "Man shot by ICE officer in San Antonio recently suffered a stroke, his attorney says",
-   "url": "https://www.newsbreak.com/nbc-news-510074/5098530221204-man-shot-by-ice-officer-in-san-antonio-recently-suffered-a-stroke-his-attorney-says",
-   "date": "2026-12-30T08:50:37Z",
-   "source": "NewsBreak: Local News & Alerts",
-   "category": "incident",
-   "event": "san-antonio-tx-ice-shooting"
-  },
-  {
-   "title": "New details on woman fatally shot by police",
-   "url": "https://www.kxly.com/video/new-details-on-woman-fatally-shot-by-police/video_e0602026-7ff4-5725-ae40-7474384ba3c7.html",
-   "date": "2026-12-30T07:48:00Z",
-   "source": "KXLY.com",
-   "category": "investigation",
-   "event": "burns-or-katie-timmerman-police-shooting"
-  },
-  {
-   "title": "GBI investigating after fatal officer-involved shooting",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUEJ4WnJueWt1b2RkSmdBRTd0ZHVlcEpaTDJlRms3U2g5ODhCekdMd2VoWGt3ZUpsZlZqM0VZNHlieDJjd1NSOUZId2ZGd1RXeVY3Z2hZTURWck9wejRqMWpHZGVITVA1bnJFaE16WmtaTzRvQlFFODdLRFpmeF8xSFVUc0dEN1BrTFQwZ0dyeXFOSks0Z3JiaUh3?oc=5",
-   "date": "2026-12-30T04:16:34Z",
-   "source": "WTOC",
-   "category": "investigation",
-   "event": ""
-  },
-  {
-   "title": "Davenport police shoot person reportedly armed with hatchet",
-   "url": "https://www.newsbreak.com/wqad-524563/5098233738561-davenport-police-shoot-person-reportedly-armed-with-hatchet",
-   "date": "2026-12-30T04:05:05Z",
-   "source": "NewsBreak: Local News & Alerts",
-   "category": "incident",
-   "event": "davenport-ia-hatchet-police-shooting"
-  },
-  {
    "title": "Woman fatally shot by police after chase, crash in Michigan",
    "url": "https://www.cbsnews.com/detroit/video/woman-killed-by-police-after-chase-crash-in-michigan/",
    "date": "2026-12-30T04:05:00Z",
@@ -250,14 +634,6 @@
    "event": ""
   },
   {
-   "title": "San Antonio Man Shot by ICE Officer Suffers Stroke, Attorney Says",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVVMNXNwaGxSQmEtZm9IOUFXMmM2LWpwaVZBMk04NERWZEdJakIyUXpaQmk5MElmS2ZZbVRtcHdIakxvdjNQNFljajJxNE5jeGpRNllnb0VhLVJaeE55LWtubzhYXzF3QzlmVERQeEkzeTZyVmxqZ3RzOHZWbTAySnB6cGlVTG9PRnZDZDB3dTAzd0JfbVJueUtR?oc=5",
-   "date": "2026-12-30T02:54:40Z",
-   "source": "gadget.qoo10.co.id",
-   "category": "incident",
-   "event": "san-antonio-tx-ice-shooting"
-  },
-  {
    "title": "Attorney for man charged in 2024 Anchorage police shooting case requests new hearing date",
    "url": "https://www.alaskasnewssource.com/2026/12/30/attorney-man-charged-2024-anchorage-police-shooting-case-requests-new-hearing-date/",
    "date": "2026-12-30T02:54:00Z",
@@ -274,12 +650,12 @@
    "event": "grand-junction-co-shopping-center-police-shooting"
   },
   {
-   "title": "'Is my family okay?’ Hotel guest reacts after deadly police shooting unfolds outside their room",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFpCampnNldZaHFrQlhYdE5BWUEyYjhwR3NHTm1xbEdTc0RjYXZPRkhCZlJhVnhQZGJwaGpaRmlWbzNhRDVqTlhkQ3hiUm5UcmZJQVM5S0xjb3AzOGxmZjUzYVhLaGdGel8ySDBwbExHX21PNGhZNVdWUFpvbWk4YVh4V2VMU3JHS1JuUC11SEtRSXBqLXE3SlcwdDJ1cklxbkFBemFrVk0tWFNSQTNfZWpjUEM1MktHTHFuUjNFTEV0M05xdm5zZmoyYTdzbkp2V1drVXZn?oc=5",
-   "date": "2026-12-30T02:38:48Z",
-   "source": "FOX 13 News Utah",
-   "category": "incident",
-   "event": "ut-hotel-outside-room-police-shooting"
+   "title": "Dollison discovery hearing requested for March in Anchorage police shooting case",
+   "url": "https://www.alaskasnewssource.com/video/2026/12/30/dollison-discovery-hearing-requested-march-anchorage-police-shooting-case/",
+   "date": "2026-12-30T02:35:00Z",
+   "source": "Alaska's News Source",
+   "category": "legal",
+   "event": "anchorage-ak-2024-police-shooting-charged-man"
   },
   {
    "title": "SUN: Family seeks answers in fatal Anne Arundel County Police shooting",
@@ -306,14 +682,6 @@
    "event": "branch-county-mi-pursuit-standoff-police-shooting"
   },
   {
-   "title": "QC news roundup: Officer involved shooting, Year in Review for QC economy",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVm1QUG9fbFAzWjRiZlQzbkdwM09UZWhGY2RVX3ZvaFI5YjFHOExxUWItcjhMNUdEMWZHX3dYM3E2TGk2cjVvWXJKZUYxajRlWEFMNnRHYWtuNjVBZlZMeEVTTU5NdjZvVXJoRjZXMVdVZDNTNnNIOWRlX0dacHRaTjltbHkwR0Y1UmZ2OTYxSzFuXzl1clVxNk1SM3ZKcjljV05DajF3?oc=5",
-   "date": "2026-12-30T00:40:00Z",
-   "source": "KWQC",
-   "category": "incident",
-   "event": ""
-  },
-  {
    "title": "Stabbing suspect killed by San Diego police at senior complex ID’d as 35-year-old man",
    "url": "https://www.sandiegouniontribune.com/2026/12/29/stabbing-suspect-killed-by-san-diego-police-at-senior-complex-idd-as-35-year-old-man/",
    "date": "2026-12-30T00:32:04Z",
@@ -322,28 +690,12 @@
    "event": "san-diego-ca-senior-complex-stabbing-police-shooting"
   },
   {
-   "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93TjBxd1AwMjdZVWozOFU0WmFSd05DSnk3S0tocjNDTmxoQ1FaZGUyclFDdnlBY0NtR1FDWkJCVl9FNmhpNDZtTnJoOEFyX0pGZ2ZRcnhPUHBseklhLXpPM0NQMmNkYVo4Y1hIVGpiWWk3b3Zpb2FfS29B?oc=5",
-   "date": "2026-12-30T00:24:00Z",
-   "source": "AOL.co.uk",
-   "category": "incident",
-   "event": "san-antonio-tx-ice-shooting"
-  },
-  {
    "title": "Central Marin Police officers fatally shoot hit-and-run suspect in Corte Madera",
    "url": "https://www.nbcbayarea.com/news/local/central-marin-police-fatally-shoot-hit-and-run-suspect-corte-madera/4196978/",
    "date": "2026-12-29T23:53:13Z",
    "source": "NBC Bay Area",
    "category": "incident",
    "event": "corte-madera-ca-hit-and-run-police-shooting"
-  },
-  {
-   "title": "Police shoot person reportedly armed with hatchet in Davenport",
-   "url": "https://www.newsbreak.com/wqad-524563/5097919428722-police-shoot-person-reportedly-armed-with-hatchet-in-davenport",
-   "date": "2026-12-29T23:49:48Z",
-   "source": "NewsBreak: Local News & Alerts",
-   "category": "incident",
-   "event": "davenport-ia-hatchet-police-shooting"
   },
   {
    "title": "Bullet strikes Ogden restaurant’s window during deadly police shooting",
@@ -362,52 +714,12 @@
    "event": "corte-madera-ca-hit-and-run-police-shooting"
   },
   {
-   "title": "Man suffers life-threatening injuries after being shot by Davenport police",
-   "url": "https://www.ourquadcities.com/news/local-news/man-suffers-life-threatening-injuries-after-being-shot-by-davenport-police/",
-   "date": "2026-12-29T23:29:37Z",
-   "source": "OurQuadCities",
-   "category": "incident",
-   "event": "davenport-ia-hatchet-police-shooting"
-  },
-  {
-   "title": "Man shot by officers in Davenport",
-   "url": "https://www.kwqc.com/video/2026/12/29/man-shot-by-officers-davenport/",
-   "date": "2026-12-29T23:28:00Z",
-   "source": "KWQC",
-   "category": "incident",
-   "event": "davenport-ia-hatchet-police-shooting"
-  },
-  {
-   "title": "Davenport police officer shoots person, condition not confirmed",
-   "url": "https://www.weareiowa.com/video/news/regional/davenport-police-officer-shoots-person-condition-not-confirmed/524-cde82e08-cb1d-4b27-92b8-a291f51ec746",
-   "date": "2026-12-29T23:25:00Z",
-   "source": "weareiowa.com",
-   "category": "incident",
-   "event": "davenport-ia-hatchet-police-shooting"
-  },
-  {
    "title": "Michigan police shoot, kill Steuben County woman after chase turns into standoff",
    "url": "https://www.newsbreak.com/21-alive-news-1982312/5097888789316-michigan-police-shoot-kill-steuben-county-woman-after-chase-turns-into-standoff",
    "date": "2026-12-29T23:21:29Z",
    "source": "NewsBreak: Local News & Alerts",
    "category": "incident",
    "event": "branch-county-mi-pursuit-standoff-police-shooting"
-  },
-  {
-   "title": "Surveillance of the man who was shot by police after allegedly attacking people with hatchet",
-   "url": "https://www.kwqc.com/video/2026/12/29/surveillance-man-who-was-shot-by-police-after-allegedly-attacking-people-with-hatchet/",
-   "date": "2026-12-29T23:16:00Z",
-   "source": "KWQC",
-   "category": "investigation",
-   "event": "davenport-ia-hatchet-police-shooting"
-  },
-  {
-   "title": "Man shot by ICE agent in San Antonio suffered stroke affecting his sight, attorney says",
-   "url": "https://www.newsbreak.com/kens-5-eyewitness-news-524530/5097867521652-man-shot-by-ice-agent-in-san-antonio-suffered-stroke-affecting-his-sight-attorney-says",
-   "date": "2026-12-29T23:08:13Z",
-   "source": "NewsBreak: Local News & Alerts",
-   "category": "incident",
-   "event": "san-antonio-tx-ice-shooting"
   },
   {
    "title": "Columbus officer placed on leave following police-involved shooting with teen",
@@ -482,14 +794,6 @@
    "event": "davidson-nc-christmas-eve-officer-shooting"
   },
   {
-   "title": "Man shot by ICE in San Antonio suffered stroke, attorney says",
-   "url": "https://www.aol.com/articles/man-shot-ice-san-antonio-214554000.html",
-   "date": "2026-12-29T21:45:54Z",
-   "source": "AOL.com",
-   "category": "incident",
-   "event": "san-antonio-tx-ice-shooting"
-  },
-  {
    "title": "Hill Country officials release name of man shot by police officer",
    "url": "https://www.expressnews.com/hill-country/article/fair-oaks-ranch-police-shooting-hill-country-news-22601756.php",
    "date": "2026-12-29T21:32:21Z",
@@ -544,14 +848,6 @@
    "source": "WOAI",
    "category": "incident",
    "event": "fair-oaks-ranch-tx-pickaxe-police-shooting"
-  },
-  {
-   "title": "Davenport police shoot man who was attacking people with hatchet, authorities said",
-   "url": "https://qctimes.com/news/local/crime-courts/article_ee54427d-b172-48e2-8213-9e72fff73024.html",
-   "date": "2026-12-29T20:21:00Z",
-   "source": "The Quad-City Times",
-   "category": "incident",
-   "event": "davenport-ia-hatchet-police-shooting"
   },
   {
    "title": "Police shooting in Clifton leaves one man dead",
@@ -680,14 +976,6 @@
    "source": "Officer",
    "category": "investigation",
    "event": ""
-  },
-  {
-   "title": "Man living in car shot during confrontation in NE Portland, police say",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeHNGdEpCcU9NSjd3eDM1Nk9ETEtORmJNZ2VMbkFWX3J1RGhRR01oeEMxTFFraW54RENmYnJWSWdvdVhrdEZ6b3YwNzJ2dmtlQ3hmVUtYbi12a18ydDUzeXUydmVVWUpTNFppWkNZUWZnRFVnZjdSTUZmSk1ZLTliazUtcnF5MkxzTTZ3cER2VC1Mcm1lTE0xa1VwV3PSAbABQVVfeXFMTUJZOXk3Q2syM0JMaDZpMUE1S2Fzd1N2VF9McG5kS1R6akxHclVfcmUtQTdYY3NDT1ZEampPWEVMNnFidkdQZFRQSmZmQnpsVmY0QlJSdVZwV0Q1bXVUWUtKM0QwZlNfTWZhY3hVX0JsSG9GbzhWT2FTaWVpY2NGeHlEOXJGR3l0RjIyT0hWRDFkSGFrR3NhanZpV0VYdVljRXp3Yk9hdGFkNXlWX25KaGs?oc=5",
-   "date": "2026-12-29T16:40:00Z",
-   "source": "KPTV",
-   "category": "incident",
-   "event": "portland-or-ne-man-living-in-car-shooting"
   },
   {
    "title": "Jacksonville Woman Shot by Officer During Eviction, Police Say",
@@ -922,6 +1210,14 @@
    "event": "wims-am-officer-involved-shooting-follow-up"
   },
   {
+   "title": "Man shot during ICE encounter on New York City street still has bullet lodged in neck, attorneys say",
+   "url": "https://abcnews.com/US/man-shot-ice-encounter-new-york-city-street/story?id=137270609",
+   "date": "2026-12-29T05:33:26Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "category": "incident",
+   "event": "nyc-ice-shooting-neck-bullet"
+  },
+  {
    "title": "Jacksonville Bodycam Clock: Officer Shoots Najeebah Shareef | The Daily Letter",
    "url": "https://t.co/1eyFr6RNjS",
    "date": "2026-12-29T05:15:00Z",
@@ -1000,14 +1296,6 @@
    "source": "Vancouver Sun",
    "category": "accountability",
    "event": ""
-  },
-  {
-   "title": "Irving Police Kill Driver After Dallas Chase and Standoff",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rdWk5S2xjMGZrNEdCSWUxdHZleThPa1ZoN1loTEhlQlEzaXBTQU45RVJXYU1XLTdJR1lKSExpdFViaS14RU54OE1sdjc4WjA2X3lpckRXQUpOeUc4eFo0c0xIUVh4U3ZEeEw2ZXNtcw?oc=5",
-   "date": "2026-12-29T02:46:14Z",
-   "source": "Limapagi",
-   "category": "incident",
-   "event": "dallas-tx-irving-chase-officer-shooting"
   },
   {
    "title": "Farmington woman shot and killed by deputies identified",
@@ -2434,14 +2722,6 @@
    "event": "austin-tx-ice-agent-shooting-north-austin"
   },
   {
-   "title": "Austin man shot by ICE agent will be home for Christmas",
-   "url": "https://www.kut.org/austin/2026-12-23/austin-tx-driver-shot-by-ice-released-wilber-garces-perez",
-   "date": "2026-12-23T23:43:29Z",
-   "source": "KUT",
-   "category": "incident",
-   "event": "austin-tx-ice-agent-shooting-north-austin"
-  },
-  {
    "title": "New Rochelle Man Shot By Police After Slamming Into School Bus Is Charged With Assault |Patch PM",
    "url": "https://patch.com/new-york/newrochelle/new-rochelle-man-shot-police-after-slamming-school-bus-charged-assault-patch-pm",
    "date": "2026-12-23T23:41:54Z",
@@ -3738,14 +4018,6 @@
    "event": "colorado-springs-co-i-25-officer-shooting"
   },
   {
-   "title": "BREAKING: Indiana State Police investigating officer-involved shooting at Ellettsville laundromat",
-   "url": "https://bloomingtonian.com/2026/12/19/breaking-indiana-state-police-investigating-officer-involved-shooting-at-ellettsville-laundromat/",
-   "date": "2026-12-19T18:49:36Z",
-   "source": "The Bloomingtonian",
-   "category": "investigation",
-   "event": "monroe-county-in-burglary-police-shooting"
-  },
-  {
    "title": "AG to not file charges against officers involved in fatal shooting of Isaiah Kirby",
    "url": "https://statenews.com/article/2026/12/ag-to-not-file-charges-against-officers-involved-in-fatal-shooting-of-isaiah-kirby?ct=content_open&cv=cbox_featured",
    "date": "2026-12-19T18:22:16Z",
@@ -3778,6 +4050,14 @@
    "event": "fort-walton-beach-fl-two-killed-officer-shooting"
   },
   {
+   "title": "ISP investigating fatal officer-involved shooting at Ellettsville laundromat",
+   "url": "https://www.indystar.com/story/news/crime/2026/12/19/isp-investigating-fatal-officer-involved-shooting-at-ellettsville-laundromat/93309733007/",
+   "date": "2026-12-19T08:00:00Z",
+   "source": "IndyStar",
+   "category": "investigation",
+   "event": "monroe-county-in-burglary-police-shooting"
+  },
+  {
    "title": "Olivia Kim Quinn’s killer called emergency only after shooting, police now say",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378686/man-who-killed-olivia-kim-quinn-made-emergency-call-only-after-firing-gun-police-now-say",
    "date": "2026-12-19T08:00:00Z",
@@ -3800,14 +4080,6 @@
    "source": "ProPublica",
    "category": "investigation",
    "event": "chicago-il-marimar-martinez-border-patrol-shooting"
-  },
-  {
-   "title": "ISP investigating fatal officer-involved shooting at Ellettsville laundromat",
-   "url": "https://www.indystar.com/story/news/crime/2026/12/19/isp-investigating-fatal-officer-involved-shooting-at-ellettsville-laundromat/93309733007/",
-   "date": "2026-12-19T08:00:00Z",
-   "source": "IndyStar",
-   "category": "investigation",
-   "event": "monroe-county-in-burglary-police-shooting"
   },
   {
    "title": "Suspect killed in officer-involved shooting near southbound I-25 in Colorado Springs",
@@ -4034,6 +4306,22 @@
    "event": "california-deputy-shoots-fiancee-nine-times"
   },
   {
+   "title": "Man killed by police in Capitol Hill shooting was carrying what appeared to be a gun",
+   "url": "https://komonews.com/news/local/man-killed-by-police-in-capitol-hill-shooting-was-carrying-what-appeared-to-be-a-gun-ois-bodycamera-suspect",
+   "date": "2026-12-18T08:00:00Z",
+   "source": "KOMO",
+   "category": "incident",
+   "event": "seattle-wa-capitol-hill-police-shooting"
+  },
+  {
+   "title": "Seattle police release bodycam video of deadly Capitol Hill shooting as community calls for answers",
+   "url": "https://www.kiro7.com/news/local/seattle-police-release-bodycam-video-deadly-capitol-hill-shooting-community-calls-answers/FELK66RIIBFTDCJG7HVLWC4VSU/",
+   "date": "2026-12-18T08:00:00Z",
+   "source": "KIRO 7 News Seattle",
+   "category": "investigation",
+   "event": "seattle-wa-capitol-hill-police-shooting"
+  },
+  {
    "title": "Hinojosa: Texas will ‘absolutely’ help extradite officer who shot Pretti",
    "url": "https://thehill.com/homenews/state-watch/6290616-texas-to-extradite-border-patrol-agent/",
    "date": "2026-12-18T08:00:00Z",
@@ -4046,14 +4334,6 @@
    "url": "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice",
    "date": "2026-12-18T08:00:00Z",
    "source": "The New York Times",
-   "category": "legal",
-   "event": "minneapolis-mn-alex-pretti-federal-agents-shooting"
-  },
-  {
-   "title": "Border Patrol agent charged in Alex Pretti’s killing changed after he joined agency, ex-wife says in court document",
-   "url": "https://www.nbcnews.com/news/us-news/border-patrol-agent-charged-alex-pretti-killing-changed-joined-agency-rcna614931",
-   "date": "2026-12-18T08:00:00Z",
-   "source": "NBC News",
    "category": "legal",
    "event": "minneapolis-mn-alex-pretti-federal-agents-shooting"
   },
@@ -4088,22 +4368,6 @@
    "source": "IndyStar",
    "category": "incident",
    "event": "greenwood-in-police-shooting"
-  },
-  {
-   "title": "Man killed by police in Capitol Hill shooting was carrying what appeared to be a gun",
-   "url": "https://komonews.com/news/local/man-killed-by-police-in-capitol-hill-shooting-was-carrying-what-appeared-to-be-a-gun-ois-bodycamera-suspect",
-   "date": "2026-12-18T08:00:00Z",
-   "source": "KOMO",
-   "category": "incident",
-   "event": "seattle-wa-capitol-hill-police-shooting"
-  },
-  {
-   "title": "Seattle police release bodycam video of deadly Capitol Hill shooting as community calls for answers",
-   "url": "https://www.kiro7.com/news/local/seattle-police-release-bodycam-video-deadly-capitol-hill-shooting-community-calls-answers/FELK66RIIBFTDCJG7HVLWC4VSU/",
-   "date": "2026-12-18T08:00:00Z",
-   "source": "KIRO 7 News Seattle",
-   "category": "investigation",
-   "event": "seattle-wa-capitol-hill-police-shooting"
   },
   {
    "title": "No charges to be filed against Riverton Police officer who fatally shot man on I-15",
@@ -4255,7 +4519,7 @@
    "date": "2026-12-17T10:00:00Z",
    "source": "kxly920.com",
    "category": "legal",
-   "event": "spokane-wa-5-million-wrongful-death-settlement"
+   "event": "spokane-wa-2024-police-shooting"
   },
   {
    "title": "At Least 28 People Have Been Shot at by Federal Immigration Agents in Trump’s Second Term",
@@ -4264,6 +4528,14 @@
    "source": "The New York Times",
    "category": "research",
    "event": ""
+  },
+  {
+   "title": "Man fatally shot by Seattle police had twin who also died in 2018 Seattle police shooting",
+   "url": "https://www.king5.com/article/news/investigations/man-fatally-shot-by-seattle-police-in-capitol-hill-had-twin-killed-in-2018-seattle-police-shooting/281-6ea9da25-1c27-46cd-9e20-818b91967667",
+   "date": "2026-12-17T08:00:00Z",
+   "source": "KING5.com",
+   "category": "incident",
+   "event": "seattle-wa-capitol-hill-police-shooting"
   },
   {
    "title": "Traffic stop leads to deadly officer-involved shooting in Glen Burnie",
@@ -4296,14 +4568,6 @@
    "source": "fox10tv.com",
    "category": "accountability",
    "event": "mobile-al-sandpiper-apartments-officer-shooting"
-  },
-  {
-   "title": "Man fatally shot by Seattle police had twin who also died in 2018 Seattle police shooting",
-   "url": "https://www.king5.com/article/news/investigations/man-fatally-shot-by-seattle-police-in-capitol-hill-had-twin-killed-in-2018-seattle-police-shooting/281-6ea9da25-1c27-46cd-9e20-818b91967667",
-   "date": "2026-12-17T08:00:00Z",
-   "source": "KING5.com",
-   "category": "incident",
-   "event": "seattle-wa-capitol-hill-police-shooting"
   },
   {
    "title": "Man killed by Las Vegas police during stabbing lost deportation appeal just 2 days earlier",
@@ -4746,22 +5010,6 @@
    "event": "davis-ca-ice-seven-shots-federal-trial"
   },
   {
-   "title": "Oregon State Police investigating officer involved shooting in Harney County",
-   "url": "https://elkhornmediagroup.com/oregon-state-police-investigating-officer-involved-shooting-in-harney-county/",
-   "date": "2026-12-15T08:00:00Z",
-   "source": "Elkhorn Media Group",
-   "category": "investigation",
-   "event": "burns-or-katie-timmerman-police-shooting"
-  },
-  {
-   "title": "Special prosecutor rules Staunton police officer's use of deadly force 'justified' in Walmart shooting: SPD",
-   "url": "https://www.wtkr.com/news/crime/special-prosecutor-rules-staunton-police-officers-use-of-deadly-force-justified-in-walmart-shooting-spd",
-   "date": "2026-12-15T08:00:00Z",
-   "source": "WTKR",
-   "category": "legal",
-   "event": "staunton-va-police-shooting-widow-lawsuit"
-  },
-  {
    "title": "Police shoot, kill suspect on Seattle's Capitol Hill, investigation underway",
    "url": "https://www.fox13seattle.com/news/police-shoot-suspect-seattle-capitol-hill",
    "date": "2026-12-15T08:00:00Z",
@@ -4778,20 +5026,28 @@
    "event": "seattle-wa-capitol-hill-police-shooting"
   },
   {
-   "title": "Seattle officers fatally shoot suspect in Capitol Hill",
-   "url": "https://www.king5.com/article/news/crime/seattle-officers-shoot-suspect/281-5eaca4b9-75ca-4f0f-a6a0-2cee0fd33594",
-   "date": "2026-12-15T08:00:00Z",
-   "source": "KING5.com",
-   "category": "incident",
-   "event": "seattle-wa-capitol-hill-police-shooting"
-  },
-  {
    "title": "Suspect dead after SPD shooting in Capitol Hill, investigation underway",
    "url": "https://www.kiro7.com/news/local/spd-officers-shoot-suspect-capitol-hill-investigation-currently-underway/ZCEF3SHMBVFE3PN4XVPT6M67IY/",
    "date": "2026-12-15T08:00:00Z",
    "source": "KIRO 7 News Seattle",
    "category": "incident",
    "event": "seattle-wa-capitol-hill-police-shooting"
+  },
+  {
+   "title": "Oregon State Police investigating officer involved shooting in Harney County",
+   "url": "https://elkhornmediagroup.com/oregon-state-police-investigating-officer-involved-shooting-in-harney-county/",
+   "date": "2026-12-15T08:00:00Z",
+   "source": "Elkhorn Media Group",
+   "category": "investigation",
+   "event": "burns-or-katie-timmerman-police-shooting"
+  },
+  {
+   "title": "Special prosecutor rules Staunton police officer's use of deadly force 'justified' in Walmart shooting: SPD",
+   "url": "https://www.wtkr.com/news/crime/special-prosecutor-rules-staunton-police-officers-use-of-deadly-force-justified-in-walmart-shooting-spd",
+   "date": "2026-12-15T08:00:00Z",
+   "source": "WTKR",
+   "category": "legal",
+   "event": "staunton-va-police-shooting-widow-lawsuit"
   },
   {
    "title": "LVMPD releases new facts on 12th officer-involved shooting near south Strip",
@@ -5354,6 +5610,22 @@
    "event": "mi-navy-veteran-deputies-killing-attorney"
   },
   {
+   "title": "City of Spokane poised to pay $5 million wrongful death settlement in police shooting case, largest in city history",
+   "url": "https://www.spokesman.com/stories/2026/dec/11/city-of-spokane-poised-to-pay-5-million-wrongful-d/",
+   "date": "2026-12-11T08:00:00Z",
+   "source": "The Spokesman-Review",
+   "category": "legal",
+   "event": "spokane-wa-2024-police-shooting"
+  },
+  {
+   "title": "City to pay out $5 million to family of man fatally shot by Spokane police in 2024",
+   "url": "https://www.rangemedia.co/largest-spokane-police-shooting-settlement-musselman/",
+   "date": "2026-12-11T08:00:00Z",
+   "source": "RANGE Media",
+   "category": "legal",
+   "event": "spokane-wa-2024-police-shooting"
+  },
+  {
    "title": "Off-duty border officer shoots, kills person in San Francisco",
    "url": "https://missionlocal.org/2026/12/off-duty-cbp-officer-shoots-kills-person-in-san-francisco/",
    "date": "2026-12-11T08:00:00Z",
@@ -5392,22 +5664,6 @@
    "source": "KTVU",
    "category": "incident",
    "event": "sf-ca-haight-ashbury-hostage-fire-police-shooting"
-  },
-  {
-   "title": "City of Spokane poised to pay $5 million wrongful death settlement in police shooting case, largest in city history",
-   "url": "https://www.spokesman.com/stories/2026/dec/11/city-of-spokane-poised-to-pay-5-million-wrongful-d/",
-   "date": "2026-12-11T08:00:00Z",
-   "source": "The Spokesman-Review",
-   "category": "legal",
-   "event": "spokane-wa-5-million-wrongful-death-settlement"
-  },
-  {
-   "title": "City to pay out $5 million to family of man fatally shot by Spokane police in 2024",
-   "url": "https://www.rangemedia.co/largest-spokane-police-shooting-settlement-musselman/",
-   "date": "2026-12-11T08:00:00Z",
-   "source": "RANGE Media",
-   "category": "legal",
-   "event": "spokane-wa-5-million-wrongful-death-settlement"
   },
   {
    "title": "Fort Worth PD share bodycam footage of fatal shooting inside mental health clinic",
