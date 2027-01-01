@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-30T14:42:15Z",
-  "total_incidents": 98,
+  "generated_at": "2027-01-01T15:21:02Z",
+  "total_incidents": 99,
   "reviewed_count": 97,
-  "total_sources": 299,
+  "total_sources": 300,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-24"
   },
   "stats": {
-    "current_year": 2026,
-    "prior_year": 2025,
-    "current_year_to_date": 98,
+    "current_year": 2027,
+    "prior_year": 2026,
+    "current_year_to_date": 0,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 364
+    "as_of_day_of_year": 1
   },
   "yearly_counts": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "label": "unknown",
-      "count": 14
+      "count": 15
     },
     {
       "label": "unharmed",
@@ -53,7 +53,7 @@
     },
     {
       "label": "warrant service",
-      "count": 10
+      "count": 11
     },
     {
       "label": "welfare check",
@@ -91,7 +91,7 @@
     },
     {
       "label": "county SO",
-      "count": 28
+      "count": 29
     },
     {
       "label": "state",
@@ -139,6 +139,11 @@
       "count": 5
     },
     {
+      "state": "OH",
+      "name": "Ohio",
+      "count": 4
+    },
+    {
       "state": "NJ",
       "name": "New Jersey",
       "count": 4
@@ -146,11 +151,6 @@
     {
       "state": "GA",
       "name": "Georgia",
-      "count": 3
-    },
-    {
-      "state": "OH",
-      "name": "Ohio",
       "count": 3
     },
     {
@@ -251,7 +251,7 @@
   ],
   "human_injured_count": 4,
   "discovery_counts": {
-    "media": 87,
+    "media": 88,
     "official": 5,
     "both": 6
   },
