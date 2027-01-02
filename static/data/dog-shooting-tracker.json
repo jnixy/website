@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T15:21:02Z",
+  "generated_at": "2027-01-02T14:01:34Z",
   "total_incidents": 99,
   "reviewed_count": 97,
-  "total_sources": 300,
+  "total_sources": 302,
   "date_range": {
     "earliest": "2026-01-05",
     "latest": "2026-12-24"
@@ -12,7 +12,7 @@
     "prior_year": 2026,
     "current_year_to_date": 0,
     "prior_year_same_point": 0,
-    "as_of_day_of_year": 1
+    "as_of_day_of_year": 2
   },
   "yearly_counts": [
     {
@@ -486,7 +486,8 @@
         "https://www.newsbreak.com/news/5050392586299-okc-officer-shoots-dog-after-it-charged-at-her-police-say",
         "https://okcfox.com/news/local/officer-shoots-dog-after-attack-near-salvation-army-woman-injured-hospitalized",
         "https://www.koco.com/article/oklahoma-city-police-shoot-dog-after-attack-on-woman-and-officer/74634633",
-        "https://www.yahoo.com/news/videos/oklahoma-city-police-shoot-dog-233712890.html"
+        "https://www.yahoo.com/news/videos/oklahoma-city-police-shoot-dog-233712890.html",
+        "https://hoodline.com/2027/01/pit-bull-attacks-four-near-se-44th-and-i-35-owner-surrenders-dog-to-okc-police/"
       ],
       "discovery": "media",
       "official_url": "",
